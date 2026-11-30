@@ -23,7 +23,8 @@ export function rosterFromMenu(source) {
     const h=line.match(/^(\*{1,3})(.*)$/);
     if(h){
       const title=plainHeading(h[2]);
-      if(title==='データベース'){database=true;box=null;continue;}
+      if(title==='ライバーデータベース'||(!database&&title==='データベース')){database=true;box=null;continue;}
+      if(database&&h[1].length===1){database=false;box=null;continue;}
       if(database){
         const pair=Object.entries(BOXES).find(([,v])=>title===v);
         if(pair){box=pair[0];groupLevel=h[1].length;continue;}
@@ -69,7 +70,7 @@ function scanHeadings(lines) {
       const h=line.match(/^(\*{1,3})(.*)$/);
       if(h)headings.push({index:i,level:h[1].length,title:plainHeading(h[2])});
     }
-    const open=line.match(/^\s*#[^\s(]+\([^\n]*\)(\x7b{2,})\s*$/);
+    const open=line.match(/^\s*#[^\s(\x7b]+(?:\([^\n]*\))?(\x7b{2,})\s*$/);
     if(open)stack.push(open[1].length);
   }
   return {headings,malformed:malformed||stack.length>0};
@@ -86,11 +87,12 @@ export function transform(source,box,name,master) {
   const include=includeLine(box,name,master);
   const comment='//お知らせの更新は[[FrontPage/重要なお知らせ/マスター]]を使用してください';
   const block=comment+nl+include+nl;
+  const linked='[[お知らせ>'+MASTER+']]';
   if(!matches.length){
     const anchor=headings.find(x=>x.title==='目次')||headings.find(x=>x.title==='紹介');
     if(!anchor)return {status:'hold',reason:'挿入位置（目次・紹介）が不明'};
     if(source.includes(MASTER))return {status:'hold',reason:'既存のマスター参照位置が不明'};
-    return {status:'insert',after:lines.slice(0,anchor.index).join('')+'*お知らせ'+nl+block+nl+lines.slice(anchor.index).join(''),legacy:''};
+    return {status:'insert',after:lines.slice(0,anchor.index).join('')+ '*'+linked+nl+block+nl+lines.slice(anchor.index).join(''),legacy:''};
   }
   const h=matches[0];
   const next=headings.find(x=>x.index>h.index&&x.level<=h.level);
@@ -98,11 +100,14 @@ export function transform(source,box,name,master) {
   // Retain trailing separators and whitespace that belong to the surrounding page.
   while(end>h.index+1&&/^\s*(?:----)?\s*$/.test(trimLine(lines[end-1])))end--;
   const legacy=lines.slice(h.index+1,end).join('');
-  if(legacy===block)return {status:'unchanged',after:source,legacy:''};
+  const oldHeading=trimLine(lines[h.index]);
+  const anchor=oldHeading.match(/\s*\[#[-\w]+\]\s*$/)?.[0].trimEnd()||'';
+  const newHeading='*'.repeat(h.level)+linked+anchor+nl;
+  if(legacy===block&&lines[h.index]===newHeading)return {status:'unchanged',after:source,legacy:''};
   const visible=legacy.split(/\r?\n/).filter(x=>!x.startsWith('//')).join('\n');
   if(/卒業|引退|退学|活動終了|契約終了/.test(visible))return {status:'hold',reason:'永続掲載の可能性がある告知',legacy};
   // Existing legacy content is included verbatim in the reviewed plan; no blind deletion.
-  const after=lines.slice(0,h.index+1).join('')+block+(end===lines.length?'':nl)+lines.slice(end).join('');
+  const after=lines.slice(0,h.index).join('')+newHeading+block+(end===lines.length?'':nl)+lines.slice(end).join('');
   return {status:after===source?'unchanged':'replace',after,legacy};
 }
 
@@ -134,7 +139,7 @@ export async function run(env=process.env) {
   const plan={version:1,menuHash:hash(menu),masterHash:hash(master),roster,warnings,entries};
   const planSha=hash(JSON.stringify(plan));
   await writeJson('plan.json',{planSha,...plan});
-  console.log(JSON.stringify({mode,planSha,targets:roster.length,scanned:entries.length,replace:entries.filter(x=>x.status==='replace').length,insert:entries.filter(x=>x.status==='insert').length,holds:entries.filter(x=>x.status==='hold').length,warnings}));
+  console.log(JSON.stringify({mode,planSha,targets:roster.length,scanned:entries.length,replace:entries.filter(x=>x.status==='replace').length,insert:entries.filter(x=>x.status==='insert').length,holds:entries.filter(x=>x.status==='hold').length,warnings, groups:Object.fromEntries(Object.keys(BOXES).map(b=>[b,roster.filter(x=>x.box===b).length])), holdsDetail:entries.filter(x=>x.status==='hold').map(({name,reason})=>({name,reason}))}));
   if(mode==='plan')return;
   if(warnings.length||entries.length!==roster.length||entries.some(x=>x.status==='hold'))throw Error('Incomplete or held plan; no writes');
   if(!env.MIGRATION_PLAN_SHA||env.MIGRATION_PLAN_SHA!==planSha)throw Error('Plan hash mismatch; no writes');
