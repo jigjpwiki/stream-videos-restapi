@@ -69507,7 +69507,7 @@
       "actualStartTime": "2026-11-17T15:59:42Z",
       "actualEndTime": "2026-11-17T19:19:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-30T15:45:17.718Z",
+      "fetchedAt": "2026-11-30T17:55:16.015Z",
       "pendingIngestion": false
     },
     {
@@ -69524,7 +69524,7 @@
       "actualStartTime": "2026-11-30T14:02:01Z",
       "actualEndTime": "2026-11-30T14:55:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-30T15:45:17.718Z",
+      "fetchedAt": "2026-11-30T17:55:16.015Z",
       "pendingIngestion": false
     }
   ],
