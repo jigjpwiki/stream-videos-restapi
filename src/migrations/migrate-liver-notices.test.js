@@ -10,8 +10,8 @@ test('exact person and open mode, no box top dependency',()=>{
  assert.match(s,/銘兎目あう\|METOMEAU/);assert.ok(s.includes('SWITCH:OPEN'));assert.ok(!s.includes('BOXTOP'));assert.ok(!s.includes('FRONT:'));assert.ok(s.includes(MASTER));
 });
 test('replace only notice; keep heading anchor and adjacent content',()=>{
- const src='*お知らせ [#abcd]\n#fold(告知,open){{\n旧情報\n}}\n\n*目次\n#contents\n*紹介\n本文\n';
- const a=transform(src,'PD','黄金つむぎ','');assert.equal(a.status,'replace');assert.ok(a.after.includes('*[[お知らせ>FrontPage/重要なお知らせ/マスター]] [#abcd]'));assert.ok(a.after.endsWith('*目次\n#contents\n*紹介\n本文\n'));assert.ok(!a.after.includes('旧情報'));assert.ok(a.legacy.includes('旧情報'));
+ const src='*お知らせ [#abcd]\n**グッズ情報\nCENTER:&size(16){\'\'現在グッズ情報はありません\'\'};\n\n*目次\n#contents\n*紹介\n本文\n';
+ const a=transform(src,'PD','黄金つむぎ','');assert.equal(a.status,'replace');assert.ok(a.after.includes('*[[お知らせ>FrontPage/重要なお知らせ/マスター]] [#abcd]'));assert.ok(a.after.endsWith('*目次\n#contents\n*紹介\n本文\n'));assert.ok(!a.after.includes('現在グッズ情報はありません'));assert.ok(a.legacy.includes('現在グッズ情報はありません'));
 });
 test('insert before contents and preserve everything else',()=>{
  const src='プロフィール表\n*目次\n#contents\n*紹介\n本文\n';
@@ -23,4 +23,18 @@ test('holds for permanent notices, ambiguous boundaries, and missing insertion a
 test('repeat transformation is a no-op',()=>{
  const a=transform('*お知らせ\n*目次\n#contents\n','PD','黄金つむぎ','');
  assert.equal(transform(a.after,'PD','黄金つむぎ','').status,'unchanged');
+});
+
+test('real responsive main layout: insert within main column, not sidebar',()=>{
+ const src='#responsive_layout_container{{{{\n#responsive_layout_item(8){{{\n#flex_box{{\nプロフィール\n}}\n*紹介\n本文\n}}}\n#responsive_layout_item(4){{\n*お知らせ\nサイドバー\n}}\n}}}}\n';
+ const a=transform(src,'PD','黄金つむぎ','');
+ assert.equal(a.status,'insert');assert.ok(a.after.includes('*[[お知らせ>FrontPage/重要なお知らせ/マスター]]'));assert.ok(a.after.endsWith('#responsive_layout_item(4){{\n*お知らせ\nサイドバー\n}}\n}}}}\n'));
+});
+test('unmatched live legacy notices are not deleted',()=>{
+ assert.equal(transform('*お知らせ\n販売中の独自リンク\n*紹介\n本文\n','PD','黄金つむぎ','').status,'hold');
+});
+test('known master tweet permits replacing the original complete fold',()=>{
+ const src='*お知らせ\n#fold(販売,open){{\n販売\n#twitter_tweet(12345)\n}}\n*紹介\n本文\n';
+ const master='*告知 &null{TYPE:GOODSLIMIT BOX:PD PERSON:黄金つむぎ SWITCH:OPEN};\n#fold(販売,open){{\n販売\n#twitter_tweet(12345)\n}}\n';
+ assert.equal(transform(src,'PD','黄金つむぎ',master).status,'replace');
 });

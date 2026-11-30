@@ -9,7 +9,7 @@ export const MASTER='FrontPage/重要なお知らせ/マスター';
 const BOXES={PN:'ProForma Nova',PD:'パレデミア学園',TB:'VTuber登龍門',JG:'jig.jp所属'};
 const aliases={'銘兎目あう':['METOMEAU'],'なかもとおまち':['NAKAMOTOOMACHI'],'火乃晴るい':['HINOHARUI'],'藤森ちとせ':['FUJIMORICHITOSE'],'天透あわ':['AMATOAWA']};
 // Explicit withdrawals in supplied master; do not assume other announced graduations have already occurred.
-const retired=new Set(['夢ト見りんね','山田スバル','畑スイカ','彼方ルカ']);
+const retired=new Set(['夢ト見りんね','山田スバル','畑スイカ','彼方ルカ','なる']);
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const trimLine=s=>s.replace(/\r?\n$/,'');
 const escapeRegex=s=>s.replace(/[.*+?^$\x7b\x7d()|[\]\\]/g,'\\$&');
@@ -56,32 +56,52 @@ export function includeLine(box,name,master='') {
 }
 
 function scanHeadings(lines) {
-  const headings=[],stack=[];let malformed=false;
+  const headings=[],stack=[],ends=new Map();let malformed=false,mainScope=null;
   for(let i=0;i<lines.length;i++){
     const line=trimLine(lines[i]);
     if(/^\s*\/\//.test(line))continue;
     const close=line.match(/^\s*(\x7d{2,})\s*$/);
     if(close){
-      if(stack.at(-1)===close[1].length)stack.pop();
+      if(stack.at(-1)?.count===close[1].length){const f=stack.pop();ends.set(f.index,i);}
       else malformed=true;
       continue;
     }
-    if(!stack.length){
+    const context=stack.map(x=>x.index).join('/');
+    if(!stack.length||context===mainScope){
       const h=line.match(/^(\*{1,3})(.*)$/);
-      if(h)headings.push({index:i,level:h[1].length,title:plainHeading(h[2])});
+      if(h)headings.push({index:i,level:h[1].length,title:plainHeading(h[2]),context});
+      const comment=line.match(/^\/\/(\*{1,3})(.*)$/);
+      if(comment)headings.push({index:i,level:comment[1].length,title:plainHeading(comment[2]),context,commented:true});
     }
-    const open=line.match(/^\s*#[^\s(\x7b]+(?:\([^\n]*\))?(\x7b{2,})\s*$/);
-    if(open)stack.push(open[1].length);
+    const open=line.match(/^\s*#([^\s(\x7b]+)(?:\([^\n]*\))?(\x7b{2,})\s*$/);
+    if(open){
+      if(mainScope===null&&open[1]==='responsive_layout_item'&&stack.length===1&&stack[0].plugin==='responsive_layout_container'){
+        mainScope=stack[0].index+'/'+i;
+      }
+      stack.push({count:open[2].length,index:i,plugin:open[1]});
+    }
   }
-  return {headings,malformed:malformed||stack.length>0};
+  const context=mainScope??'';
+  return {headings:headings.filter(h=>h.context===context),end:mainScope===null?lines.length:ends.get(Number(mainScope.split('/').at(-1))),malformed:malformed||stack.length>0};
 }
-
-const isNotice=t=>/^(お知らせ|おしらせ|告知|最新のお知らせ)$/.test(t);
+const isNotice=t=>/^(お知らせ|おしらせ|告知|最新のお知らせ|近況お知らせ欄|宣伝欄)$/.test(t);
+const samples=new Set(['小澄くろまる','猫吸はぴ','橙葉ぽん']);
+function coveredTweet(legacy,box,name,master){
+  const tweets=[...legacy.matchAll(/^#twitter_tweet\((?:https?:\/\/[^)\n]*\/status\/)?(\d+)\)/gm)].map(x=>x[1]);
+  if(!tweets.length)return false;
+  const aliasesFor=[name,...(aliases[name]||[])];
+  const sections=master.split(/^\*/m).filter(x=>{
+    const h=x.split('\n')[0];return h.includes('BOX:'+box+' ')&&h.includes('SWITCH:OPEN')&&aliasesFor.some(n=>h.includes('PERSON:'+n+' ')||h.includes('PERSON:'+n+'}'));
+  });
+  // Require the old notice to consist solely of complete fold blocks with one known tweet each.
+  const blocks=legacy.trim().split(/\r?\n\s*\r?\n/).filter(Boolean);
+  return blocks.length===tweets.length&&blocks.every(b=>/^#fold\([^\n]+\)\{\{\r?\n[^\n]+\r?\n#twitter_tweet\([^\n]+\)\r?\n\}\}$/.test(b.trim()))&&tweets.every(id=>sections.some(x=>x.includes(id)));
+}
 export function transform(source,box,name,master) {
   const nl=source.includes('\r\n')?'\r\n':'\n';
   const lines=source.match(/[^\n]*\n|[^\n]+$/g)||[];
-  const {headings,malformed}=scanHeadings(lines);
-  if(malformed)return {status:'hold',reason:'マルチライン構文の境界が不明'};
+  const {headings,malformed,end:scopeEnd}=scanHeadings(lines);
+  if(malformed||scopeEnd===undefined)return {status:'hold',reason:'マルチライン構文の境界が不明'};
   const matches=headings.filter(x=>isNotice(x.title));
   if(matches.length>1)return {status:'hold',reason:'お知らせ見出しが複数'};
   const include=includeLine(box,name,master);
@@ -89,24 +109,27 @@ export function transform(source,box,name,master) {
   const block=comment+nl+include+nl;
   const linked='[[お知らせ>'+MASTER+']]';
   if(!matches.length){
-    const anchor=headings.find(x=>x.title==='目次')||headings.find(x=>x.title==='紹介');
-    if(!anchor)return {status:'hold',reason:'挿入位置（目次・紹介）が不明'};
+    const anchor=headings.find(x=>x.title==='目次')||headings.find(x=>/^(紹介|人物紹介)$/.test(x.title))||headings.find(x=>x.title==='全身画像');
+    if(!anchor)return {status:'hold',reason:'挿入位置が不明'};
     if(source.includes(MASTER))return {status:'hold',reason:'既存のマスター参照位置が不明'};
-    return {status:'insert',after:lines.slice(0,anchor.index).join('')+ '*'+linked+nl+block+nl+lines.slice(anchor.index).join(''),legacy:''};
+    return {status:'insert',after:lines.slice(0,anchor.index).join('')+'*'+linked+nl+block+nl+lines.slice(anchor.index).join(''),legacy:''};
   }
   const h=matches[0];
   const next=headings.find(x=>x.index>h.index&&x.level<=h.level);
-  let end=next?.index??lines.length;
-  // Retain trailing separators and whitespace that belong to the surrounding page.
+  let end=next?.index??scopeEnd;
   while(end>h.index+1&&/^\s*(?:----)?\s*$/.test(trimLine(lines[end-1])))end--;
   const legacy=lines.slice(h.index+1,end).join('');
   const oldHeading=trimLine(lines[h.index]);
   const anchor=oldHeading.match(/\s*\[#[-\w]+\]\s*$/)?.[0].trimEnd()||'';
   const newHeading='*'.repeat(h.level)+linked+anchor+nl;
   if(legacy===block&&lines[h.index]===newHeading)return {status:'unchanged',after:source,legacy:''};
-  const visible=legacy.split(/\r?\n/).filter(x=>!x.startsWith('//')).join('\n');
-  if(/卒業|引退|退学|活動終了|契約終了/.test(visible))return {status:'hold',reason:'永続掲載の可能性がある告知',legacy};
-  // Existing legacy content is included verbatim in the reviewed plan; no blind deletion.
+  const visible=legacy.split(/\r?\n/).filter(x=>!x.startsWith('//')&&!/^\s*$/.test(x)).join('\n');
+  const graduation=/卒業|引退|退学|活動終了|契約終了/.test(visible);
+  if(graduation)return {status:'hold',reason:'永続掲載告知とマスター重複の整理が必要',legacy};
+  const emptyOrTemplate=visible.split('\n').every(x=>!x||/^\*{2,3}グッズ情報(?:[（(]期間限定[）)])?(?:\s*\[#[-\w]+\])?$/.test(x)||x==="CENTER:&size(16){''現在グッズ情報はありません''};"||x==="常設グッズ及び過去のグッズについては''[[グッズ関連>#goods]]''ページをご覧ください。");
+  const already=visible.split('\n').every(x=>!x||x.startsWith('#includex('+MASTER+','));
+  const sample=h.title==='宣伝欄'&&samples.has(name)&&visible.includes('shop.nijisanji.jp/')&&visible.includes('**最新情報')&&!visible.includes(name);
+  if(!emptyOrTemplate&&!already&&!sample&&!coveredTweet(visible,box,name,master))return {status:'hold',reason:'マスターに未収録の告知を確認・移行する必要あり',legacy};
   const after=lines.slice(0,h.index).join('')+newHeading+block+(end===lines.length?'':nl)+lines.slice(end).join('');
   return {status:after===source?'unchanged':'replace',after,legacy};
 }
@@ -141,12 +164,13 @@ export async function run(env=process.env) {
   await writeJson('plan.json',{planSha,...plan});
   console.log(JSON.stringify({mode,planSha,targets:roster.length,scanned:entries.length,replace:entries.filter(x=>x.status==='replace').length,insert:entries.filter(x=>x.status==='insert').length,holds:entries.filter(x=>x.status==='hold').length,warnings, groups:Object.fromEntries(Object.keys(BOXES).map(b=>[b,roster.filter(x=>x.box===b).length])), holdsDetail:entries.filter(x=>x.status==='hold').map(({name,reason})=>({name,reason}))}));
   if(mode==='plan')return;
-  if(warnings.length||entries.length!==roster.length||entries.some(x=>x.status==='hold'))throw Error('Incomplete or held plan; no writes');
+  if(warnings.length||entries.length!==roster.length)throw Error('Incomplete plan; no writes');
   if(!env.MIGRATION_PLAN_SHA||env.MIGRATION_PLAN_SHA!==planSha)throw Error('Plan hash mismatch; no writes');
   const results=[];await writeJson('apply-results.json',results);
   // Re-check roster/master before first mutation.
   if(hash(await wiki.get('MenuBar'))!==plan.menuHash||hash(await wiki.get(MASTER))!==plan.masterHash)throw Error('Master or roster changed; no writes');
   for(const entry of entries){
+    if(entry.status==='hold'){results.push({name:entry.name,status:'hold',reason:entry.reason});await writeJson('apply-results.json',results);continue;}
     if(entry.status==='unchanged'){results.push({name:entry.name,status:'unchanged'});await writeJson('apply-results.json',results);continue;}
     try{
       const result=await guardedEdit({wiki,page:entry.name,dryRun:false,writeEnabled:true,save:async()=>{},transform:before=>{
