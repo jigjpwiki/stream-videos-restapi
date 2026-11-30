@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   resume:
-    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Inspect live master difference before resuming notice migration'
+    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Resume approved notice migration preserving reviewed master example edit'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -31,25 +31,11 @@ jobs:
           run-id: 46418823945
           github-token: ${{ github.token }}
           path: work/approved-liver-notice-plan/
-      - name: Inspect live master difference (read only)
+      - name: Resume only approved changes
         env:
           WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
           WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
-        run: |
-          mkdir -p work/liver-notice-migration
-          node --input-type=module <<'JS'
-          import fs from 'node:fs/promises';
-          import {createHash} from 'node:crypto';
-          import {videoWikiClient} from './src/services/wikiwiki.js';
-          const wiki=videoWikiClient();
-          const dir='work/liver-notice-migration';
-          const current=await wiki.get('FrontPage/重要なお知らせ/マスター');
-          const approved=await fs.readFile('work/approved-liver-notice-plan/master-after.wiki','utf8');
-          await fs.writeFile(dir+'/master-current.wiki',current);
-          await fs.writeFile(dir+'/master-approved.wiki',approved);
-          console.log(JSON.stringify({phase:'master-inspection',sha256:createHash('sha256').update(current).digest('hex'),matches:current===approved}));
-          JS
-          diff -u work/liver-notice-migration/master-approved.wiki work/liver-notice-migration/master-current.wiki > work/liver-notice-migration/master.diff || test "$?" = 1
+        run: node src/migrations/resume-liver-notices.js
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -44,6 +44,17 @@ export function matchesAfter(actual,expected){
   const a=layoutSignature(actual),e=layoutSignature(expected);
   return !!a&&!!e&&a.source===e.source&&a.counts.length===e.counts.length&&a.counts.every((n,i)=>n<=e.counts[i]);
 }
+// Only the explicitly inspected, documentation-only example edit is accepted.
+export function matchesMaster(actual,expected){
+  if(actual===expected)return true;
+  const from=" &null{TYPE:GOODSLIMIT BOX:PN PERSON:NAKAMOTOOMACHI FRONT:ON BOXTOP:ON SWITCH:OPEN};",to=" &null{TYPE:GOODSLIMIT BOX:PN PERSON:なかもとおまち FRONT:ON BOXTOP:ON SWITCH:OPEN};";
+  const lines=expected.split('\n');
+  const indexes=lines.map((line,i)=>line===from&&lines[i-1]==='--識別子の例'&&lines[i+1]==='--識別子の詳細'?i:-1).filter(i=>i>=0);
+  if(indexes.length!==1)return false;
+  lines[indexes[0]]=to;
+  return actual===lines.join('\n');
+}
+
 export async function run(env=process.env){
   const dir='work/liver-notice-migration',approved='work/approved-liver-notice-plan';
   await fs.mkdir(dir,{recursive:true});
@@ -64,7 +75,7 @@ export async function run(env=process.env){
   const wiki=videoWikiClient({...env,DRY_RUN:'false',VIDEO_WIKI_WRITE_ENABLED:'true'},fetch,{rateLimit:createWikiRateLimit({intervalMs:1500})});
   const guardMaster=async()=>{
     if(hash(await wiki.get('MenuBar'))!==plan.menuHash)throw Error('Roster changed; review needed');
-    if(await wiki.get(MASTER)!==masterAfter)throw Error('Master changed; review needed');
+    if(!matchesMaster(await wiki.get(MASTER),masterAfter))throw Error('Master changed; review needed');
   };
   await guardMaster();
   const results=[{name:MASTER,status:'already-verified'}];
