@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   resume:
-    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Resume approved liver notice migration after anchor normalization'
+    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Resume approved notice migration after responsive layout normalization'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

@@ -10,12 +10,39 @@ const hash=s=>createHash('sha256').update(s).digest('hex');
 const heading=/^(\*{1,3}\[\[お知らせ>FrontPage\/重要なお知らせ\/マスター\]\])(?=\r?$)/gm;
 const withAnchor=/^(\*{1,3}\[\[お知らせ>FrontPage\/重要なお知らせ\/マスター\]\]) \[#[a-z0-9]{8}\](?=\r?$)/gm;
 
+// Parse both sources independently. Only balanced responsive-layout pairs may
+// have their delimiters shortened; preserve every other byte and every boundary.
+function layoutSignature(source){
+  const lines=source.split('\n'),stack=[],counts=[];
+  for(let i=0;i<lines.length;i++){
+    const line=lines[i];
+    if(/^\s*\/\//.test(line))continue;
+    const close=line.match(/^([ \t]*)(\}{2,})([ \t\r]*)$/);
+    if(close){
+      const frame=stack.pop();
+      if(!frame||frame.count!==close[2].length)return null;
+      if(frame.layout)lines[i]=close[1]+'}}'+close[3];
+      continue;
+    }
+    const open=line.match(/^([ \t]*#([^\s({]+)(?:\([^\n]*\))?)(\{{2,})([ \t\r]*)$/);
+    if(open){
+      const count=open[3].length,layout=/^responsive_layout_(?:container|item)$/.test(open[2]);
+      stack.push({count,layout});
+      if(layout){counts.push(count);lines[i]=open[1]+'{{'+open[4];}
+    }
+  }
+  if(stack.length)return null;
+  return {source:lines.join('\n'),counts};
+}
+
 export function matchesAfter(actual,expected){
   if(actual===expected)return true;
-  // Only the newly created notice heading may acquire an anchor. Existing anchors,
-  // other headings, text, spacing, layout and all other bytes must remain exact.
-  if([...expected.matchAll(heading)].length!==1||[...actual.matchAll(withAnchor)].length!==1)return false;
-  return actual.replace(withAnchor,'$1')===expected;
+  // Permit an automatically assigned anchor only when the exact target heading
+  // did not already have one. All pre-existing anchor IDs are retained.
+  if([...expected.matchAll(heading)].length===1&&[...actual.matchAll(withAnchor)].length===1)actual=actual.replace(withAnchor,'$1');
+  if(actual===expected)return true;
+  const a=layoutSignature(actual),e=layoutSignature(expected);
+  return !!a&&!!e&&a.source===e.source&&a.counts.length===e.counts.length&&a.counts.every((n,i)=>n<=e.counts[i]);
 }
 export async function run(env=process.env){
   const dir='work/liver-notice-migration',approved='work/approved-liver-notice-plan';

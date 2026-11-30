@@ -12,3 +12,17 @@ test('accept only WIKIWIKI generated notice anchor',()=>{
  assert.equal(matchesAfter(actual,expected.replace(']]\n',']] [#aaaaaaaa]\n')),false);
  assert.equal(matchesAfter(actual.replace('hd2da00b','invalid'),expected),false);
 });
+
+const wide='#responsive_layout_container{{{{{{{{{{{{\n#responsive_layout_item(8){{{{{{{{{{{\n#flex_box{{\n'+expected+'}}\n}}}}}}}}}}}\n#responsive_layout_item(4){{\nside\n}}\n}}}}}}}}}}}}\n';
+const narrow=wide.replace('#responsive_layout_container{{{{{{{{{{{{','#responsive_layout_container{{{{{{').replace('#responsive_layout_item(8){{{{{{{{{{{','#responsive_layout_item(8){{{{{').replace('\n}}}}}}}}}}}\n','\n}}}}}\n').replace('\n}}}}}}}}}}}}\n','\n}}}}}}\n');
+test('accept only matched responsive layout brace shortening, with or without new heading anchor',()=>{
+ assert.notEqual(narrow,wide);
+ assert.equal(matchesAfter(narrow,wide),true);
+ assert.equal(matchesAfter(narrow.replace(']]\n',']] [#hd2da00b]\n'),wide),true);
+ assert.equal(matchesAfter(wide,narrow),false);
+ assert.equal(matchesAfter(narrow.replace('\n}}}}}\n','\n}}}}\n'),wide),false);
+ assert.equal(matchesAfter(narrow.replace('side','other'),wide),false);
+ assert.equal(matchesAfter(narrow.replace('#flex_box{{','#flex_box{{{').replace('本文\n}}\n','本文\n}}}\n'),wide),false);
+ assert.equal(matchesAfter(narrow.replace('item(8)','item(7)'),wide),false);
+ assert.equal(matchesAfter(narrow.replace('abcd1234','abcd5678'),wide),false);
+});
