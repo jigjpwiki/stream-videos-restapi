@@ -97,6 +97,80 @@ function coveredTweet(legacy,box,name,master){
   const blocks=legacy.trim().split(/\r?\n\s*\r?\n/).filter(Boolean);
   return blocks.length===tweets.length&&blocks.every(b=>/^#fold\([^\n]+\)\{\{\r?\n[^\n]+\r?\n#twitter_tweet\([^\n]+\)\r?\n\}\}$/.test(b.trim()))&&tweets.every(id=>sections.some(x=>x.includes(id)));
 }
+
+// Explicitly reviewed legacy notices from the latest production read-only artifact.
+// Do not guess sale end dates or widen visibility beyond the original individual page.
+const SPECIAL_NOTICES={
+  '花晴りら':[
+    {type:'NEWS',title:'第3回パレデミア学園投票イベント総合1位獲得！',anchor:'m4f01a01',body:"&color(brown){&#9724;&#65038;};[[&size(24){&color(#990099){''第3回パレデミア学園投票イベント総合1位獲得！''};};>https://store.parerdemia.jp/event/019fe924-621a-748c-ad19-ebd453df1ce9/ranking]]"},
+    {type:'GOODSLIMIT',title:'KVアクリルブロック販売中！ 11/30まで',anchor:'m4f01a02',body:"&color(brown){&#9724;&#65038;};''[[&color(#990099){&size(16){KVアクリルブロック販売中！};};>https://share.google/MDP47pPcLFs7dn7Nc]] 11/30まで''"},
+    {type:'GOODSNORMAL',title:'パレデミア学園公式ストア',anchor:'m4f01a03',body:"&color(brown){&#9724;&#65038;};''[[パレデミア学園公式ストア>https://store.parerdemia.jp/products?chars=1a9e6698-0210-4957-be25-3d5dc9ceaf46]]''"},
+  ],
+  '天堂ライラ':[
+    {type:'OTHER',title:'2期生KVグッズ販売中',anchor:'m4f01a04',body:"CENTER:[[&size(20){&color(#ff3300){''2期生KVグッズ販売中''};};:https://store.parerdemia.jp/products?facet=019feaf9-91c7-749d-b75e-0225b2bd7d1a]]"},
+    {type:'OTHER',title:'入学グッズ販売中',anchor:'m4f01a05',body:"CENTER:[[&size(20){&color(#ff3300){''入学グッズ販売中''};};:https://store.parerdemia.jp/products?facet=019f01bb-41dd-73ac-8f89-062125347249]]"},
+  ],
+};
+const GRADUATIONS={
+  '火乃晴るい':{id:'2125529947464765938',alias:'HINOHARUI',others:[]},
+  'なかもとおまち':{id:'2122253349156442163',alias:'NAKAMOTOOMACHI',others:['2120843771000848716','2115433582718304302']},
+};
+function individualSection(name,item,nl){
+  return [
+    '*パレデミア学園 個人お知らせ &null{TYPE:'+item.type+' BOX:PD PERSON:'+name+' FRONT:OFF BOXTOP:OFF SWITCH:OPEN}; [#'+item.anchor+']',
+    '#fold('+item.title+',open){{',item.body,'}}',
+  ].join(nl);
+}
+export function prepareMaster(master){
+  const nl=master.includes('\r\n')?'\r\n':'\n';
+  let sections=master.split(/(?=^\*[^*\r\n])/m);
+  for(const [name,g] of Object.entries(GRADUATIONS)){
+    const matches=sections.map((section,i)=>({section,i})).filter(({section})=>{
+      const h=section.split(/\r?\n/)[0];return h.includes('TYPE:NEWS')&&h.includes('BOX:PN')&&section.includes(g.id)&&/^#twitter_tweet\(/m.test(section);
+    });
+    if(matches.length!==0&&matches.length!==2)throw Error('Unexpected graduation sections: '+name);
+    if(matches.length===2&&(!matches.some(x=>x.section.split(/\r?\n/)[0].includes('SWITCH:OPEN'))||!matches.some(x=>x.section.split(/\r?\n/)[0].includes('SWITCH:CLOSE'))))throw Error('Unexpected graduation switches: '+name);
+    for(const {section,i} of matches){
+      const first=section.split(/\r?\n/)[0];
+      const updated=first.replace(new RegExp(' PERSON:(?:'+escapeRegex(name)+'|'+g.alias+')(?=[ }]|$)','g'),'');
+      sections[i]=updated+section.slice(first.length);
+    }
+  }
+  let next=sections.join('');
+  for(const [name,items] of Object.entries(SPECIAL_NOTICES)){
+    for(const item of items){
+      const expected=individualSection(name,item,nl);
+      const found=next.split(/(?=^\*[^*\r\n])/m).filter(x=>x.split(/\r?\n/)[0].includes('[#'+item.anchor+']'));
+      if(found.length){if(found.length!==1||found[0].trim()!==expected.trim())throw Error('Existing migration section changed: '+name);continue;}
+      // If another editor has independently migrated this same body, do not duplicate it.
+      if(next.split(/(?=^\*[^*\r\n])/m).some(x=>x.split(/\r?\n/)[0].includes('PERSON:'+name+' ')&&x.includes(item.body)))throw Error('Notice already exists under another anchor: '+name);
+      next+=(next.endsWith(nl)?nl:nl+nl)+expected+nl;
+    }
+  }
+  return next;
+}
+function specialReplacement(visible,box,name,master,nl){
+  const g=GRADUATIONS[name];
+  if(g){
+    const rawBlocks=visible.trim().split(/(?=^#fold\()/m).filter(Boolean).map(x=>x.trim());
+    // Only the reviewed complete folds may be removed. Other material must be retained for review.
+    const ids=rawBlocks.map(x=>x.match(/^#fold\([^\n]+\)\{\{\n[^\n]+\n#twitter_tweet\((?:https?:\/\/[^)\n]*\/status\/)?(\d+)\)\n\}\}$/)?.[1]);
+    if(ids.length!==1+g.others.length||!ids.includes(g.id)||g.others.some(id=>!ids.includes(id)))return null;
+    const permanent=rawBlocks[ids.indexOf(g.id)];
+    if(!/卒業/.test(permanent))return null;
+    for(const id of g.others){
+      const match=master.split(/(?=^\*[^*\r\n])/m).some(x=>{const h=x.split(/\r?\n/)[0];return h.includes('BOX:'+box+' ')&&h.includes('SWITCH:OPEN')&&(h.includes('PERSON:'+g.alias+' ')||h.includes('PERSON:'+name+' '))&&x.includes(id);});
+      if(!match)return null;
+    }
+    return permanent.replace(/\n/g,nl)+nl;
+  }
+  const items=SPECIAL_NOTICES[name];
+  if(!items)return null;
+  const content=visible.split('\n').filter(x=>x&&!/^\*{2,3}グッズ情報(?:[（(](?:期間限定|常設)[）)])?(?:\s*\[#[-\w]+\])?$/.test(x));
+  if(content.length!==items.length||items.some(item=>!content.includes(item.body)||!master.includes(individualSection(name,item,master.includes('\r\n')?'\r\n':'\n'))))return null;
+  return '';
+}
+
 export function transform(source,box,name,master) {
   const nl=source.includes('\r\n')?'\r\n':'\n';
   const lines=source.match(/[^\n]*\n|[^\n]+$/g)||[];
@@ -132,6 +206,21 @@ export function transform(source,box,name,master) {
   const newHeading='*'.repeat(h.level)+linked+anchor+nl;
   if(legacy===block&&lines[h.index]===newHeading)return {status:'unchanged',after:source,legacy:''};
   const visible=legacy.split(/\r?\n/).filter(x=>!x.startsWith('//')&&!/^\s*$/.test(x)).join('\n');
+  // Explicit permanent notices stay on the individual page, ahead of the shared include.
+  const isSpecial=Object.hasOwn(GRADUATIONS,name)||Object.hasOwn(SPECIAL_NOTICES,name);
+  if(isSpecial){
+    const normalizedBlock=block.replace(/\r\n/g,'\n').trim();
+    // Idempotence after the complete migration, including permanent notices.
+    const beforeVisible=legacy.replace(/\r\n/g,'\n').trim();
+    if(beforeVisible.includes(normalizedBlock)){
+      const local=beforeVisible.replace(normalizedBlock,'').trim();
+      if(!local&&!GRADUATIONS[name]||GRADUATIONS[name]&&local.includes(GRADUATIONS[name].id)&&local.includes('卒業')&&!local.includes('#includex('))return {status:'unchanged',after:source,legacy:''};
+    }
+    const permanent=specialReplacement(visible,box,name,master,nl);
+    if(permanent===null)return {status:'hold',reason:'個別確認済み告知の内容が変更されたため再確認',legacy};
+    const after=lines.slice(0,h.index).join('')+newHeading+permanent+block+(end===lines.length?'':nl)+lines.slice(end).join('');
+    return {status:after===source?'unchanged':'replace',after,legacy};
+  }
   const graduation=/卒業|引退|退学|活動終了|契約終了/.test(visible);
   if(graduation)return {status:'hold',reason:'永続掲載告知とマスター重複の整理が必要',legacy};
   const emptyOrTemplate=visible.split('\n').every(x=>!x||/^\*{2,3}グッズ情報(?:[（(]期間限定[）)])?(?:\s*\[#[-\w]+\])?$/.test(x)||x==="CENTER:&size(16){''現在グッズ情報はありません''};"||x==="常設グッズ及び過去のグッズについては''[[グッズ関連>#goods]]''ページをご覧ください。");
@@ -148,8 +237,9 @@ export async function run(env=process.env) {
   const mode=env.MIGRATION_MODE||'plan';
   if(!['plan','apply'].includes(mode))throw Error('Invalid mode');
   const wiki=videoWikiClient({...env,DRY_RUN:mode==='apply'?'false':'true',VIDEO_WIKI_WRITE_ENABLED:mode==='apply'?'true':'false'},fetch,{rateLimit:createWikiRateLimit({intervalMs:1500})});
-  const menu=await wiki.get('MenuBar'),master=await wiki.get(MASTER);
-  await fs.writeFile(dir+'/MenuBar.wiki',menu);await fs.writeFile(dir+'/master.wiki',master);
+  const menu=await wiki.get('MenuBar'),masterBefore=await wiki.get(MASTER);
+  const master=prepareMaster(masterBefore);
+  await fs.writeFile(dir+'/MenuBar.wiki',menu);await fs.writeFile(dir+'/master.wiki',masterBefore);await fs.writeFile(dir+'/master-after.wiki',master);
   const {roster,warnings}=rosterFromMenu(menu);
   if(!master.includes('SWITCH:OPEN')||!master.includes('PERSON:'))warnings.push('マスター形式を確認できない');
   const entries=[];
@@ -167,16 +257,25 @@ export async function run(env=process.env) {
       if(error?.status===429){warnings.push('Wiki API 429: 残件未処理');break;}
     }
   }
-  const plan={version:1,menuHash:hash(menu),masterHash:hash(master),roster,warnings,entries};
+  const plan={version:1,menuHash:hash(menu),masterHash:hash(masterBefore),masterAfterHash:hash(master),roster,warnings,entries};
   const planSha=hash(JSON.stringify(plan));
   await writeJson('plan.json',{planSha,...plan});
-  console.log(JSON.stringify({mode,planSha,targets:roster.length,scanned:entries.length,replace:entries.filter(x=>x.status==='replace').length,insert:entries.filter(x=>x.status==='insert').length,holds:entries.filter(x=>x.status==='hold').length,warnings, groups:Object.fromEntries(Object.keys(BOXES).map(b=>[b,roster.filter(x=>x.box===b).length])), holdsDetail:entries.filter(x=>x.status==='hold').map(({name,reason})=>({name,reason}))}));
+  console.log(JSON.stringify({mode,planSha,targets:roster.length,scanned:entries.length,replace:entries.filter(x=>x.status==='replace').length,insert:entries.filter(x=>x.status==='insert').length,holds:entries.filter(x=>x.status==='hold').length,warnings, masterChanged:master!==masterBefore, groups:Object.fromEntries(Object.keys(BOXES).map(b=>[b,roster.filter(x=>x.box===b).length])), holdsDetail:entries.filter(x=>x.status==='hold').map(({name,reason})=>({name,reason}))}));
   if(mode==='plan')return;
-  if(warnings.length||entries.length!==roster.length)throw Error('Incomplete plan; no writes');
+  if(warnings.length||entries.length!==roster.length||entries.some(x=>x.status==='hold'))throw Error('Incomplete or held plan; no writes');
   if(!env.MIGRATION_PLAN_SHA||env.MIGRATION_PLAN_SHA!==planSha)throw Error('Plan hash mismatch; no writes');
   const results=[];await writeJson('apply-results.json',results);
   // Re-check roster/master before first mutation.
   if(hash(await wiki.get('MenuBar'))!==plan.menuHash||hash(await wiki.get(MASTER))!==plan.masterHash)throw Error('Master or roster changed; no writes');
+  if(master!==masterBefore){
+    const result=await guardedEdit({wiki,page:MASTER,dryRun:false,writeEnabled:true,save:async()=>{},transform:before=>{
+      if(hash(before)!==plan.masterHash)throw Error('Master changed');
+      const after=prepareMaster(before);
+      if(hash(after)!==plan.masterAfterHash)throw Error('Master plan changed');
+      return after;
+    }});
+    results.push({name:MASTER,status:result.written?'verified':'unchanged'});await writeJson('apply-results.json',results);
+  }
   for(const entry of entries){
     if(entry.status==='hold'){results.push({name:entry.name,status:'hold',reason:entry.reason});await writeJson('apply-results.json',results);continue;}
     if(entry.status==='unchanged'){results.push({name:entry.name,status:'unchanged'});await writeJson('apply-results.json',results);continue;}
