@@ -270,10 +270,10 @@
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
     },
     "UCqcnlq8uJqnGml6hcIrMCZw": {
-      "lastAttemptAt": "2026-11-30T00:35:22.107Z",
-      "status": "failed",
-      "failures": 1,
-      "lastSuccessAt": "2026-11-29T22:15:11.847Z",
+      "lastAttemptAt": "2026-11-30T00:55:10.346Z",
+      "status": "success",
+      "failures": 0,
+      "lastSuccessAt": "2026-11-30T00:55:10.346Z",
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
     "UCrB-SfrqB5ChY8aAT99grXw": {
