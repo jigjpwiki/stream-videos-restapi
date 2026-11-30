@@ -69337,7 +69337,24 @@
       "actualStartTime": "2026-11-17T15:59:42Z",
       "actualEndTime": "2026-11-17T19:19:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-30T13:25:19.989Z",
+      "fetchedAt": "2026-11-30T15:45:17.718Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "a1iWyYTkDuU",
+      "title": "【お疲れ様会】11月も応援ありがとうだよー！！【フローレ・ブランカ/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=a1iWyYTkDuU",
+      "publishedAt": "2026-11-30T13:44:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/a1iWyYTkDuU/mqdefault.jpg?v=6b0d7dbe",
+      "channelId": "UCNb9zRVc1coFKxJAn9lVtsw",
+      "channelTitle": "フローレ・ブランカ【パレデミア学園】",
+      "duration": "PT53M49S",
+      "durationSeconds": 3229,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-11-30T14:02:01Z",
+      "actualEndTime": "2026-11-30T14:55:50Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-11-30T15:45:17.718Z",
       "pendingIngestion": false
     }
   ],
