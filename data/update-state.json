@@ -4,10 +4,10 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-11-30T06:25:13.197Z",
+      "lastAttemptAt": "2026-11-30T08:45:15.379Z",
       "status": "success",
       "failures": 0,
-      "lastSuccessAt": "2026-11-30T06:25:13.197Z",
+      "lastSuccessAt": "2026-11-30T08:45:15.379Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UC0H7dRRqhfOifbYQ2TURdAg": {
@@ -74,8 +74,8 @@
       "firstAttemptAt": "2026-11-10T10:04:59.454Z"
     },
     "UCa1C15g_z1k5oQIYCeD2Hdw": {
-      "lastAttemptAt": "2026-11-30T06:25:13.197Z",
-      "lastSuccessAt": "2026-11-30T06:25:13.197Z",
+      "lastAttemptAt": "2026-11-30T08:45:15.379Z",
+      "lastSuccessAt": "2026-11-30T08:45:15.379Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T10:15:04.258Z"
@@ -221,15 +221,15 @@
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
     "UCldoz5HLh6BMW29HGnRpC0Q": {
-      "lastAttemptAt": "2026-11-30T06:25:13.197Z",
-      "lastSuccessAt": "2026-11-30T06:25:13.197Z",
+      "lastAttemptAt": "2026-11-30T08:45:15.379Z",
+      "lastSuccessAt": "2026-11-30T08:45:15.379Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:27:15.566Z"
     },
     "UCn67GGb_NB7P17BVTduGkEw": {
-      "lastAttemptAt": "2026-11-30T06:25:13.197Z",
-      "lastSuccessAt": "2026-11-30T06:25:13.197Z",
+      "lastAttemptAt": "2026-11-30T08:45:15.379Z",
+      "lastSuccessAt": "2026-11-30T08:45:15.379Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:27:15.566Z"
@@ -340,8 +340,8 @@
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UCxAVEiT5nj07iqZo4Ymka0Q": {
-      "lastAttemptAt": "2026-11-30T06:25:13.197Z",
-      "lastSuccessAt": "2026-11-30T06:25:13.197Z",
+      "lastAttemptAt": "2026-11-30T08:45:15.379Z",
+      "lastSuccessAt": "2026-11-30T08:45:15.379Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
