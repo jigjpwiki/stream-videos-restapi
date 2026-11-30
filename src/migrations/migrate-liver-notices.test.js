@@ -38,3 +38,14 @@ test('known master tweet permits replacing the original complete fold',()=>{
  const master='*告知 &null{TYPE:GOODSLIMIT BOX:PD PERSON:黄金つむぎ SWITCH:OPEN};\n#fold(販売,open){{\n販売\n#twitter_tweet(12345)\n}}\n';
  assert.equal(transform(src,'PD','黄金つむぎ',master).status,'replace');
 });
+
+test('do not turn full-body image subsection into child of notice',()=>{
+ const src='プロフィール\n**全身画像 [#e507758c]\n画像\n*[[動画一覧>./動画一覧]] [#videos]\n動画\n';
+ const a=transform(src,'PD','雛菊のん','');
+ assert.equal(a.status,'insert');assert.ok(a.after.indexOf('画像\n*[[お知らせ>')>0);assert.ok(a.after.endsWith('*[[動画一覧>./動画一覧]] [#videos]\n動画\n'));
+});
+test('restore existing commented heading anchor without losing the commented tweet',()=>{
+ const src='プロフィール\n//*お知らせ [#xdf7babb]\n//#twitter_tweet(12345)\n\n*紹介\n本文\n';
+ const a=transform(src,'TB','秋桜しゅお','');
+ assert.equal(a.status,'insert');assert.ok(a.after.includes('*[[お知らせ>FrontPage/重要なお知らせ/マスター]] [#xdf7babb]'));assert.ok(a.after.includes('//#twitter_tweet(12345)'));assert.ok(!a.after.includes('//*お知らせ'));
+});

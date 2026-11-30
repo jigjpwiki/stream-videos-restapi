@@ -109,9 +109,17 @@ export function transform(source,box,name,master) {
   const block=comment+nl+include+nl;
   const linked='[[お知らせ>'+MASTER+']]';
   if(!matches.length){
-    const anchor=headings.find(x=>x.title==='目次')||headings.find(x=>/^(紹介|人物紹介)$/.test(x.title))||headings.find(x=>x.title==='全身画像');
+    // A level-two 全身画像 heading must not become a child of the new notice.
+    const image=headings.find(x=>x.title==='全身画像');
+    const anchor=headings.find(x=>x.title==='目次'&&x.level===1)||headings.find(x=>/^(紹介|人物紹介)$/.test(x.title)&&x.level===1)||(image&&headings.find(x=>x.index>image.index&&x.level===1));
     if(!anchor)return {status:'hold',reason:'挿入位置が不明'};
     if(source.includes(MASTER))return {status:'hold',reason:'既存のマスター参照位置が不明'};
+    // Restore an explicitly commented notice heading at its original position, preserving its anchor and any historical comment.
+    const commented=lines.map((line,index)=>({index,m:trimLine(line).match(/^\/\/(\*お知らせ)(\s*\[#[-\w]+\]\s*)?$/)})).filter(x=>x.m&&x.index<anchor.index);
+    if(commented.length===1&&name==='秋桜しゅお'){
+      const c=commented[0];const heading='*'+linked+(c.m[2]?.trimEnd()||'')+nl;
+      return {status:'insert',after:lines.slice(0,c.index).join('')+heading+block+nl+lines.slice(c.index+1).join(''),legacy:lines[c.index]};
+    }
     return {status:'insert',after:lines.slice(0,anchor.index).join('')+'*'+linked+nl+block+nl+lines.slice(anchor.index).join(''),legacy:''};
   }
   const h=matches[0];
