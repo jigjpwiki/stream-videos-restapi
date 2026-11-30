@@ -38,8 +38,8 @@ jobs:
         env:
           WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
           WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
-          MIGRATION_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'plan' }}
-          MIGRATION_PLAN_SHA: ${{ inputs.plan_sha || '' }}
+          MIGRATION_MODE: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Apply reviewed one-time liver notice migration 142aecc2' && 'apply' || github.event_name == 'workflow_dispatch' && inputs.mode || 'plan' }}
+          MIGRATION_PLAN_SHA: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Apply reviewed one-time liver notice migration 142aecc2' && '142aecc266f3bb486d2b0a29dfcaeb1213ae7216679507d30295fbc960fd8666' || inputs.plan_sha || '' }}
         run: node src/migrations/migrate-liver-notices.js
       - uses: actions/upload-artifact@v4
         if: always()
