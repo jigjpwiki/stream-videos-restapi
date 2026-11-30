@@ -1,0 +1,26 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {rosterFromMenu,transform,includeLine,MASTER} from './migrate-liver-notices.js';
+test('only configured active groups, not retired or Palette Project',()=>{
+ const menu='*データベース\n**[[ProForma Nova]]\n&ref(銘兎目あう/face.png);[[銘兎目あう]]\n**パレデミア学園\n&ref(黄金つむぎ/face.png);[[黄金つむぎ]]\n&ref(彼方ルカ/face.png);\n**VTuber登龍門\n&ref(秋桜しゅお/face.png);\n**Palette Project\n&ref(七海ロナ/face.png);\n**jig.jp所属\n&ref(変幻リメ/face.png);\n';
+ const r=rosterFromMenu(menu);assert.deepEqual(r.warnings,[]);assert.equal(r.roster.length,4);assert.ok(!r.roster.some(x=>x.name==='彼方ルカ'||x.name==='七海ロナ'));
+});
+test('exact person and open mode, no box top dependency',()=>{
+ const s=includeLine('PN','銘兎目あう','PERSON:METOMEAU FRONT:ON');
+ assert.match(s,/銘兎目あう\|METOMEAU/);assert.ok(s.includes('SWITCH:OPEN'));assert.ok(!s.includes('BOXTOP'));assert.ok(!s.includes('FRONT:'));assert.ok(s.includes(MASTER));
+});
+test('replace only notice; keep heading anchor and adjacent content',()=>{
+ const src='*お知らせ [#abcd]\n#fold(告知,open){{\n旧情報\n}}\n\n*目次\n#contents\n*紹介\n本文\n';
+ const a=transform(src,'PD','黄金つむぎ','');assert.equal(a.status,'replace');assert.match(a.after,/\*お知らせ \[#abcd\]/);assert.ok(a.after.endsWith('*目次\n#contents\n*紹介\n本文\n'));assert.ok(!a.after.includes('旧情報'));assert.ok(a.legacy.includes('旧情報'));
+});
+test('insert before contents and preserve everything else',()=>{
+ const src='プロフィール表\n*目次\n#contents\n*紹介\n本文\n';
+ const a=transform(src,'PD','黄金つむぎ','');assert.equal(a.status,'insert');assert.ok(a.after.startsWith('プロフィール表\n*お知らせ\n'));assert.ok(a.after.endsWith('*目次\n#contents\n*紹介\n本文\n'));
+});
+test('holds for permanent notices, ambiguous boundaries, and missing insertion anchors',()=>{
+ for(const src of ['*お知らせ\n卒業のお知らせ\n*紹介\n本文\n','*お知らせ\n#fold(A,open){{\n*紹介\n','*その他\n本文\n','*お知らせ\nA\n*おしらせ\nB\n'])assert.equal(transform(src,'PD','黄金つむぎ','').status,'hold');
+});
+test('repeat transformation is a no-op',()=>{
+ const a=transform('*お知らせ\n*目次\n#contents\n','PD','黄金つむぎ','');
+ assert.equal(transform(a.after,'PD','黄金つむぎ','').status,'unchanged');
+});

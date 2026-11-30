@@ -1,0 +1,50 @@
+name: One-time liver notice migration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/migrate-liver-notices.yml'
+      - 'src/migrations/migrate-liver-notices.js'
+      - 'src/migrations/migrate-liver-notices.test.js'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = read only / apply = apply exact reviewed plan'
+        type: choice
+        options: [plan, apply]
+        default: plan
+      plan_sha:
+        description: 'Required for apply: planSha from reviewed plan.json'
+        type: string
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: wiki-writer
+  cancel-in-progress: false
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev
+      - run: node --test src/migrations/migrate-liver-notices.test.js
+      - name: Generate reviewed plan or apply
+        env:
+          WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
+          WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
+          MIGRATION_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'plan' }}
+          MIGRATION_PLAN_SHA: ${{ inputs.plan_sha || '' }}
+        run: node src/migrations/migrate-liver-notices.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: liver-notice-migration-${{ github.run_id }}
+          path: work/liver-notice-migration/
+          if-no-files-found: ignore
+          retention-days: 14
