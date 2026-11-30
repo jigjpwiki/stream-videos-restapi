@@ -4,27 +4,17 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/migrate-liver-notices.yml'
-      - 'src/migrations/migrate-liver-notices.js'
-      - 'src/migrations/migrate-liver-notices.test.js'
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: 'plan = read only / apply = apply exact reviewed plan'
-        type: choice
-        options: [plan, apply]
-        default: plan
-      plan_sha:
-        description: 'Required for apply: planSha from reviewed plan.json'
-        type: string
-        default: ''
+      - 'src/migrations/resume-liver-notices.js'
+      - 'src/migrations/resume-liver-notices.test.js'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: wiki-writer
   cancel-in-progress: false
 jobs:
-  migrate:
-    if: github.ref == 'refs/heads/main'
+  resume:
+    if: github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Resume approved liver notice migration after anchor normalization'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -33,34 +23,19 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --omit=dev
-      - run: node --test src/migrations/migrate-liver-notices.test.js
-      - name: Inspect first individual page and master (read only)
-        if: github.event_name == 'push' && github.event.head_commit.message == 'Inspect partial notice migration without writes'
+      - run: node --test src/migrations/migrate-liver-notices.test.js src/migrations/resume-liver-notices.test.js
+      - name: Retrieve original approved plan
+        uses: actions/download-artifact@v4
+        with:
+          name: liver-notice-migration-46418823945
+          run-id: 46418823945
+          github-token: ${{ github.token }}
+          path: work/approved-liver-notice-plan/
+      - name: Resume only approved changes
         env:
           WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
           WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
-        run: |
-          node --input-type=module <<'JS'
-          import fs from 'node:fs/promises';
-          import {createHash} from 'node:crypto';
-          import {videoWikiClient} from './src/services/wikiwiki.js';
-          const wiki=videoWikiClient();
-          const dir='work/liver-notice-migration';
-          await fs.mkdir(dir,{recursive:true});
-          for(const [name,file] of [['真昼ねる','first-current.wiki'],['FrontPage/重要なお知らせ/マスター','master-current.wiki']]){
-            const source=await wiki.get(name);
-            await fs.writeFile(dir+'/'+file,source);
-            console.log(JSON.stringify({name,sha256:createHash('sha256').update(source).digest('hex'),noticeHeading:source.split('\n').find(x=>x.startsWith('*[[お知らせ>FrontPage/重要なお知らせ/マスター]]'))||null}));
-          }
-          JS
-      - name: Generate reviewed plan or apply
-        if: github.event_name != 'push' || github.event.head_commit.message != 'Inspect partial notice migration without writes'
-        env:
-          WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
-          WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
-          MIGRATION_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'plan' }}
-          MIGRATION_PLAN_SHA: ${{ inputs.plan_sha || '' }}
-        run: node src/migrations/migrate-liver-notices.js
+        run: node src/migrations/resume-liver-notices.js
       - uses: actions/upload-artifact@v4
         if: always()
         with:
