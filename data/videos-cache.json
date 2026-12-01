@@ -70684,7 +70684,7 @@
       "actualStartTime": "2026-11-18T10:59:49Z",
       "actualEndTime": "2026-11-18T12:51:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70701,7 +70701,7 @@
       "actualStartTime": "2026-11-21T12:59:24Z",
       "actualEndTime": "2026-11-21T15:02:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70735,7 +70735,7 @@
       "actualStartTime": "2026-11-23T12:02:43Z",
       "actualEndTime": "2026-11-23T14:10:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70752,7 +70752,7 @@
       "actualStartTime": "2026-11-24T16:00:01Z",
       "actualEndTime": "2026-11-24T18:05:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70769,7 +70769,7 @@
       "actualStartTime": "2026-11-26T13:00:36Z",
       "actualEndTime": "2026-11-26T16:28:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70786,7 +70786,7 @@
       "actualStartTime": "2026-11-28T06:58:35Z",
       "actualEndTime": "2026-11-28T10:14:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -70803,7 +70803,24 @@
       "actualStartTime": "2026-11-30T12:30:50Z",
       "actualEndTime": "2026-11-30T15:39:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "93GBJWntCtQ",
+      "title": "【キミガシネ多数決デスゲーム】＃17　4階に降りれた。【夜雨ねむる】",
+      "url": "https://www.youtube.com/watch?v=93GBJWntCtQ",
+      "publishedAt": "2026-12-01T11:52:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/93GBJWntCtQ/mqdefault.jpg?v=6b0eb4e2",
+      "channelId": "UC1hxdM37vjjqr-IfZuDn1iw",
+      "channelTitle": "夜雨ねむる【パレデミア学園】",
+      "duration": "PT3H36M13S",
+      "durationSeconds": 12973,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-01T12:00:00Z",
+      "actualEndTime": "2026-12-01T15:36:13Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     }
   ],
@@ -73389,7 +73406,7 @@
       "actualStartTime": "2026-11-17T11:05:16Z",
       "actualEndTime": "2026-11-17T16:45:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -73406,7 +73423,7 @@
       "actualStartTime": "2026-11-18T11:07:49Z",
       "actualEndTime": "2026-11-18T15:24:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -73423,7 +73440,7 @@
       "actualStartTime": "2026-11-21T07:09:17Z",
       "actualEndTime": "2026-11-21T13:26:30Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -73440,7 +73457,7 @@
       "actualStartTime": "2026-11-23T11:10:53Z",
       "actualEndTime": "2026-11-23T17:04:04Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -73457,7 +73474,7 @@
       "actualStartTime": "2026-11-28T12:09:18Z",
       "actualEndTime": "2026-11-28T19:00:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     },
     {
@@ -73474,7 +73491,7 @@
       "actualStartTime": "2026-11-29T11:03:20Z",
       "actualEndTime": "2026-11-29T17:39:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-01T15:05:20.486Z",
+      "fetchedAt": "2026-12-01T17:15:17.221Z",
       "pendingIngestion": false
     }
   ],

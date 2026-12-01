@@ -4,10 +4,10 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-12-01T15:05:20.486Z",
+      "lastAttemptAt": "2026-12-01T17:15:17.221Z",
       "status": "success",
       "failures": 0,
-      "lastSuccessAt": "2026-12-01T15:05:20.486Z",
+      "lastSuccessAt": "2026-12-01T17:15:17.221Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UC0H7dRRqhfOifbYQ2TURdAg": {
@@ -25,8 +25,8 @@
       "firstAttemptAt": "2026-11-10T09:34:54.385Z"
     },
     "UC1hxdM37vjjqr-IfZuDn1iw": {
-      "lastAttemptAt": "2026-12-01T15:05:20.486Z",
-      "lastSuccessAt": "2026-12-01T15:05:20.486Z",
+      "lastAttemptAt": "2026-12-01T17:15:17.221Z",
+      "lastSuccessAt": "2026-12-01T17:15:17.221Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T09:34:54.385Z"
@@ -74,8 +74,8 @@
       "firstAttemptAt": "2026-11-10T10:04:59.454Z"
     },
     "UCa1C15g_z1k5oQIYCeD2Hdw": {
-      "lastAttemptAt": "2026-12-01T15:05:20.486Z",
-      "lastSuccessAt": "2026-12-01T15:05:20.486Z",
+      "lastAttemptAt": "2026-12-01T17:15:17.221Z",
+      "lastSuccessAt": "2026-12-01T17:15:17.221Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T10:15:04.258Z"
@@ -270,9 +270,9 @@
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
     },
     "UCqcnlq8uJqnGml6hcIrMCZw": {
-      "lastAttemptAt": "2026-12-01T15:05:20.486Z",
-      "status": "success",
-      "failures": 0,
+      "lastAttemptAt": "2026-12-01T17:15:17.221Z",
+      "status": "failed",
+      "failures": 1,
       "lastSuccessAt": "2026-12-01T15:05:20.486Z",
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
