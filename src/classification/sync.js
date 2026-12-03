@@ -4,6 +4,7 @@ import {createWikiRateLimit} from '../services/wikiHttp.js';
 import {transferToCloudflare,digest} from './custody.js';
 import { savePreview } from '../services/preview.js';
 import { readFile, writeFile, mkdir, rename } from 'node:fs/promises';
+import { loadLivers } from '../config/livers.js';
 import { join } from 'node:path';
 import { requestErrorDetails, HttpRequestError } from '../schedule/http.js';
 import { videoWikiClient, guardedEdit, WikiPageNotFoundError } from '../services/wikiwiki.js';
@@ -26,7 +27,7 @@ export async function runClassifications({env=process.env,livers,cache,state,wik
 }={}) {
   if(env.CLASSIFIER_SYNC_ENABLED!=='true')return {skipped:true};
   const dryRun=env.DRY_RUN!=='false'||env.VIDEO_WIKI_WRITE_ENABLED!=='true';
-  livers??=JSON.parse(await readFile(new URL('../config/livers.json',import.meta.url)));
+  livers??=await loadLivers();
   cache=structuredClone(cache??await loadCache());
   if(!state) {try {state=JSON.parse(await readFile('data/classification-state.json'));}catch(e){if(e.code!=='ENOENT')throw e;state={};}}
   state=structuredClone(state);

@@ -1,7 +1,7 @@
 # 未分類動画をCloudflareで保管する（操作安定化PRに続くPR2）
 
 通常の分類画面・認証・共通writerは維持し、未分類の正本をSQLite Durable Objectに移す。
-Wikiには確定カテゴリだけを掲載する。既存73ページの過去行と、新着未確定動画の両方が対象。
+Wikiには確定カテゴリだけを掲載する。登録全ページの過去行と、新着未確定動画の両方が対象。
 このPRでは本番デプロイ、移管、Wiki書込み、Variables/Secrets変更を実施しない。
 
 ## フラグと既存運用への影響
@@ -13,7 +13,7 @@ Wikiには確定カテゴリだけを掲載する。既存73ページの過去�
 |Actions `CLASSIFIER_CUSTODY_READ_ENABLED`|false|取下げ済み/分類済みIDの読取照合。切替後は停止・rollback時もtrueを維持|
 |`CLASSIFIER_CUSTODY_BATCH_SIZE`|10|1回の移管上限（1〜50動画）|
 |`CLASSIFIER_INGEST_BATCH_SIZE`|10|1ライバーの新着直接登録上限（1〜50動画）|
-|`CLASSIFIER_SCAN_ALL`|false|Dry Run時のみ73ページ全件を巡回。liveは従来の最大5ページ|
+|`CLASSIFIER_SCAN_ALL`|false|Dry Run時のみ登録全ページを巡回。liveは従来の最大5ページ|
 
 既存のDRY_RUN/VIDEO_WIKI_WRITE_ENABLED/CLASSIFIER_SYNC_ENABLEDも必要。
 両custodyフラグが無効なら既存Wiki経由の処理を維持する。READも既定falseなので、
@@ -23,7 +23,7 @@ Wikiには確定カテゴリだけを掲載する。既存73ページの過去�
 
 ## 既存行の段階的移管
 
-1. 73人（disabledを含む）のWikiを5ページずつ読む。404は警告、その他の障害は失敗。
+1. 登録ライバー全員（disabledを含む）のWikiを5ページずつ読む。404は警告、その他の障害は失敗。
 2. 対象見出しの動画行だけをimportする。元行の文字列、ID、ライバー/ページ、詳細メタデータを保持。
    既存のchoice/revision/receipt/分類prepare/historyは変更せず、既存行の版もoriginalLines等で保持する。
 3. 対象を最新Wikiから再取得。重複、元行不一致、人間による分類との競合は保留する。
@@ -75,7 +75,7 @@ CF障害・登録確認失敗・登録上限到達・Wiki障害の対象はsucce
 ## Dry Run・照合レポート
 
 接続先/Secretsを安全な環境変数で指定して`npm run classifier:migration:dry`を実行する。
-DRY_RUN=trueを強制し、73ページを全巡回する。CFのqueue読取、Wiki/必要なYouTube詳細取得だけを行い、
+DRY_RUN=trueを強制し、登録全ページを巡回する。CFのqueue読取、Wiki/必要なYouTube詳細取得だけを行い、
 Wiki・DO・キャッシュ・scan cursor・state branchを変更しない。
 取下げ差分はページごとにまとめて保存し、全件Dry Runのartifact量を抑える。
 Dry Runの予定件数はWikiの候補数であり、実際のDO永続化の保証ではない。実移管は各件を別GETで検証する。
@@ -93,7 +93,7 @@ source/hash/行データはartifact/認証されたAPIに限定し、診断ロ�
 2. 既存DOのバックアップ/履歴保持を確認し、CUSTODY_ENABLED=falseのままPR2 Workerを手動deployする。
    コマンドは`npx wrangler deploy --config ops/classifier/wrangler.jsonc`。同じDO binding/名前/v1 migrationを維持する。
 3. CLASSIFIER_CUSTODY_READ_ENABLED=trueを設定して、新APIの読取と既存動画更新を確認する。
-   その後、書込みガードを無効のまま全73ページのDry Runを行い、diff・対象数・404・エラーを確認する。
+   その後、書込みガードを無効のまま登録全ページのDry Runを行い、diff・対象数・404・エラーを確認する。
 4. データ保全テストとDry Runが成功し、書込みの運用承認が得られた後だけ、
    WorkerのCUSTODY_ENABLED=true、ActionsのCLASSIFIER_CUSTODY_ENABLED=trueを設定する。
    VIDEO_WIKI_WRITE_ENABLED/DRY_RUNの既存ガードも確認。最初はCUSTODY_BATCH_SIZE=1〜数件で開始する。

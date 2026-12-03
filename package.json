@@ -10,6 +10,7 @@
     "update": "node src/index.js",
     "update:dry": "DRY_RUN=true node src/index.js",
     "test": "node --test",
+    "livers:check": "node --test tests/videos/livers.test.js",
     "schedule": "node src/schedule/index.js",
     "schedule:dry": "DRY_RUN=true node src/schedule/index.js",
     "schedule:demo": "node src/schedule/index.js --fixture tests/schedule/fixture.json",

@@ -1,7 +1,8 @@
 import {createWikiRateLimit,isWikiRateLimited} from '../services/wikiHttp.js';
 import {requestErrorDetails} from '../schedule/http.js';
 import {classifierClient} from '../classification/sync.js';
-import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
+import { loadLivers } from '../config/livers.js';
 import { loadState, saveState, loadCache, saveCache } from '../services/storage.js';
 import { videoWikiClient } from '../services/wikiwiki.js';
 import { getChannelVideos, quotaRequest } from '../services/youtube.js';
@@ -32,7 +33,7 @@ export async function runVideos({ env = process.env, now = new Date(), livers, s
   const intervalHours = positiveInt(env.VIDEO_INTERVAL_HOURS, 2, 168);
   const { request, usage } = quotaRequest(positiveInt(env.VIDEO_QUOTA_BUDGET, 40, 50));
   const dryRun = env.DRY_RUN !== 'false' || env.VIDEO_WIKI_WRITE_ENABLED !== 'true';
-  livers ??= JSON.parse(await readFile(new URL('../config/livers.json', import.meta.url)));
+  livers ??= await loadLivers();
   state = structuredClone(state ?? await loadState());
   cache = structuredClone(cache ?? await loadCache());
   state.version = 2; state.channels ??= {};

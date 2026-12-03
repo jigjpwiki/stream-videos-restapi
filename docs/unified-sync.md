@@ -8,20 +8,20 @@ Workerの権限変更、Cloudflare deploy、本番Wikiへの書込みはこの�
 
 ## 人数と既定値
 
-`src/config/livers.json` の73人中52人がenabled、21人がdisabled（テストで固定確認）。
+ルートの `00-livers.json` を唯一の登録ファイルとする。登録人数は可変であり、テストは件数ではなく必須項目・型・チャンネルIDとWikiページ名の重複を検証する。
 BATCH_SIZE=5、DAYS_BACK=14、VIDEO_INTERVAL_HOURS=2を全入口で統一。
 2時間経過したライバーのみ、最も長く試行していない順に最大5人取得。
 未取得・失敗も期限対象。試行日時で公平に並べるので恒久的なエラーが他者を占有しない。
 失敗時にlastSuccessAtは進めず、正常者が期限内なら次の10分起動で再試行する。
-52人初回巡回には11 tick（約110分）が必要。毎回全員を取得しない。
+有効53人の初回巡回は既定5人/tickなら11 tick（約110分）が目安。対象数に応じて変動し、毎回全員を取得しない。
 旧lastIndexは移行時に無視し、証拠のない成功日時を生成しない。
 
 ## APIクォータ
 
-従来search.listは100 units/request、videos.listは1。52人×12回/日なら最低63,024 units/日。
+従来search.listは100 units/request、videos.listは1。旧52人構成で12回/日なら最低63,024 units/日。
 旧cron実効5人×12回でも最低6,060、手動既定30人なら36,360（他ジョブ・追加pageは別）。
 新方式はchannels.listでuploads ID取得（1）、playlistItems.listで一覧（1/page）、videos.list（1/50件）。
-52人×12巡回×3 = 約1,872 units/日（各一覧・詳細1page時）。
+有効人数×12巡回×3（各一覧・詳細1page時）。53人の場合は約1,908 units/日。
 10分tickあたり全動画取得の物理HTTP試行を最大40 unitsに制限（再試行も計数）、最大5,760/日。
 移行中の旧cron分は最大480/日が別に必要。配信スケジュールのvideos.listは別枠。
 通常10,000/日の標準枠を前提とする計算であり、実プロジェクトの残量を取得するAPIではない。

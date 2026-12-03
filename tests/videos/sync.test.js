@@ -13,10 +13,9 @@ const livers = [0,1,2,3].map(n => ({ name: `L${n}`, youtubeChannelId: `UC${n}`, 
 const source = '**ライブ配信（アーカイブ） [#archives]\n**投稿動画 [#edited_videos]\n***Shorts動画 [#shorts]\n';
 const video = { videoId:'abcdefghijk',title:'Original title',url:'https://www.youtube.com/watch?v=abcdefghijk',publishedAt:'2026-10-31T16:00:00Z',videoType:'normal',durationSeconds:200 };
 async function temporary(fn) { const output = await mkdtemp(join(tmpdir(),'video-test-'));try {return await fn(output);} finally {await rm(output,{recursive:true,force:true});} }
-test('inventory: 73 configured / 52 enabled / 21 disabled; defaults are validated',async()=>{
- const config=JSON.parse(await readFile(new URL('../../src/config/livers.json',import.meta.url)));
- assert.equal(config.length,73);assert.equal(config.filter(l=>l.enabled).length,52);
- assert.equal(new Set(config.map(l=>l.youtubeChannelId)).size,73);
+test('batch size validation is independent of configured liver count',()=>{
+ assert.equal(positiveInt(undefined,5,52),5);
+ assert.equal(positiveInt('52',5,52),52);
  for(const v of ['x','0','-1','53','1.2'])assert.throws(()=>positiveInt(v,5,52));
 });
 test('due selection migrates legacy index; skips fresh and disabled; failures retry without starving others',()=>{

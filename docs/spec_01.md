@@ -24,9 +24,10 @@ GitHub Codespaces上で開発し、GitHub Actionsを用いて定期実行する�
 
 ```text
 GitHub Repository
+├─ 00-livers.json
 ├─ src/
 │  ├─ config/
-│  │  └─ livers.json
+│  │  └─ livers.js
 │  ├─ services/
 │  │  ├─ youtube.js
 │  │  ├─ wikiwiki.js
@@ -71,10 +72,10 @@ GitHub Actionsで1日に複数回スクリプトを実行する。
 
 ### 4.1 ライバー情報
 
-ライバー情報は `src/config/livers.json` で管理する。
+ライバー情報は `00-livers.json` で管理する。
 
 ```text
-src/config/livers.json
+00-livers.json
 ```
 
 JSON形式は以下とする。
@@ -103,7 +104,7 @@ JSON形式は以下とする。
 }
 ```
 
-大量のライバー情報を仕様書本文に直接貼ると管理が難しくなるため、仕様書にはデータ形式のみを記載し、実データは `src/config/livers.json` として管理する。
+大量のライバー情報を仕様書本文に直接貼ると管理が難しくなるため、仕様書にはデータ形式のみを記載し、実データは `00-livers.json` として管理する。
 
 ### 4.2 管理する主な項目
 
@@ -730,7 +731,7 @@ npm run update:dry
 
 ### Step 2: ライバー設定ファイル作成
 
-- `src/config/livers.json` を作成
+- `00-livers.json` を作成
 - ライバー名、YouTubeチャンネルID、Wikiページ名、有効フラグを登録
 - `wikiPageName` は `/動画一覧` まで含めた完全なページ名にする
 
@@ -914,7 +915,7 @@ Wiki記載フォーマットは確定済み。
 
 ### 17.3 対象ライバー情報
 
-対象ライバー情報は `src/config/livers.json` で管理する。
+対象ライバー情報は `00-livers.json` で管理する。
 
 現時点では約69名規模を想定する。
 

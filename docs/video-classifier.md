@@ -50,7 +50,7 @@ APIタイトル等はtextContentで表示し、行・画像・リンクからscr
 
 ## 過去動画の収集とメタデータ
 
-Actionsは毎tick最大5ページを巡回する。有効52人だけでなく設定73人全員の過去ページを対象とし、
+Actionsは毎tick最大5ページを巡回する。有効ライバーだけでなく登録ファイルの全員（disabledを含む）の過去ページを対象とし、
 約15 tick（150分）で一巡する（取得失敗ページも次巡回で再試行）。初回一斉YouTube取得はしない。
 `***Shorts・投稿動画未分類（自動取得） [#uncategorized]`の範囲内にある動画行だけを収集する。
 同一ページの重複行はUI候補を1件とし、Wiki適用時は重複を検出して書込みを拒否する。
@@ -117,7 +117,7 @@ Wrangler bundle Dry Runを確認。認証/JWT偽装・CSRF・revision競合・�
 警告だけなら`failed=false`, `outcome=success_with_warnings`で同期を継続する。
 未取得ページの空snapshotはimportしないため、DO内の`present`、分類revision、receipt、
 prepare journal、履歴は変更しない。ページを自動作成したり、恒久除外リストを作ったりもしない。
-73ページを1回最大5ページずつ巡回する方式とdisabledライバーの収集を維持し、
+登録全ページを1回最大5ページずつ巡回する方式とdisabledライバーの収集を維持し、
 後から作成されたページも次の巡回で通常どおり再取得する。
 
 401/403、429/5xx、認証API自体の404、タイムアウト、通信障害、JSON/`source`不正は

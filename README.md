@@ -2,12 +2,26 @@
 
 YouTube動画記録 自動更新システム。複数ライバーのYouTubeチャンネルから動画情報を定期取得し、WIKIWIKI の各ライバーページへ自動追記する。
 
+## ライバーの追加・変更（ここから）
+
+**[登録ファイルを開く](00-livers.json) / [GitHubで直接編集する](https://github.com/jigjpwiki/stream-videos-restapi/edit/main/00-livers.json)**
+
+1. `00-livers.json` の配列末尾にライバー情報を追加（既存の最後の要素との間にカンマを入れる）。
+2. `youtubeChannelId` は `UC` から始まる24文字のチャンネルIDを指定する（@ハンドルやURLではない）。
+3. `wikiPageName` は実際の動画一覧ページ名、`enabled` は動画自動取得を有効にするなら `true`、停止するなら `false`。
+4. main にコミットすると次回の定期同期で反映される。登録人数の変更に伴うコードやテストの修正は不要。
+
+既存のWikiページに必要な見出しがあることを確認してください。無効化したライバーも既存動画の分類巡回対象には残ります。完全に巡回対象から外すには登録を削除してください（既存Wiki本文は削除しません）。
+
+ローカルで登録内容だけを確認するには `npm run livers:check`（APIキー不要）。
+
 ## 構成
 
 ```
+00-livers.json             # ライバー登録ファイル（ここを編集）
 src/
 ├─ config/
-│  └─ livers.json          # ライバー設定（要編集）
+│  └─ livers.js            # 共通読み込み・入力検証
 ├─ services/
 │  ├─ youtube.js           # YouTube Data API v3 クライアント
 │  ├─ wikiwiki.js          # WIKIWIKI REST API クライアント
@@ -28,7 +42,7 @@ data/
 
 ### 1. ライバー設定
 
-`src/config/livers.json` を編集してライバー情報を登録する。
+`00-livers.json` を編集してライバー情報を登録する（ルート直下の唯一の登録ファイル）。
 
 ```json
 [

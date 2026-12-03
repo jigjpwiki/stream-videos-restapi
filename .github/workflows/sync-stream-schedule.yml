@@ -16,6 +16,7 @@ on:
         default: true
   pull_request:
     paths:
+      - '00-livers.json'
       - 'src/**'
       - 'tests/**'
       - 'ops/state/**'
