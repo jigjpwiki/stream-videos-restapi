@@ -33,7 +33,7 @@ export async function runSync({ env = process.env, runSchedule = schedule, runVi
     catch{results.cooldownCheckpoint={failed:true,complete:false,outcome:'failure',reason:'cooldown_checkpoint_failed'};}
   }
   const phases=Object.values(results);
-  const failed=phases.some(r=>r?.failed),deferred=phases.some(r=>r?.outcome==='deferred'||r?.deferred);
+  const failed=phases.some(r=>r?.failed),deferred=phases.some(r=>r?.outcome==='deferred'||r?.outcome==='backfill_pending'||r?.deferred);
   results.summary={failed,deferred,complete:!failed&&!deferred,outcome:failed?'failure':deferred?'deferred':'success'};
   return results;
 }
