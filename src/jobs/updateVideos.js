@@ -1,16 +1,17 @@
 import { savePreview } from '../services/preview.js';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { getChannelVideos } from '../services/youtube.js';
+import { getChannelVideos, getChannelHistoryPage } from '../services/youtube.js';
 import { guardedEdit } from '../services/wikiwiki.js';
 import { insertVideoIntoPage, isVideoAlreadyInPage, formatVideoLine } from '../formatter/wikiTextFormatter.js';
 
 export async function updateLiverVideos(liver, apiKey, {
   wiki, cache, now = new Date(), daysBack = 14, lastSuccessAt,
-  dryRun = true, writeEnabled = false, output = 'work/videos', fetchVideos = getChannelVideos, classifier, custodyEnabled = !!classifier, ingestionLimit = 10, checkpointCache = async()=>{},
+  dryRun = true, writeEnabled = false, output = 'work/videos', fetchVideos = getChannelVideos, history, fetchHistoryPage = getChannelHistoryPage, classifier, custodyEnabled = !!classifier, ingestionLimit = 10, checkpointCache = async()=>{},
 } = {}) {
   const channel = liver.youtubeChannelId;
-  let videos = await fetchVideos(channel, apiKey, { daysBack, now, lastSuccessAt });
+  const historyPage = history ? await fetchHistoryPage(channel, apiKey, { pageToken: history.pageToken }) : null;
+  let videos = historyPage ? historyPage.videos : await fetchVideos(channel, apiKey, { daysBack, now, lastSuccessAt });
   // Details remain useful for PR2/history even when already present in the Wiki.
   const metadata = Object.fromEntries((cache[channel] ?? []).map(v => [v.videoId, v]));
   for (const video of videos) metadata[video.videoId] = { ...metadata[video.videoId], ...video, fetchedAt: now.toISOString() };
@@ -60,5 +61,6 @@ export async function updateLiverVideos(liver, apiKey, {
   });
   await writeFile(join(output,`${channel}.queue-preview.json`),JSON.stringify(queuePreview,null,2)+'\n');
   if (!dryRun && writeEnabled) {for(const entry of Object.values(metadata))entry.pendingIngestion=false;cache[channel] = Object.values(metadata);}
-  return { success: true, fetched: videos.length, newVideosCount: added, ...result };
+  return { success: true, fetched: videos.length, newVideosCount: added, queued: queuePreview.length,
+    ...(historyPage ? { history: { nextPageToken: historyPage.nextPageToken, complete: historyPage.nextPageToken === null } } : {}), ...result };
 }

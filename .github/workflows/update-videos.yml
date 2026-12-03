@@ -1,4 +1,4 @@
-name: Update Videos (transition fallback)
+name: Update Videos / Backfill
 on:
   schedule:
     # Retained until unified runs are verified; disable via LEGACY_VIDEO_CRON_DISABLED=true.
@@ -12,8 +12,20 @@ on:
       batch_size:
         description: '1回の処理ライバー数 (1〜52)'
         default: '5'
+      liver_name:
+        description: '個別取得：登録名またはチャンネルID（空欄なら通常巡回）'
+        type: string
+        default: ''
+      history_mode:
+        description: '個別取得の範囲（all=全期間、days=指定日数、restart=最初から全期間）'
+        type: choice
+        options:
+          - all
+          - days
+          - restart
+        default: all
       days_back:
-        description: '再確認する過去日数'
+        description: '再確認する過去日数（days指定時、1〜365）'
         default: '14'
 permissions:
   contents: read
@@ -50,6 +62,8 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
           WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
+          BACKFILL_LIVER: ${{ inputs.liver_name || '' }}
+          BACKFILL_MODE: ${{ inputs.history_mode || 'all' }}
           BATCH_SIZE: ${{ inputs.batch_size || '5' }}
           DAYS_BACK: ${{ inputs.days_back || '14' }}
         run: npm run update

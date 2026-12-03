@@ -28,7 +28,7 @@ test('Dry Run and write-disabled runs never persist state/cache or write Wiki ev
  for(const env of [{DRY_RUN:'true',VIDEO_WIKI_WRITE_ENABLED:'true'},{DRY_RUN:'false'}]){
  const original={lastIndex:1}; const cache={};let saves=0,puts=0;
  const report=await runVideos({env:{YOUTUBE_API_KEY:'test',...env},livers,state:original,cache,now,output,wiki:{get:async()=>source,put:async()=>puts++},
- update:(l,k,o)=>updateLiverVideos(l,k,{...o,fetchVideos:async()=>[video]}),persistState:async()=>saves++,persistCache:async()=>saves++});
+ update:(l,k,o)=>updateLiverVideos(l,k,{...o,fetchVideos:async()=>[video],fetchHistoryPage:async()=>({videos:[video],nextPageToken:null})}),persistState:async()=>saves++,persistCache:async()=>saves++});
  assert.equal(report.dryRun,true);assert.equal(puts,0);assert.equal(saves,0);assert.deepEqual(original,{lastIndex:1});assert.deepEqual(cache,{});
  assert.match(await readFile(join(output,'UC0.preview.wiki'),'utf8'),/Original title/);
  }
@@ -36,7 +36,7 @@ test('Dry Run and write-disabled runs never persist state/cache or write Wiki ev
 test('partial failures continue, checkpoint successes only, failed watermark unchanged and fair retry',()=>temporary(async output=>{
  const saved=[];const previous='2026-11-01T00:00:00Z';
  const report=await runVideos({env:{YOUTUBE_API_KEY:'test',DRY_RUN:'false',VIDEO_WIKI_WRITE_ENABLED:'true'},livers,state:{channels:{UC0:{lastSuccessAt:previous}}},cache:{},now,output,wiki:{},
- update:async l=>{if(l.youtubeChannelId==='UC0')throw new Error('SECRET');return {success:true};},persistState:async s=>saved.push(structuredClone(s)),persistCache:async()=>{}});
+ update:async (l,k,o)=>{if(l.youtubeChannelId==='UC0')throw new Error('SECRET');return {success:true,...(o.history?{history:{complete:true,nextPageToken:null}}:{})};},persistState:async s=>saved.push(structuredClone(s)),persistCache:async()=>{}});
  assert.equal(report.results.UC0.success,false);assert.equal(report.results.UC2.success,true);assert.equal(saved.length,3);
  assert.equal(report.channels.UC0.lastSuccessAt,previous);assert.equal(report.channels.UC0.failures,1);
  assert.equal(report.channels.UC1.lastSuccessAt,now.toISOString());

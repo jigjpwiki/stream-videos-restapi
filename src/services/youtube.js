@@ -87,18 +87,27 @@ function determineVideoType(video) {
  * @param {string} publishedAfter ISO8601 文字列
  * @returns {Promise<string[]>} videoId 配列
  */
-export async function fetchVideoIds(channelId, apiKey, publishedAfter, { request = httpClient(), maxPages = 20 } = {}) {
+async function uploadsPlaylist(channelId, apiKey, request) {
   // channels.list supplies the authoritative uploads playlist; never use search.list (100 units).
   const channels = await request('YouTube channels', `${YOUTUBE_API_BASE}/channels?${new URLSearchParams({part:'contentDetails',id:channelId,key:apiKey})}`);
   const channel = arrayField(channels, 'items').find(item => item.id === channelId);
   const playlistId = channel?.contentDetails?.relatedPlaylists?.uploads;
   if (!playlistId) throw new Error('Uploads playlist unavailable');
+  return playlistId;
+}
+
+async function uploadsPage(playlistId, apiKey, request, pageToken) {
+  const params = new URLSearchParams({part:'contentDetails',playlistId,maxResults:'50',key:apiKey});
+  if (pageToken) params.set('pageToken', pageToken);
+  return request('YouTube playlist', `${YOUTUBE_API_BASE}/playlistItems?${params}`);
+}
+
+export async function fetchVideoIds(channelId, apiKey, publishedAfter, { request = httpClient(), maxPages = 20 } = {}) {
+  const playlistId = await uploadsPlaylist(channelId, apiKey, request);
   const ids = new Set();
   let pageToken;
   for (let page = 0; page < maxPages; page++) {
-    const params = new URLSearchParams({part:'contentDetails',playlistId,maxResults:'50',key:apiKey});
-    if (pageToken) params.set('pageToken', pageToken);
-    const data = await request('YouTube playlist', `${YOUTUBE_API_BASE}/playlistItems?${params}`);
+    const data = await uploadsPage(playlistId, apiKey, request, pageToken);
     let old = false;
     for (const item of arrayField(data, 'items')) {
       const {videoId, videoPublishedAt} = item.contentDetails ?? {};
@@ -195,6 +204,20 @@ export async function getChannelVideos(channelId, apiKey, options = {}) {
   const videoIds = await fetchVideoIds(channelId, apiKey, publishedAfter, { request });
   if (!videoIds.length) return [];
   return fetchVideoDetails(videoIds, apiKey, request);
+}
+
+// Full history: one uploads page per attempt, no publication-date cutoff.
+ // The caller commits the next-page cursor only after verified Wiki/outbox success.
+export async function getChannelHistoryPage(channelId, apiKey, { request = httpClient(), pageToken } = {}) {
+  const playlistId = await uploadsPlaylist(channelId, apiKey, request);
+  const data = await uploadsPage(playlistId, apiKey, request, pageToken);
+  const ids = [...new Set(arrayField(data, 'items').map(item => item.contentDetails?.videoId).filter(Boolean))];
+  const nextPageToken = data.nextPageToken ?? null;
+  if (nextPageToken !== null && (typeof nextPageToken !== 'string' || !nextPageToken || nextPageToken === pageToken)) {
+    throw new Error('Invalid uploads history cursor');
+  }
+  const videos = await fetchVideoDetails(ids, apiKey, request);
+  return { videos, nextPageToken };
 }
 
 // All list endpoints used here cost 1 unit. Count every HTTP attempt, including retries.
