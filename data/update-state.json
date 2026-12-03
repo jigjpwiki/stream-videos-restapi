@@ -369,10 +369,11 @@
     },
     "UCMX0Mn5PTjojdQL8MN1B5Vg": {
       "firstAttemptAt": "2026-12-03T15:52:55.525Z",
-      "lastAttemptAt": "2026-12-03T15:52:55.525Z",
+      "lastAttemptAt": "2026-12-03T16:07:29.034Z",
       "lastSuccessAt": "2026-12-03T15:52:55.525Z",
       "status": "success",
-      "failures": 0
+      "failures": 0,
+      "historyCompletedAt": "2026-12-03T16:07:29.034Z"
     }
   }
 }
