@@ -76871,7 +76871,7 @@
       "actualStartTime": "2026-11-23T11:10:53Z",
       "actualEndTime": "2026-11-23T17:04:04Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-05T16:15:20.582Z",
+      "fetchedAt": "2026-12-05T19:35:17.075Z",
       "pendingIngestion": false
     },
     {
@@ -76888,7 +76888,7 @@
       "actualStartTime": "2026-11-28T12:09:18Z",
       "actualEndTime": "2026-11-28T19:00:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-05T16:15:20.582Z",
+      "fetchedAt": "2026-12-05T19:35:17.075Z",
       "pendingIngestion": false
     },
     {
@@ -76905,7 +76905,24 @@
       "actualStartTime": "2026-11-29T11:03:20Z",
       "actualEndTime": "2026-11-29T17:39:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-05T16:15:20.582Z",
+      "fetchedAt": "2026-12-05T19:35:17.075Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "hQUMotCP0_o",
+      "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#8 ついに！にじいろのはねゲットしたよ！🧡【橙葉ぽん/ぷろのゔぁ 】",
+      "url": "https://www.youtube.com/watch?v=hQUMotCP0_o",
+      "publishedAt": "2026-12-05T19:12:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/hQUMotCP0_o/mqdefault.jpg",
+      "channelId": "UC0aNUh8VfQwgqj0taB8MDpg",
+      "channelTitle": "橙葉ぽん / Touha Pon【ぷろのゔぁ】",
+      "duration": "PT5H20M45S",
+      "durationSeconds": 19245,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-05T11:09:26Z",
+      "actualEndTime": "2026-12-05T16:30:17Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-05T19:35:17.075Z",
       "pendingIngestion": false
     }
   ],
