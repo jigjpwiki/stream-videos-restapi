@@ -319,10 +319,10 @@
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
     },
     "UCWi_ztz8Xuz4XfzhoG6ZfyA": {
-      "lastAttemptAt": "2026-12-06T23:25:14.689Z",
-      "lastSuccessAt": "2026-12-06T21:25:07.887Z",
-      "status": "failed",
-      "failures": 1,
+      "lastAttemptAt": "2026-12-06T23:35:14.249Z",
+      "lastSuccessAt": "2026-12-06T23:35:14.249Z",
+      "status": "success",
+      "failures": 0,
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
     },
     "UCwSq7LbTyR1lXLJphsHKy2A": {
