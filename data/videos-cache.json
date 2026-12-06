@@ -7787,7 +7787,7 @@
       "actualStartTime": "2026-11-22T12:01:39Z",
       "actualEndTime": "2026-11-22T12:54:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7804,7 +7804,7 @@
       "actualStartTime": "2026-11-22T15:00:45Z",
       "actualEndTime": "2026-11-22T15:40:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7821,7 +7821,7 @@
       "actualStartTime": "2026-11-22T14:55:07Z",
       "actualEndTime": "2026-11-22T14:59:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7838,7 +7838,7 @@
       "actualStartTime": "2026-11-22T15:41:17Z",
       "actualEndTime": "2026-11-22T15:55:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7855,7 +7855,7 @@
       "actualStartTime": "2026-11-24T15:06:34Z",
       "actualEndTime": "2026-11-24T16:07:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7872,7 +7872,7 @@
       "actualStartTime": "2026-11-25T15:01:11Z",
       "actualEndTime": "2026-11-25T16:15:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7889,7 +7889,7 @@
       "actualStartTime": "2026-11-26T15:05:42Z",
       "actualEndTime": "2026-11-26T16:08:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7906,7 +7906,7 @@
       "actualStartTime": "2026-11-27T15:03:38Z",
       "actualEndTime": "2026-11-27T16:08:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7923,7 +7923,7 @@
       "actualStartTime": "2026-11-28T12:02:58Z",
       "actualEndTime": "2026-11-28T13:01:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7940,7 +7940,7 @@
       "actualStartTime": "2026-11-29T15:01:21Z",
       "actualEndTime": "2026-11-29T16:03:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7957,7 +7957,7 @@
       "actualStartTime": "2026-11-30T12:01:18Z",
       "actualEndTime": "2026-11-30T13:20:22Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7974,7 +7974,7 @@
       "actualStartTime": "2026-12-01T15:02:05Z",
       "actualEndTime": "2026-12-01T16:06:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -7991,7 +7991,7 @@
       "actualStartTime": "2026-12-04T15:01:33Z",
       "actualEndTime": "2026-12-04T15:48:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -8008,7 +8008,7 @@
       "actualStartTime": "2026-12-05T15:01:32Z",
       "actualEndTime": "2026-12-05T15:48:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     }
   ],
@@ -52207,7 +52207,19 @@
       "videoId": "g9KiSjfqpcI",
       "title": "【事務所イベ10日目】ゲーム実況 すくすくすいかげーむ #11 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-26T02:10:25.797Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=g9KiSjfqpcI",
+      "publishedAt": "2026-06-26T11:34:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/g9KiSjfqpcI/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H28M55S",
+      "durationSeconds": 5335,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-25T21:31:39Z",
+      "actualEndTime": "2026-06-25T23:00:27Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "sS6CFbLZ1M8",
@@ -52237,253 +52249,757 @@
       "videoId": "J8pXFXBz11k",
       "title": "【事務所イベ9日目】暴言！？罵倒！？ギリギリ落書きオムライス 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-26T02:10:25.797Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=J8pXFXBz11k",
+      "publishedAt": "2026-06-25T21:14:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/J8pXFXBz11k/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT57M53S",
+      "durationSeconds": 3473,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-25T08:03:07Z",
+      "actualEndTime": "2026-06-25T09:00:52Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "3S8wt3xOjKs",
       "title": "【事務所イベ11日目】ゲーム実況 すくすくすいかげーむ #11 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-27T09:55:12.119Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=3S8wt3xOjKs",
+      "publishedAt": "2026-06-27T15:30:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/3S8wt3xOjKs/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H37M53S",
+      "durationSeconds": 5873,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-27T00:01:37Z",
+      "actualEndTime": "2026-06-27T01:39:22Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "7BoP9fK4aBM",
       "title": "【事務所イベラスラン】予祝！1位おめでとう！！！ウナギを食べる昼　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-27T09:55:12.119Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=7BoP9fK4aBM",
+      "publishedAt": "2026-06-27T17:13:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/7BoP9fK4aBM/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H8M7S",
+      "durationSeconds": 4087,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-27T03:00:29Z",
+      "actualEndTime": "2026-06-27T04:08:30Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "-7MgOcwB73Q",
       "title": "【事務所イベ10日目】写真で一言！25本グランプリ　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-27T09:55:12.119Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=-7MgOcwB73Q",
+      "publishedAt": "2026-06-27T03:27:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/-7MgOcwB73Q/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H58M49S",
+      "durationSeconds": 7129,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-26T12:01:34Z",
+      "actualEndTime": "2026-06-26T14:00:14Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "fMEKinlTA9w",
       "title": "【事務所イベラスラン】おしゃぶりして哺乳瓶でタバスコの酒割する情報量が多すぎる歌枠　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-28T10:19:09.049Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=fMEKinlTA9w",
+      "publishedAt": "2026-06-27T14:47:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/fMEKinlTA9w/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT2H14M44S",
+      "durationSeconds": 8084,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "normal",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "fLuiUYyDMQM",
       "title": "【事務所イベお疲れ様会】どつかれさん！！！！　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-29T16:50:24.664Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=fLuiUYyDMQM",
+      "publishedAt": "2026-06-30T01:49:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/fLuiUYyDMQM/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H46M21S",
+      "durationSeconds": 6381,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-29T10:05:21Z",
+      "actualEndTime": "2026-06-29T11:51:34Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "niKULSIeY_U",
       "title": "【グッズ購入】事務所の先輩のグッズ買うてみた！　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-06-30T19:29:43.007Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=niKULSIeY_U",
+      "publishedAt": "2026-07-01T00:45:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/niKULSIeY_U/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H41M49S",
+      "durationSeconds": 6109,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-30T10:58:01Z",
+      "actualEndTime": "2026-06-30T12:39:43Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "p4kt3r20Aw4",
       "title": "【ゲーム実況】 すくすくすいかげーむ #12 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-02T02:07:10.323Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=p4kt3r20Aw4",
+      "publishedAt": "2026-07-01T11:36:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/p4kt3r20Aw4/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT58M39S",
+      "durationSeconds": 3519,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-06-30T22:02:29Z",
+      "actualEndTime": "2026-06-30T23:01:01Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "ras47OthQE8",
       "title": "【ゲーム実況】 すくすくすいかげーむ #13 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-03T05:42:11.170Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=ras47OthQE8",
+      "publishedAt": "2026-07-03T12:10:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/ras47OthQE8/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H7M1S",
+      "durationSeconds": 4021,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-02T22:25:13Z",
+      "actualEndTime": "2026-07-02T23:32:07Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "Ov44lBwn29A",
       "title": "【ゲーム実況】 メロ吸血鬼が将棋をするのじゃ！ 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-06T13:36:50.298Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=Ov44lBwn29A",
+      "publishedAt": "2026-07-07T00:12:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ov44lBwn29A/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H21M43S",
+      "durationSeconds": 4903,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-06T10:26:51Z",
+      "actualEndTime": "2026-07-06T11:48:26Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "4F1XCjheNto",
       "title": "【ゲーム実況】 拝啓、七夕を探すロマンチストへ  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-07T19:38:31.079Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=4F1XCjheNto",
+      "publishedAt": "2026-07-08T03:15:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/4F1XCjheNto/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H40M1S",
+      "durationSeconds": 6001,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-07T13:00:25Z",
+      "actualEndTime": "2026-07-07T14:40:21Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "Z3ugy9AXel8",
       "title": "【事務所イベ２日目】 発熱し歯磨きして親フラして返礼品作業して応援して？  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-08T19:04:40.751Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=Z3ugy9AXel8",
+      "publishedAt": "2026-07-08T07:14:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z3ugy9AXel8/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT3H43M21S",
+      "durationSeconds": 13401,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-08T03:20:12Z",
+      "actualEndTime": "2026-07-08T07:03:25Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "43ol18mz6Sk",
       "title": "【事務所イベ２日目】 絶対に笑ってはいけない日本地図防衛軍 　日本列島防衛　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-08T19:04:40.751Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=43ol18mz6Sk",
+      "publishedAt": "2026-07-09T03:20:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/43ol18mz6Sk/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT59M18S",
+      "durationSeconds": 3558,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-08T13:01:58Z",
+      "actualEndTime": "2026-07-08T14:01:11Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "pcci69i7gxA",
       "title": "【事務所イベ２日目】いろいろするざつだん⭐  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-08T19:04:40.751Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=pcci69i7gxA",
+      "publishedAt": "2026-07-08T12:44:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/pcci69i7gxA/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT3H51M45S",
+      "durationSeconds": 13905,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-08T08:39:52Z",
+      "actualEndTime": "2026-07-08T12:31:28Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "X43dpJsh1oo",
       "title": "【事務所イベ３日目】 飛べない豚はただの豚だよ...KVを添えて 　日本列島防衛　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-09T23:01:15.026Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=X43dpJsh1oo",
+      "publishedAt": "2026-07-10T00:16:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/X43dpJsh1oo/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H54M37S",
+      "durationSeconds": 6877,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-09T09:27:57Z",
+      "actualEndTime": "2026-07-09T11:22:25Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "8gYU9HaZnyw",
       "title": "【事務所イベ4日目】餅ASMR　創世もち- 耳が気持ちよくなるパズルゲーム　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-11T04:52:45.392Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=8gYU9HaZnyw",
+      "publishedAt": "2026-07-11T02:55:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/8gYU9HaZnyw/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H20M49S",
+      "durationSeconds": 4849,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-10T13:05:15Z",
+      "actualEndTime": "2026-07-10T14:25:56Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "3HMbXiSSSTA",
       "title": "【事務所イベ】おはようを届ける朝　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-17T13:01:14.975Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=3HMbXiSSSTA",
+      "publishedAt": "2026-07-16T12:39:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/3HMbXiSSSTA/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H40M23S",
+      "durationSeconds": 6023,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-15T21:01:53Z",
+      "actualEndTime": "2026-07-15T22:42:08Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "kg87Tr64F1g",
       "title": "【事務所イベ】こちらパレデミア南口遺失物取扱所！　拾得 -SHUTOKU-　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-17T13:01:14.975Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=kg87Tr64F1g",
+      "publishedAt": "2026-07-17T03:42:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/kg87Tr64F1g/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H32M49S",
+      "durationSeconds": 5569,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-16T13:00:41Z",
+      "actualEndTime": "2026-07-16T14:33:22Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "pFqw5dpDe9k",
       "title": "【事務所イベ】大切なお知らせ　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-18T09:14:24.289Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=pFqw5dpDe9k",
+      "publishedAt": "2026-07-18T02:14:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/pFqw5dpDe9k/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT41M51S",
+      "durationSeconds": 2511,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-17T13:24:05Z",
+      "actualEndTime": "2026-07-17T14:05:48Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "xCtn8fjw0cE",
       "title": "【事務所イベ】誰も知らない初見TIKTOKバトリア feat.激辛カレー　拾得 -SHUTOKU-　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-18T09:14:24.289Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=xCtn8fjw0cE",
+      "publishedAt": "2026-07-18T04:46:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/xCtn8fjw0cE/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT44M5S",
+      "durationSeconds": 2645,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-17T15:26:09Z",
+      "actualEndTime": "2026-07-17T16:10:07Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "fF4V0_kPvzk",
       "title": "【事務所イベ】ばぶ酒配信は突然に  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-19T07:56:23.414Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=fF4V0_kPvzk",
+      "publishedAt": "2026-07-19T13:23:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/fF4V0_kPvzk/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT46M3S",
+      "durationSeconds": 2763,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-19T00:17:47Z",
+      "actualEndTime": "2026-07-19T01:03:43Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "t5fwYGjyjzE",
       "title": "【事務所イベ】第1回鳩行為しりとり大会  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-21T08:05:33.444Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=t5fwYGjyjzE",
+      "publishedAt": "2026-07-21T06:12:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/t5fwYGjyjzE/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT2H14M25S",
+      "durationSeconds": 8065,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-21T03:51:15Z",
+      "actualEndTime": "2026-07-21T06:05:33Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "nrmn4lMreCw",
       "title": "【事務所イベ】打ち上げ花火、ニコとみるか他の女とみるか  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-22T08:06:12.613Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=nrmn4lMreCw",
+      "publishedAt": "2026-07-22T01:19:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/nrmn4lMreCw/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT37M55S",
+      "durationSeconds": 2275,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-21T11:30:43Z",
+      "actualEndTime": "2026-07-21T12:08:32Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "fGPmk9OnXLs",
       "title": "「ボケが多すぎて実況にならないｗ【オムライス初見実況】」 #vtuber #ニコニコダークストリーム",
       "registeredAt": "2026-07-23T05:14:15.121Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=fGPmk9OnXLs",
+      "publishedAt": "2026-07-22T15:52:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/fGPmk9OnXLs/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT26S",
+      "durationSeconds": 26,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "_90iD4eSCSA",
       "title": "【事務所イベ】オムライス初見  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-23T05:14:15.121Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=_90iD4eSCSA",
+      "publishedAt": "2026-07-22T23:23:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/_90iD4eSCSA/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H13M51S",
+      "durationSeconds": 4431,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-22T09:58:27Z",
+      "actualEndTime": "2026-07-22T11:12:10Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "CvGPq1hLuBM",
       "title": "【高時給】2026年7/23 怪しい求人を見つけました。  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-24T04:59:17.658Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=CvGPq1hLuBM",
+      "publishedAt": "2026-07-24T02:38:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/CvGPq1hLuBM/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H1M41S",
+      "durationSeconds": 3701,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-23T13:00:19Z",
+      "actualEndTime": "2026-07-23T14:01:52Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "IoByMfh1P0c",
       "title": "【クソリプ】立ち上がれ！トゥイッタラー！  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-26T01:44:37.391Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=IoByMfh1P0c",
+      "publishedAt": "2026-07-25T15:14:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/IoByMfh1P0c/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT2H5M37S",
+      "durationSeconds": 7537,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-25T13:02:39Z",
+      "actualEndTime": "2026-07-25T15:08:09Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "eH3usNwR1fI",
       "title": "【雑談】ハロウィンイベントお疲れ様＆感謝祭🎃  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-29T04:58:08.098Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=eH3usNwR1fI",
+      "publishedAt": "2026-07-28T13:12:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/eH3usNwR1fI/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT2H6M35S",
+      "durationSeconds": 7595,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-28T10:58:33Z",
+      "actualEndTime": "2026-07-28T13:05:00Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "pkDgdBvBqFY",
       "title": "【ゲーム実況】 ウニキャッチ！原材料が落ちてくることで定評のある寿司屋さん  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-07-30T04:46:09.846Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=pkDgdBvBqFY",
+      "publishedAt": "2026-07-30T01:10:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/pkDgdBvBqFY/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H15M9S",
+      "durationSeconds": 4509,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-29T11:44:49Z",
+      "actualEndTime": "2026-07-29T12:59:51Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "v7vwaIlbLOs",
       "title": "【ご報告】リスナーさんとつながりましたｗｗｗ #VTuber #新人VTuber #MEMECOFFEE",
       "registeredAt": "2026-07-31T05:23:16.254Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=v7vwaIlbLOs",
+      "publishedAt": "2026-07-31T04:54:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/v7vwaIlbLOs/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT3M10S",
+      "durationSeconds": 190,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "normal",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "Y3_PsNnJbR4",
       "title": "コーラ大好きデブの日常ｗｗｗ #VTuber #新人VTuber #MEMECOFFEE",
       "registeredAt": "2026-07-31T05:23:16.254Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=Y3_PsNnJbR4",
+      "publishedAt": "2026-07-31T04:59:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y3_PsNnJbR4/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT28S",
+      "durationSeconds": 28,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "bIn0_u7wuLc",
       "title": "【リスナーさん参加型】 キンキンキラキラ大富豪 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-01T05:16:32.296Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=bIn0_u7wuLc",
+      "publishedAt": "2026-07-31T23:42:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/bIn0_u7wuLc/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H35M15S",
+      "durationSeconds": 5715,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-07-31T10:01:15Z",
+      "actualEndTime": "2026-07-31T11:36:22Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "DaMEMR9pKLo",
       "title": "【事務所イベ１日目】 開会式＆朝マックドパガキルーレット　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-01T05:16:32.296Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=DaMEMR9pKLo",
+      "publishedAt": "2026-08-01T02:07:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/DaMEMR9pKLo/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT2H1M45S",
+      "durationSeconds": 7305,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-01T00:00:37Z",
+      "actualEndTime": "2026-08-01T02:02:15Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "JrN3hRMqmDg",
       "title": "【事務所イベ１日目】 すくすくすいかげーむ #14 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-02T01:43:50.898Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=JrN3hRMqmDg",
+      "publishedAt": "2026-08-01T19:24:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/JrN3hRMqmDg/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H39M48S",
+      "durationSeconds": 5988,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-01T05:22:49Z",
+      "actualEndTime": "2026-08-01T07:02:38Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "OjL2gxDFXzU",
       "title": "【事務所イベ2日目】 すくすくすいかげーむ #15 ぽっちゃりドラゴン 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-02T01:43:50.898Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=OjL2gxDFXzU",
+      "publishedAt": "2026-08-02T14:32:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/OjL2gxDFXzU/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H56M55S",
+      "durationSeconds": 7015,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-01T23:05:41Z",
+      "actualEndTime": "2026-08-02T01:02:28Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "cARoUjMwVEo",
       "title": "【悲報】デブVtuber、オイルカットを渡される。#shorts #デブあるある #vtuber",
       "registeredAt": "2026-08-03T01:46:32.238Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=cARoUjMwVEo",
+      "publishedAt": "2026-08-02T06:43:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/cARoUjMwVEo/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT21S",
+      "durationSeconds": 21,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "hbMJgSHH9-k",
       "title": "【事務所イベ2日目】 ケンタッキー大食い　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-03T01:46:32.238Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=hbMJgSHH9-k",
+      "publishedAt": "2026-08-02T19:31:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/hbMJgSHH9-k/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H37M55S",
+      "durationSeconds": 5875,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-02T04:37:57Z",
+      "actualEndTime": "2026-08-02T06:15:45Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "LA__6qayP1A",
       "title": "【事務所イベ2日目】  ドッキドキ☆サマーバレー部 #1　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-03T01:46:32.238Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=LA__6qayP1A",
+      "publishedAt": "2026-08-03T00:14:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/LA__6qayP1A/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H56M13S",
+      "durationSeconds": 6973,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-02T10:07:27Z",
+      "actualEndTime": "2026-08-02T12:03:31Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "2tLvaiWYqE8",
       "title": "【事務所イベ4日目】  お清め（スプレー）承ります。　 初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-05T11:50:01.536Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=2tLvaiWYqE8",
+      "publishedAt": "2026-08-05T00:54:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/2tLvaiWYqE8/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H35M55S",
+      "durationSeconds": 5755,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-04T10:59:12Z",
+      "actualEndTime": "2026-08-04T12:34:57Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "pXAs9TuPeGI",
       "title": "【雑談】夏の終わり、それは太陽が沈むとき   初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-27T05:35:37.465Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=pXAs9TuPeGI",
+      "publishedAt": "2026-08-27T01:55:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/pXAs9TuPeGI/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H35M31S",
+      "durationSeconds": 5731,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-26T12:00:11Z",
+      "actualEndTime": "2026-08-26T13:35:35Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "itQPpM_A5ok",
       "title": "【ゲーム実況】指示厨兼悪質モデレーターになってみた件  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-30T09:32:38.124Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=itQPpM_A5ok",
+      "publishedAt": "2026-08-28T01:35:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/itQPpM_A5ok/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H24M23S",
+      "durationSeconds": 5063,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-27T12:02:26Z",
+      "actualEndTime": "2026-08-27T13:26:41Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "kaiAti-v6Ug",
       "title": "【ゲーム実況】2つの●を探すゲームω  初見さん◎　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-30T09:32:38.124Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=kaiAti-v6Ug",
+      "publishedAt": "2026-08-29T02:15:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/kaiAti-v6Ug/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H32M47S",
+      "durationSeconds": 5567,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-28T12:03:25Z",
+      "actualEndTime": "2026-08-28T13:36:05Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "0mC-orovDPk",
@@ -52495,37 +53011,109 @@
       "videoId": "ledGNgBlxPw",
       "title": "【競馬同時視聴配信】札幌日刊スポーツ杯🏇100万円を的中させた親を父に持つ良血馬、いよいよ本日デビューです！　#新人vtuber #vtuber #ニコニコダークストリーム #パレデミア学園",
       "registeredAt": "2026-08-30T09:32:38.124Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=ledGNgBlxPw",
+      "publishedAt": "2026-08-29T19:04:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/ledGNgBlxPw/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT1H16M5S",
+      "durationSeconds": 4565,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-08-29T05:31:15Z",
+      "actualEndTime": "2026-08-29T06:47:12Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "2aLDVMA0Zo8",
       "title": "ケンタッキーを食べすぎたVTuberの末路 #vtuber #ニコニコダークストリーム #新人vtuber #kfc",
       "registeredAt": "2026-09-09T20:09:43.688Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=2aLDVMA0Zo8",
+      "publishedAt": "2026-09-09T03:22:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/2aLDVMA0Zo8/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT15S",
+      "durationSeconds": 15,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "Ue40xxmxNbw",
       "title": "【絶対に見ないで】深夜に届いた謎の荷物を開封した結果…… #vtuber #新人vtuber #ホラー #閲覧注意",
       "registeredAt": "2026-09-18T23:43:43.307Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=Ue40xxmxNbw",
+      "publishedAt": "2026-09-18T08:17:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ue40xxmxNbw/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT16S",
+      "durationSeconds": 16,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "9EEg5yUsMpc",
       "title": "⚫️を見つけるゲームです #vtuber",
       "registeredAt": "2026-10-16T02:05:20.825Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=9EEg5yUsMpc",
+      "publishedAt": "2026-10-16T00:18:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/9EEg5yUsMpc/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT28S",
+      "durationSeconds": 28,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "TRSqf97T8MY",
       "title": "競馬あるある言いたい #新人vtuber",
       "registeredAt": "2026-10-16T02:05:20.825Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=TRSqf97T8MY",
+      "publishedAt": "2026-10-16T00:18:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/TRSqf97T8MY/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT13S",
+      "durationSeconds": 13,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     },
     {
       "videoId": "u5DwEoyIZ-s",
       "title": "競馬VTuberの1日【ぬるぽ】 #新人vtuber",
       "registeredAt": "2026-10-16T02:05:20.825Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=u5DwEoyIZ-s",
+      "publishedAt": "2026-10-16T00:18:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/u5DwEoyIZ-s/mqdefault.jpg",
+      "channelId": "UCwSq7LbTyR1lXLJphsHKy2A",
+      "channelTitle": "ニコ・ダークウェル",
+      "duration": "PT18S",
+      "durationSeconds": 18,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-06T11:05:18.949Z"
     }
   ],
   "UCn67GGb_NB7P17BVTduGkEw": [
@@ -56990,7 +57578,7 @@
       "actualStartTime": "2026-11-23T13:09:10Z",
       "actualEndTime": "2026-11-23T13:23:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57007,7 +57595,7 @@
       "actualStartTime": "2026-11-24T13:47:36Z",
       "actualEndTime": "2026-11-24T19:09:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57024,7 +57612,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57041,7 +57629,7 @@
       "actualStartTime": "2026-11-26T13:32:34Z",
       "actualEndTime": "2026-11-26T18:36:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57058,7 +57646,7 @@
       "actualStartTime": "2026-11-27T13:25:02Z",
       "actualEndTime": "2026-11-27T15:11:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57075,7 +57663,7 @@
       "actualStartTime": "2026-11-28T12:31:04Z",
       "actualEndTime": "2026-11-28T15:15:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57092,7 +57680,7 @@
       "actualStartTime": "2026-11-29T14:30:51Z",
       "actualEndTime": "2026-11-29T16:34:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57109,7 +57697,7 @@
       "actualStartTime": "2026-11-30T13:52:31Z",
       "actualEndTime": "2026-11-30T16:58:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57126,7 +57714,7 @@
       "actualStartTime": "2026-12-01T13:34:49Z",
       "actualEndTime": "2026-12-01T17:25:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57143,7 +57731,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57160,7 +57748,7 @@
       "actualStartTime": "2026-12-02T13:40:19Z",
       "actualEndTime": "2026-12-02T17:04:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57177,7 +57765,7 @@
       "actualStartTime": "2026-12-04T14:55:24Z",
       "actualEndTime": "2026-12-04T15:45:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -57194,7 +57782,7 @@
       "actualStartTime": "2026-12-05T12:34:56Z",
       "actualEndTime": "2026-12-05T15:01:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     }
   ],
@@ -68146,7 +68734,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68163,7 +68751,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68180,7 +68768,7 @@
       "actualStartTime": "2026-11-23T10:45:12Z",
       "actualEndTime": "2026-11-23T13:05:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68197,7 +68785,7 @@
       "actualStartTime": "2026-11-23T13:08:51Z",
       "actualEndTime": "2026-11-23T14:20:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68214,7 +68802,7 @@
       "actualStartTime": "2026-11-24T10:31:10Z",
       "actualEndTime": "2026-11-24T13:09:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68231,7 +68819,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68248,7 +68836,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68265,7 +68853,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68282,7 +68870,7 @@
       "actualStartTime": "2026-11-26T10:30:42Z",
       "actualEndTime": "2026-11-26T13:05:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68299,7 +68887,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68316,7 +68904,7 @@
       "actualStartTime": "2026-11-27T10:30:33Z",
       "actualEndTime": "2026-11-27T12:31:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68333,7 +68921,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68350,7 +68938,7 @@
       "actualStartTime": "2026-11-28T10:30:30Z",
       "actualEndTime": "2026-11-28T13:02:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68367,7 +68955,7 @@
       "actualStartTime": "2026-11-29T10:30:20Z",
       "actualEndTime": "2026-11-29T13:16:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68384,7 +68972,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68401,7 +68989,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68418,7 +69006,7 @@
       "actualStartTime": "2026-11-30T15:03:40Z",
       "actualEndTime": "2026-11-30T17:09:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68435,7 +69023,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68452,7 +69040,7 @@
       "actualStartTime": "2026-12-01T10:30:22Z",
       "actualEndTime": "2026-12-01T13:07:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68469,7 +69057,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68486,7 +69074,7 @@
       "actualStartTime": "2026-12-02T10:31:02Z",
       "actualEndTime": "2026-12-02T13:04:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68503,7 +69091,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68520,7 +69108,7 @@
       "actualStartTime": "2026-12-03T10:31:26Z",
       "actualEndTime": "2026-12-03T13:18:59Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68537,7 +69125,7 @@
       "actualStartTime": "2026-12-04T10:45:42Z",
       "actualEndTime": "2026-12-04T12:30:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68554,7 +69142,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68571,7 +69159,7 @@
       "actualStartTime": "2026-12-05T10:48:45Z",
       "actualEndTime": "2026-12-05T13:24:00Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -68588,7 +69176,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     }
   ],
@@ -70262,7 +70850,7 @@
       "actualStartTime": "2026-11-22T07:46:51Z",
       "actualEndTime": "2026-11-22T09:01:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70279,7 +70867,7 @@
       "actualStartTime": "2026-11-23T03:29:24Z",
       "actualEndTime": "2026-11-23T04:30:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70296,7 +70884,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70313,7 +70901,7 @@
       "actualStartTime": "2026-11-23T08:58:22Z",
       "actualEndTime": "2026-11-23T11:02:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70330,7 +70918,7 @@
       "actualStartTime": "2026-11-24T11:46:42Z",
       "actualEndTime": "2026-11-24T12:51:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70347,7 +70935,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70364,7 +70952,7 @@
       "actualStartTime": "2026-11-26T10:30:28Z",
       "actualEndTime": "2026-11-26T10:43:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70381,7 +70969,7 @@
       "actualStartTime": "2026-11-28T02:01:24Z",
       "actualEndTime": "2026-11-28T03:30:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70398,7 +70986,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70415,7 +71003,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70432,7 +71020,7 @@
       "actualStartTime": "2026-11-29T10:31:19Z",
       "actualEndTime": "2026-11-29T12:30:16Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70449,7 +71037,7 @@
       "actualStartTime": "2026-12-01T12:00:14Z",
       "actualEndTime": "2026-12-01T13:01:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70466,7 +71054,7 @@
       "actualStartTime": "2026-12-02T11:59:40Z",
       "actualEndTime": "2026-12-02T13:06:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70483,7 +71071,7 @@
       "actualStartTime": "2026-12-03T12:02:34Z",
       "actualEndTime": "2026-12-03T14:52:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70500,7 +71088,7 @@
       "actualStartTime": "2026-12-04T12:30:12Z",
       "actualEndTime": "2026-12-04T14:13:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70517,7 +71105,7 @@
       "actualStartTime": "2026-12-04T14:31:31Z",
       "actualEndTime": "2026-12-04T16:50:21Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     },
     {
@@ -70534,7 +71122,7 @@
       "actualStartTime": "2026-12-05T13:01:12Z",
       "actualEndTime": "2026-12-05T14:20:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T08:55:23.350Z",
+      "fetchedAt": "2026-12-06T11:05:18.949Z",
       "pendingIngestion": false
     }
   ],
