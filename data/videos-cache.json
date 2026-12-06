@@ -25701,7 +25701,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -25718,7 +25718,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -25735,7 +25735,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     }
   ],
@@ -37592,7 +37592,7 @@
       "actualStartTime": "2026-11-22T13:31:42Z",
       "actualEndTime": "2026-11-22T13:55:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -37609,7 +37609,7 @@
       "actualStartTime": "2026-11-22T13:57:06Z",
       "actualEndTime": "2026-11-22T15:01:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -37626,7 +37626,7 @@
       "actualStartTime": "2026-12-04T11:02:13Z",
       "actualEndTime": "2026-12-04T15:08:10Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -37643,7 +37643,7 @@
       "actualStartTime": "2026-12-05T04:24:32Z",
       "actualEndTime": "2026-12-05T05:33:57Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     }
   ],
@@ -57680,7 +57680,7 @@
       "actualStartTime": "2026-11-23T13:09:10Z",
       "actualEndTime": "2026-11-23T13:23:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57697,7 +57697,7 @@
       "actualStartTime": "2026-11-24T13:47:36Z",
       "actualEndTime": "2026-11-24T19:09:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57714,7 +57714,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57731,7 +57731,7 @@
       "actualStartTime": "2026-11-26T13:32:34Z",
       "actualEndTime": "2026-11-26T18:36:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57748,7 +57748,7 @@
       "actualStartTime": "2026-11-27T13:25:02Z",
       "actualEndTime": "2026-11-27T15:11:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57765,7 +57765,7 @@
       "actualStartTime": "2026-11-28T12:31:04Z",
       "actualEndTime": "2026-11-28T15:15:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57782,7 +57782,7 @@
       "actualStartTime": "2026-11-29T14:30:51Z",
       "actualEndTime": "2026-11-29T16:34:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57799,7 +57799,7 @@
       "actualStartTime": "2026-11-30T13:52:31Z",
       "actualEndTime": "2026-11-30T16:58:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57816,7 +57816,7 @@
       "actualStartTime": "2026-12-01T13:34:49Z",
       "actualEndTime": "2026-12-01T17:25:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57833,7 +57833,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57850,7 +57850,7 @@
       "actualStartTime": "2026-12-02T13:40:19Z",
       "actualEndTime": "2026-12-02T17:04:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57867,7 +57867,7 @@
       "actualStartTime": "2026-12-04T14:55:24Z",
       "actualEndTime": "2026-12-04T15:45:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -57884,7 +57884,24 @@
       "actualStartTime": "2026-12-05T12:34:56Z",
       "actualEndTime": "2026-12-05T15:01:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "krWF3UhCrEE",
+      "title": "【漢字でGO！】漢字読めないVTuberが初チャレンジ！ #あんにんたいむ #200【パレデミア学園/香桜あんにん/＃新人VTuber】",
+      "url": "https://www.youtube.com/watch?v=krWF3UhCrEE",
+      "publishedAt": "2026-12-05T15:01:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/krWF3UhCrEE/mqdefault.jpg?v=6b15587a",
+      "channelId": "UC8zjZBqGnx_j55ZJzluhW8A",
+      "channelTitle": "香桜あんにん / Kosakura Annin 【パレデミア学園】",
+      "duration": "PT2H46M17S",
+      "durationSeconds": 9977,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-06T12:54:45Z",
+      "actualEndTime": "2026-12-06T15:41:03Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     }
   ],
@@ -77120,7 +77137,7 @@
       "actualStartTime": "2026-11-23T12:31:53Z",
       "actualEndTime": "2026-11-23T14:53:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -77137,7 +77154,7 @@
       "actualStartTime": "2026-11-25T12:33:22Z",
       "actualEndTime": "2026-11-25T15:10:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -77154,7 +77171,7 @@
       "actualStartTime": "2026-11-28T12:33:51Z",
       "actualEndTime": "2026-11-28T16:20:21Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     },
     {
@@ -77171,7 +77188,7 @@
       "actualStartTime": "2026-11-30T12:34:16Z",
       "actualEndTime": "2026-11-30T14:24:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-06T15:15:22.220Z",
+      "fetchedAt": "2026-12-06T17:25:19.189Z",
       "pendingIngestion": false
     }
   ],
