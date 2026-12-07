@@ -18,10 +18,10 @@
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UC1Eq7ExEH0XO380it8cZYZg": {
-      "lastAttemptAt": "2026-12-07T14:55:34.823Z",
-      "lastSuccessAt": "2026-12-07T12:55:16.289Z",
-      "status": "failed",
-      "failures": 1,
+      "lastAttemptAt": "2026-12-07T15:15:13.017Z",
+      "lastSuccessAt": "2026-12-07T15:15:13.017Z",
+      "status": "success",
+      "failures": 0,
       "firstAttemptAt": "2026-11-10T09:34:54.385Z"
     },
     "UC1hxdM37vjjqr-IfZuDn1iw": {
@@ -326,10 +326,10 @@
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
     },
     "UCwSq7LbTyR1lXLJphsHKy2A": {
-      "lastAttemptAt": "2026-12-07T14:45:24.795Z",
+      "lastAttemptAt": "2026-12-07T15:15:13.017Z",
       "lastSuccessAt": "2026-12-07T06:25:20.566Z",
       "status": "failed",
-      "failures": 8,
+      "failures": 9,
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
     },
     "UCwxQdxFJW67WGv-s5_z030w": {
