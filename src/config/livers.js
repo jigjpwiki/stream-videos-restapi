@@ -21,6 +21,7 @@ export function validateLivers(config) {
       throw new Error(`${label}: invalid YouTube channel ID (UC + 22 characters)`);
     }
     if (typeof liver.enabled !== 'boolean') throw new Error(`${label}: enabled must be true or false`);
+    if (liver.wikiPageOptional !== undefined && typeof liver.wikiPageOptional !== 'boolean') throw new Error(`${label}: wikiPageOptional must be true or false`);
     if (channelIds.has(liver.youtubeChannelId)) throw new Error(`${label}: duplicate youtubeChannelId`);
     if (wikiPages.has(liver.wikiPageName)) throw new Error(`${label}: duplicate wikiPageName`);
     channelIds.add(liver.youtubeChannelId);
