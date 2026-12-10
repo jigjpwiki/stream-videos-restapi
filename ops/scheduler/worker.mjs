@@ -1,5 +1,17 @@
 const json = (body, status = 200) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } });
 const active = run => run.status !== 'completed';
+const STALLED_QUEUE_MS = 60 * 60000;
+const stalledQueue = (run, now) => {
+  const created = Date.parse(run.created_at);
+  const updated = Date.parse(run.updated_at);
+  return run.status === 'queued' && Number.isSafeInteger(run.id) && run.id > 0 &&
+    Number.isSafeInteger(run.run_attempt) && run.run_attempt > 0 &&
+    Number.isFinite(created) && Number.isFinite(updated) && updated >= created &&
+    now - updated >= STALLED_QUEUE_MS;
+};
+const sameQueue = (record, run) => record?.run_id === run.id &&
+  record.run_attempt === run.run_attempt && record.updated_at === run.updated_at &&
+  record.created_at === run.created_at;
 const periodic = run => run.event === 'schedule' || (run.event === 'workflow_dispatch' && run.display_title?.startsWith('[periodic]'));
 
 export async function github(env, path, options = {}) {
@@ -57,6 +69,7 @@ export class Scheduler {
       enabled: true, checked_at: new Date(now).toISOString(), last_success: success,
       last_tick: lastTick ?? null, last_error: await this.state.storage.get('error') ?? null,
       stale: !success || now - Date.parse(success.completed_at) > interval * 3,
+      stalled_queue: await this.state.storage.get('stalled_queue') ?? null,
     };
     if (new URL(request.url).pathname === '/health') {
       const tickStale = !lastTick || now - Date.parse(lastTick) > interval * 3;
@@ -68,9 +81,71 @@ export class Scheduler {
     // Treat any writer (manual/push/native/external) as work for this interval.
     // GitHub's workflow concurrency is the final protection against races with
     // a manual/native run starting after this read.
-    const busy = runs.some(active);
+    const unfinished = runs.filter(active);
+    let busy = unfinished.length > 0;
     const recent = runs.some(r => r.event !== 'pull_request' && now - Date.parse(r.created_at) < cooldown);
-    if (busy || recent || (previous && (previous.slot >= slot || now - previous.at < cooldown))) {
+    const cooling = previous && (previous.slot >= slot || now - previous.at < cooldown);
+    let probe = false;
+    if (!busy && report.stalled_queue) {
+      await this.state.storage.put('stalled_queue', null);
+      report.stalled_queue = null;
+    }
+    // Never bypass running, waiting, requested, pending, or multiple active runs.
+    // Only an unchanged, old queued record with an explicitly empty job list
+    // is eligible. GitHub's existing workflow concurrency remains the writer lock.
+    if (!recent && !cooling && unfinished.length === 1 && stalledQueue(unfinished[0], now)) {
+      const run = unfinished[0];
+      let record = report.stalled_queue;
+      if (!sameQueue(record, run)) {
+        record = { run_id: run.id, run_attempt: run.run_attempt, created_at: run.created_at,
+          updated_at: run.updated_at, first_observed_at: now, probe_attempted: false,
+          witness_run_id: null };
+      }
+      // Native schedule can succeed with only its test job while Cloudflare
+      // owns dispatch. Prefer recent dispatches; inspect up to three candidates.
+      // A sync phase that actually ran but ended in partial failure is also
+      // evidence of liveness, NOT of successful Wiki synchronization.
+      const witnesses = record.witness_run_id ? [] : runs.filter(r =>
+        r.status === 'completed' && ['success', 'failure'].includes(r.conclusion) &&
+        ['workflow_dispatch', 'schedule'].includes(r.event) &&
+        Date.parse(r.created_at) > Date.parse(run.updated_at))
+        .sort((a, b) => Number(b.event === 'workflow_dispatch') - Number(a.event === 'workflow_dispatch') ||
+          Date.parse(b.created_at) - Date.parse(a.created_at)).slice(0, 3);
+      // Parallel reads keep the Durable Object's 30s operation budget bounded.
+      const [queuedJobs, ...witnessJobs] = await Promise.all([
+        github(env, `runs/${run.id}/jobs?per_page=100`),
+        ...witnesses.map(w => github(env, `runs/${w.id}/jobs?per_page=100`)),
+      ]);
+      const witness = witnesses.find((w, i) => witnessJobs[i]?.jobs?.some(j =>
+        j.name === env.SUCCESS_JOB && (j.conclusion === 'success' ||
+          (j.status === 'completed' && j.conclusion === 'failure' &&
+            j.steps?.some(step => step.name === 'Generate previews and optionally sync' &&
+              step.status === 'completed' && ['success', 'failure'].includes(step.conclusion))))));
+      if (queuedJobs.total_count === 0 && Array.isArray(queuedJobs.jobs) && queuedJobs.jobs.length === 0) {
+        if (!Number.isFinite(record.first_observed_at)) record.first_observed_at = now;
+        if (witness) {
+          record.witness_run_id = witness.id;
+        }
+        if (record.witness_run_id) busy = false;
+        else if (!record.probe_attempted && now - record.first_observed_at >= cooldown) {
+          // Exactly one recovery probe per unchanged record; if it does not
+          // produce an executed collector, fail closed until real evidence exists.
+          busy = false;
+          probe = true;
+          record.probe_attempted = true;
+        }
+        await this.state.storage.put('stalled_queue', record);
+        report.stalled_queue = record;
+      } else {
+        // Any job, or an ambiguous response, is not an orphan. Preserve the
+        // attempted-probe guard, but require a fresh observation and witness.
+        record.first_observed_at = null;
+        record.witness_run_id = null;
+        await this.state.storage.put('stalled_queue', record);
+        report.stalled_queue = record;
+      }
+    }
+    if (busy || recent || cooling) {
       console.log(JSON.stringify({ ...report, action: 'suppressed', busy, recent }));
       return json({ action: 'suppressed' });
     }
@@ -82,7 +157,7 @@ export class Scheduler {
       body: JSON.stringify({ ref: 'main', inputs: { periodic: true } }),
     });
     await this.state.storage.put('dispatch', { slot, at: now, state: 'accepted' });
-    console.log(JSON.stringify({ ...report, action: 'dispatched' }));
+    console.log(JSON.stringify({ ...report, action: 'dispatched', recovery_probe: probe }));
     return json({ action: 'dispatched' });
   }
 }
