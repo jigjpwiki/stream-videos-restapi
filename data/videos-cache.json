@@ -13692,7 +13692,7 @@
       "actualStartTime": "2026-11-27T13:16:08Z",
       "actualEndTime": "2026-11-27T14:02:10Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13709,7 +13709,7 @@
       "actualStartTime": "2026-11-28T14:05:35Z",
       "actualEndTime": "2026-11-28T20:04:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13743,7 +13743,7 @@
       "actualStartTime": "2026-10-23T03:30:59Z",
       "actualEndTime": "2026-10-23T06:05:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13760,7 +13760,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13777,7 +13777,7 @@
       "actualStartTime": "2026-12-03T15:01:49Z",
       "actualEndTime": "2026-12-03T17:31:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13794,7 +13794,7 @@
       "actualStartTime": "2026-12-04T05:01:02Z",
       "actualEndTime": "2026-12-04T06:03:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13811,7 +13811,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13828,7 +13828,7 @@
       "actualStartTime": "2026-12-01T14:46:18Z",
       "actualEndTime": "2026-12-01T17:39:30Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13845,7 +13845,7 @@
       "actualStartTime": "2026-12-04T23:09:51Z",
       "actualEndTime": "2026-12-05T00:02:31Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13862,7 +13862,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "normal",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13879,7 +13879,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13896,7 +13896,7 @@
       "actualStartTime": "2026-12-05T15:30:43Z",
       "actualEndTime": "2026-12-05T18:59:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13913,7 +13913,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -13930,12 +13930,12 @@
       "actualStartTime": "2026-12-06T11:44:57Z",
       "actualEndTime": "2026-12-06T15:56:21Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
       "videoId": "imXT3TzOvt4",
-      "title": "責任転嫁 #shorts #新人vtuber #雑談 #配信切り抜き #チャンネル登録お願いします",
+      "title": "責任転嫁 #shorts #新人vtuber",
       "url": "https://www.youtube.com/watch?v=imXT3TzOvt4",
       "publishedAt": "2026-12-07T14:57:17Z",
       "thumbnail": "https://i.ytimg.com/vi/imXT3TzOvt4/mqdefault.jpg",
@@ -13947,7 +13947,75 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "b5NT1XULdUY",
+      "title": "きゅるるん朝まよの時間だよ～（白目）#shorts #新人vtuber #配信切り抜き",
+      "url": "https://www.youtube.com/watch?v=b5NT1XULdUY",
+      "publishedAt": "2026-12-10T09:04:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/b5NT1XULdUY/mqdefault.jpg",
+      "channelId": "UCJLYktDEOak1rSOGRVRKlLQ",
+      "channelTitle": "夕凪万夜 (Mayo Yunagi)【パレデミア学園🎮🌇】",
+      "duration": "PT1M24S",
+      "durationSeconds": 84,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "-baziyAN43g",
+      "title": "【#ブルアカ 】フラグ回収からの即解散！初イベガチャ神引き②【夕凪万夜/パレデミア学園】#shorts",
+      "url": "https://www.youtube.com/watch?v=-baziyAN43g",
+      "publishedAt": "2026-12-09T09:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/-baziyAN43g/mqdefault.jpg",
+      "channelId": "UCJLYktDEOak1rSOGRVRKlLQ",
+      "channelTitle": "夕凪万夜 (Mayo Yunagi)【パレデミア学園🎮🌇】",
+      "duration": "PT33S",
+      "durationSeconds": 33,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "XMpsXICVjEA",
+      "title": "【#ブルアカ 】初イベガチャ引いたら神引きした【夕凪万夜/パレデミア学園】#shorts",
+      "url": "https://www.youtube.com/watch?v=XMpsXICVjEA",
+      "publishedAt": "2026-12-08T09:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/XMpsXICVjEA/mqdefault.jpg",
+      "channelId": "UCJLYktDEOak1rSOGRVRKlLQ",
+      "channelTitle": "夕凪万夜 (Mayo Yunagi)【パレデミア学園🎮🌇】",
+      "duration": "PT48S",
+      "durationSeconds": 48,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "rm2UqSXP0eQ",
+      "title": "【まいまいまいごえん】探検隊出動！！＃5【パレデミア学園/夕凪万夜】",
+      "url": "https://www.youtube.com/watch?v=rm2UqSXP0eQ",
+      "publishedAt": "2026-12-07T22:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/rm2UqSXP0eQ/mqdefault.jpg",
+      "channelId": "UCJLYktDEOak1rSOGRVRKlLQ",
+      "channelTitle": "夕凪万夜 (Mayo Yunagi)【パレデミア学園🎮🌇】",
+      "duration": "PT14M14S",
+      "durationSeconds": 854,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "normal",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     }
   ],
@@ -34948,7 +35016,7 @@
       "actualStartTime": "2026-11-25T03:11:40Z",
       "actualEndTime": "2026-11-25T04:25:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -34965,7 +35033,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -34982,7 +35050,7 @@
       "actualStartTime": "2026-11-25T14:50:32Z",
       "actualEndTime": "2026-11-25T21:47:04Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -34999,7 +35067,7 @@
       "actualStartTime": "2026-11-26T10:39:38Z",
       "actualEndTime": "2026-11-26T11:36:46Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35016,7 +35084,7 @@
       "actualStartTime": "2026-11-26T11:55:07Z",
       "actualEndTime": "2026-11-26T14:27:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35033,7 +35101,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35050,7 +35118,7 @@
       "actualStartTime": "2026-11-27T03:21:09Z",
       "actualEndTime": "2026-11-27T04:43:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35067,7 +35135,7 @@
       "actualStartTime": "2026-11-27T15:57:21Z",
       "actualEndTime": "2026-11-27T18:47:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35084,7 +35152,7 @@
       "actualStartTime": "2026-11-28T03:52:27Z",
       "actualEndTime": "2026-11-28T06:36:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35101,7 +35169,7 @@
       "actualStartTime": "2026-11-28T09:22:36Z",
       "actualEndTime": "2026-11-28T10:30:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35118,7 +35186,7 @@
       "actualStartTime": "2026-11-28T13:22:10Z",
       "actualEndTime": "2026-11-28T15:35:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35135,7 +35203,7 @@
       "actualStartTime": "2026-11-29T12:54:20Z",
       "actualEndTime": "2026-11-29T14:20:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35152,7 +35220,7 @@
       "actualStartTime": "2026-12-01T17:08:13Z",
       "actualEndTime": "2026-12-01T18:38:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35169,7 +35237,7 @@
       "actualStartTime": "2026-12-02T00:34:44Z",
       "actualEndTime": "2026-12-02T02:04:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35186,7 +35254,7 @@
       "actualStartTime": "2026-12-02T12:16:11Z",
       "actualEndTime": "2026-12-02T15:18:59Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35203,7 +35271,7 @@
       "actualStartTime": "2026-12-02T22:06:36Z",
       "actualEndTime": "2026-12-03T00:39:41Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35220,7 +35288,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35237,7 +35305,7 @@
       "actualStartTime": "2026-12-03T12:01:44Z",
       "actualEndTime": "2026-12-03T14:31:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35254,7 +35322,7 @@
       "actualStartTime": "2026-12-04T03:32:23Z",
       "actualEndTime": "2026-12-04T04:35:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35271,7 +35339,7 @@
       "actualStartTime": "2026-12-04T16:33:09Z",
       "actualEndTime": "2026-12-04T17:53:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35288,7 +35356,7 @@
       "actualStartTime": "2026-12-05T10:25:25Z",
       "actualEndTime": "2026-12-05T12:25:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35305,7 +35373,7 @@
       "actualStartTime": "2026-12-06T05:36:54Z",
       "actualEndTime": "2026-12-06T07:07:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35322,7 +35390,7 @@
       "actualStartTime": "2026-12-06T08:04:02Z",
       "actualEndTime": "2026-12-06T10:03:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -35339,7 +35407,58 @@
       "actualStartTime": "2026-12-06T12:55:35Z",
       "actualEndTime": "2026-12-06T14:33:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "r1Rh-WLWjqo",
+      "title": "【歌枠】マクロス【堂下さとり/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=r1Rh-WLWjqo",
+      "publishedAt": "2026-12-10T10:50:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/r1Rh-WLWjqo/mqdefault.jpg?v=6b1a8404",
+      "channelId": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+      "channelTitle": "堂下 さとり@パレデミア学園",
+      "duration": "PT1H33M35S",
+      "durationSeconds": 5615,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T10:51:51Z",
+      "actualEndTime": "2026-12-10T12:25:27Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "ny4Fi1bpSAo",
+      "title": "【コラボ】マイクラ１期生サーバーでコラボ【堂下さとり/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=ny4Fi1bpSAo",
+      "publishedAt": "2026-12-09T19:40:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/ny4Fi1bpSAo/mqdefault.jpg",
+      "channelId": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+      "channelTitle": "堂下 さとり@パレデミア学園",
+      "duration": "PT5H25M59S",
+      "durationSeconds": 19559,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-09T12:13:00Z",
+      "actualEndTime": "2026-12-09T17:39:14Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "AKAWYpd_bAk",
+      "title": "【参加型】どん兵衛アイスとか食レポ【堂下さとり/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=AKAWYpd_bAk",
+      "publishedAt": "2026-12-09T00:55:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/AKAWYpd_bAk/mqdefault.jpg",
+      "channelId": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+      "channelTitle": "堂下 さとり@パレデミア学園",
+      "duration": "PT1H43M34S",
+      "durationSeconds": 6214,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-08T11:05:18Z",
+      "actualEndTime": "2026-12-08T12:49:00Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     }
   ],
@@ -42040,7 +42159,7 @@
       "actualStartTime": "2026-11-28T12:48:00Z",
       "actualEndTime": "2026-11-28T14:32:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -42074,7 +42193,7 @@
       "actualStartTime": "2026-12-03T12:00:11Z",
       "actualEndTime": "2026-12-03T14:32:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -42109,6 +42228,40 @@
       "actualEndTime": "2026-12-06T15:42:09Z",
       "videoType": "liveArchive",
       "fetchedAt": "2026-12-07T18:25:23.766Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "ENx4b-8rpUw",
+      "title": "【#雑談 】ガチャ引くから見守ってて【鈴木沙透/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=ENx4b-8rpUw",
+      "publishedAt": "2026-12-06T15:42:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/ENx4b-8rpUw/mqdefault.jpg?v=6b1abb2e",
+      "channelId": "UCj5nRzNFXZn9GRhITRkKElA",
+      "channelTitle": "鈴木 沙透 / Suzuki Sato",
+      "duration": "PT1H18M7S",
+      "durationSeconds": 4687,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T15:17:32Z",
+      "actualEndTime": "2026-12-10T16:35:39Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "3FWNhFafgmo",
+      "title": "【オーバーウォッチ】何も知らない社畜によるOW【鈴木沙透/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=3FWNhFafgmo",
+      "publishedAt": "2026-12-09T03:15:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/3FWNhFafgmo/mqdefault.jpg",
+      "channelId": "UCj5nRzNFXZn9GRhITRkKElA",
+      "channelTitle": "鈴木 沙透 / Suzuki Sato",
+      "duration": "PT1H32M38S",
+      "durationSeconds": 5558,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-08T12:36:47Z",
+      "actualEndTime": "2026-12-08T14:09:44Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     }
   ],
@@ -49023,7 +49176,7 @@
       "actualStartTime": "2026-11-24T11:00:31Z",
       "actualEndTime": "2026-11-24T17:44:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49040,7 +49193,7 @@
       "actualStartTime": "2026-11-25T12:16:14Z",
       "actualEndTime": "2026-11-25T15:31:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49057,7 +49210,7 @@
       "actualStartTime": "2026-11-26T14:12:28Z",
       "actualEndTime": "2026-11-26T17:38:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49074,7 +49227,7 @@
       "actualStartTime": "2026-11-27T11:58:20Z",
       "actualEndTime": "2026-11-27T18:32:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49091,7 +49244,7 @@
       "actualStartTime": "2026-11-28T22:41:12Z",
       "actualEndTime": "2026-11-29T00:28:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49108,7 +49261,7 @@
       "actualStartTime": "2026-11-30T12:31:23Z",
       "actualEndTime": "2026-11-30T14:28:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49125,7 +49278,7 @@
       "actualStartTime": "2026-12-02T10:58:47Z",
       "actualEndTime": "2026-12-02T16:44:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49142,7 +49295,7 @@
       "actualStartTime": "2026-12-03T14:20:12Z",
       "actualEndTime": "2026-12-03T15:32:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     },
     {
@@ -49159,7 +49312,24 @@
       "actualStartTime": "2026-12-07T12:00:05Z",
       "actualEndTime": "2026-12-07T15:34:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:45:10.886Z",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "7aR695Bl6LM",
+      "title": "【ネタバレあり/ #クロノクロス 】このRPG仲間回収するのが難しすぎないか？【 牡丹雪 / #パレデミア学園 】#牡丹の雪宿り",
+      "url": "https://www.youtube.com/watch?v=7aR695Bl6LM",
+      "publishedAt": "2026-12-09T19:00:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/7aR695Bl6LM/mqdefault.jpg",
+      "channelId": "UCl-qrfygvCjyA_lMR5lJzig",
+      "channelTitle": "牡丹雪@新人VTuber",
+      "duration": "PT2H57M31S",
+      "durationSeconds": 10651,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-09T12:38:04Z",
+      "actualEndTime": "2026-12-09T15:35:26Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:45:25.741Z",
       "pendingIngestion": false
     }
   ],
