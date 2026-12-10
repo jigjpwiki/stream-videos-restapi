@@ -4,9 +4,9 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-12-07T17:25:26.607Z",
-      "status": "success",
-      "failures": 0,
+      "lastAttemptAt": "2026-12-10T17:35:24.032Z",
+      "status": "failed",
+      "failures": 1,
       "lastSuccessAt": "2026-12-07T17:25:26.607Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
@@ -88,8 +88,8 @@
       "firstAttemptAt": "2026-11-10T10:15:04.258Z"
     },
     "UCaADm-qI6khKDIX8AIek1-w": {
-      "lastAttemptAt": "2026-12-07T17:25:26.607Z",
-      "lastSuccessAt": "2026-12-07T17:25:26.607Z",
+      "lastAttemptAt": "2026-12-10T17:35:24.032Z",
+      "lastSuccessAt": "2026-12-10T17:35:24.032Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T10:15:04.258Z"
@@ -130,15 +130,15 @@
       "firstAttemptAt": "2026-11-10T10:25:01.852Z"
     },
     "UCdbYinKlpkB_uMt_wPmYcsw": {
-      "lastAttemptAt": "2026-12-07T17:25:26.607Z",
-      "lastSuccessAt": "2026-12-07T17:25:26.607Z",
+      "lastAttemptAt": "2026-12-10T17:35:24.032Z",
+      "lastSuccessAt": "2026-12-10T17:35:24.032Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T10:25:01.852Z"
     },
     "UCDDYyCAWxccRh1QbjMd1NlQ": {
-      "lastAttemptAt": "2026-12-07T17:25:26.607Z",
-      "lastSuccessAt": "2026-12-07T17:25:26.607Z",
+      "lastAttemptAt": "2026-12-10T17:35:24.032Z",
+      "lastSuccessAt": "2026-12-10T17:35:24.032Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T10:25:01.852Z"
@@ -291,8 +291,8 @@
       "firstAttemptAt": "2026-11-10T08:56:08.246Z"
     },
     "UCRuWA3zi9BB3pm4J0vLan_A": {
-      "lastAttemptAt": "2026-12-07T17:25:26.607Z",
-      "lastSuccessAt": "2026-12-07T17:25:26.607Z",
+      "lastAttemptAt": "2026-12-10T17:35:24.032Z",
+      "lastSuccessAt": "2026-12-10T17:35:24.032Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:56:08.246Z"
