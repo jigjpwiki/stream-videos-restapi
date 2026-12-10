@@ -6609,7 +6609,7 @@
       "actualStartTime": "2026-11-23T09:04:37Z",
       "actualEndTime": "2026-11-23T15:35:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6626,7 +6626,7 @@
       "actualStartTime": "2026-11-25T09:02:07Z",
       "actualEndTime": "2026-11-25T15:32:59Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6643,7 +6643,7 @@
       "actualStartTime": "2026-11-26T09:08:56Z",
       "actualEndTime": "2026-11-26T17:23:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6660,7 +6660,7 @@
       "actualStartTime": "2026-12-01T22:31:41Z",
       "actualEndTime": "2026-12-01T23:05:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6677,7 +6677,7 @@
       "actualStartTime": "2026-12-02T13:16:45Z",
       "actualEndTime": "2026-12-02T14:06:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6694,7 +6694,7 @@
       "actualStartTime": "2026-12-02T09:00:40Z",
       "actualEndTime": "2026-12-02T13:08:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -6711,7 +6711,58 @@
       "actualStartTime": "2026-12-06T10:00:06Z",
       "actualEndTime": "2026-12-06T10:04:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:15:15.613Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "eOprtOBtYfY",
+      "title": "空手家VtuberのREPO！レベル10目指す！",
+      "url": "https://www.youtube.com/watch?v=eOprtOBtYfY",
+      "publishedAt": "2026-12-10T18:57:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/eOprtOBtYfY/mqdefault.jpg",
+      "channelId": "UC0H7dRRqhfOifbYQ2TURdAg",
+      "channelTitle": "桜堂 ねる",
+      "duration": "PT2H41M33S",
+      "durationSeconds": 9693,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T13:27:49Z",
+      "actualEndTime": "2026-12-10T16:09:14Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "hqIepyMQbog",
+      "title": "空手家Vtuberの壺おじ！ついに金壺？",
+      "url": "https://www.youtube.com/watch?v=hqIepyMQbog",
+      "publishedAt": "2026-12-10T16:59:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/hqIepyMQbog/mqdefault.jpg",
+      "channelId": "UC0H7dRRqhfOifbYQ2TURdAg",
+      "channelTitle": "桜堂 ねる",
+      "duration": "PT3H26M30S",
+      "durationSeconds": 12390,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T09:09:27Z",
+      "actualEndTime": "2026-12-10T12:35:51Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "OQDJe2LufIk",
+      "title": "空手家Vtuberの朝活1208",
+      "url": "https://www.youtube.com/watch?v=OQDJe2LufIk",
+      "publishedAt": "2026-12-08T12:42:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/OQDJe2LufIk/mqdefault.jpg",
+      "channelId": "UC0H7dRRqhfOifbYQ2TURdAg",
+      "channelTitle": "桜堂 ねる",
+      "duration": "PT51M4S",
+      "durationSeconds": 3064,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-07T22:29:40Z",
+      "actualEndTime": "2026-12-07T23:20:36Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     }
   ],
@@ -28926,7 +28977,7 @@
       "actualStartTime": "2026-12-05T00:22:42Z",
       "actualEndTime": "2026-12-05T03:11:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:05:08.925Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     },
     {
@@ -28943,7 +28994,24 @@
       "actualStartTime": "2026-12-05T13:17:33Z",
       "actualEndTime": "2026-12-05T15:17:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:05:08.925Z",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "JS8Q9W-HD0c",
+      "title": "【歌枠】雑食です",
+      "url": "https://www.youtube.com/watch?v=JS8Q9W-HD0c",
+      "publishedAt": "2026-12-10T05:28:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/JS8Q9W-HD0c/mqdefault.jpg",
+      "channelId": "UCxAVEiT5nj07iqZo4Ymka0Q",
+      "channelTitle": "水凪るぅ@新人VTuber",
+      "duration": "PT1H55M13S",
+      "durationSeconds": 6913,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-09T14:01:00Z",
+      "actualEndTime": "2026-12-09T15:56:58Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:25:15.246Z",
       "pendingIngestion": false
     }
   ],
