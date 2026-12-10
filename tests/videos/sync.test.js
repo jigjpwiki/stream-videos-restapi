@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { runVideos, selectDue, positiveInt } from '../../src/jobs/videoBatch.js';
 import { updateLiverVideos } from '../../src/jobs/updateVideos.js';
 import { getChannelVideos, fetchVideoIds, quotaRequest } from '../../src/services/youtube.js';
-import { guardedEdit, videoWikiClient } from '../../src/services/wikiwiki.js';
+import { guardedEdit, videoWikiClient, WikiPageNotFoundError } from '../../src/services/wikiwiki.js';
 import { runSync } from '../../src/sync.js';
 const now = new Date('2026-11-10T03:00:00Z');
 const livers = [0,1,2,3].map(n => ({ name: `L${n}`, youtubeChannelId: `UC${n}`, wikiPageName: `L${n}/動画一覧`, enabled: n !== 3 }));
@@ -84,3 +84,35 @@ test('quota caps physical attempts; schedule and classifications continue when v
  const calls=[];const report=await runSync({env:{UNIFIED_VIDEOS_ENABLED:'true'},runSchedule:async()=>{calls.push('s');throw Error();},applyClassifications:async()=>calls.push('c'),runVideoBatch:async()=>calls.push('v')});
  assert.deepEqual(calls,['s','c','v']);assert.equal(report.schedule.failed,true);
 });
+
+test('optional missing personal page skips without fetching, writing, or advancing success',()=>temporary(async output=>{
+ const liver={...livers[0],wikiPageOptional:true};
+ const previous='2026-10-01T00:00:00Z';
+ const state={channels:{UC0:{lastSuccessAt:previous,status:'page_missing',lastAttemptAt:'2026-11-08T00:00:00Z'}}};
+ let writes=0,fetches=0,reads=0;
+ const report=await runVideos({env:{YOUTUBE_API_KEY:'test',DRY_RUN:'false',VIDEO_WIKI_WRITE_ENABLED:'true'},livers:[liver],state,cache:{},now,output,
+ wiki:{get:async()=>{reads++;throw new WikiPageNotFoundError();},put:async()=>writes++},
+ update:async()=>{fetches++;throw Error('must not fetch');},persistState:async()=>{},persistCache:async()=>{}});
+ assert.equal(reads,1);assert.equal(fetches,0);assert.equal(writes,0);
+ assert.equal(report.failed,false);assert.equal(report.pageMissing,1);
+ assert.equal(report.results.UC0.outcome,'page_missing');assert.equal(report.channels.UC0.lastSuccessAt,previous);
+ assert.deepEqual(selectDue([liver],{channels:report.channels},new Date(+now+600000)),[]);
+ assert.deepEqual(selectDue([liver],{channels:report.channels},new Date(+now+86400000)),[liver]);
+}));
+test('new optional page can start normal history after it is created, while missing page never creates cursor',()=>temporary(async output=>{
+ const liver={...livers[0],wikiPageOptional:true};let exists=false,updates=0;
+ const env={YOUTUBE_API_KEY:'test',DRY_RUN:'false',VIDEO_WIKI_WRITE_ENABLED:'true'};
+ const base={env,livers:[liver],cache:{},output,wiki:{get:async()=>{if(!exists)throw new WikiPageNotFoundError();return source;}},persistState:async()=>{},persistCache:async()=>{},update:async(l,k,o)=>{updates++;assert.ok(o.history);return {success:true,history:{complete:true,nextPageToken:null}};}};
+ const first=await runVideos({...base,state:{channels:{}},now});
+ assert.equal(first.channels.UC0.history,undefined);assert.equal(first.channels.UC0.lastSuccessAt,undefined);assert.equal(updates,0);
+ exists=true;const next=await runVideos({...base,state:{channels:first.channels},now:new Date(+now+86400000)});
+ assert.equal(updates,1);assert.equal(next.channels.UC0.status,'success');assert.equal(next.failed,false);
+}));
+test('optional page never hides authentication or post-write 404 failures',()=>temporary(async output=>{
+ const liver={...livers[0],wikiPageOptional:true};
+ const base={env:{YOUTUBE_API_KEY:'test',DRY_RUN:'false',VIDEO_WIKI_WRITE_ENABLED:'true'},livers:[liver],cache:{},now,output,persistState:async()=>{},persistCache:async()=>{}};
+ const auth=await runVideos({...base,state:{channels:{}},wiki:{get:async()=>{throw Error('auth failed');}}});
+ assert.equal(auth.failed,true);assert.equal(auth.channels.UC0.status,'failed');
+ const post=await runVideos({...base,state:{channels:{UC0:{lastSuccessAt:'2026-10-01T00:00:00Z'}}},wiki:{},update:async()=>{const e=new WikiPageNotFoundError();e.operation='verify_get';e.writeAttempted=true;throw e;}});
+ assert.equal(post.failed,true);assert.equal(post.pageMissing,0);
+}));

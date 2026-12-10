@@ -4,7 +4,7 @@ import {classifierClient} from '../classification/sync.js';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { loadLivers } from '../config/livers.js';
 import { loadState, saveState, loadCache, saveCache } from '../services/storage.js';
-import { videoWikiClient } from '../services/wikiwiki.js';
+import { videoWikiClient, WikiPageNotFoundError } from '../services/wikiwiki.js';
 import { getChannelVideos, getChannelHistoryPage, quotaRequest } from '../services/youtube.js';
 import { updateLiverVideos } from './updateVideos.js';
 
@@ -16,6 +16,10 @@ export function positiveInt(value, fallback, max = 365) {
 export function selectDue(livers, state, now, { batchSize = 5, intervalHours = 2 } = {}) {
   return livers.filter(l => l.enabled).filter(l => {
     const s = state.channels?.[l.youtubeChannelId];
+    // A confirmed absent optional Wiki page is checked again after one day.
+    if (l.wikiPageOptional && s?.status === 'page_missing') {
+      return !Number.isFinite(Date.parse(s.lastAttemptAt)) || +now - Date.parse(s.lastAttemptAt) >= 24 * 3600000;
+    }
     return !!s?.history || !s?.lastSuccessAt || !Number.isFinite(Date.parse(s.lastSuccessAt)) || +now - Date.parse(s.lastSuccessAt) >= intervalHours * 3600000;
   }).sort((a,b) => {
     const sa = state.channels?.[a.youtubeChannelId] ?? {};
@@ -70,7 +74,15 @@ export async function runVideos({ env = process.env, now = new Date(), livers, s
     const history = fullHistory ? status.history : undefined;
     const lastSuccessAt = manualDays ? undefined : status.lastSuccessAt ?? status.firstAttemptAt;
     status.lastAttemptAt = now.toISOString();
+    let checkingPage = false;
     try {
+      // Before a first backfill or a missing-page recheck, verify the page
+      // exists without spending YouTube quota or creating a Wiki page.
+      if (liver.wikiPageOptional && (!Number.isFinite(Date.parse(previous?.lastSuccessAt)) || previous?.status === 'page_missing')) {
+        checkingPage = true;
+        await wiki.get(liver.wikiPageName);
+        checkingPage = false;
+      }
       const result = await update(liver, env.YOUTUBE_API_KEY, { wiki, cache, now, daysBack, lastSuccessAt, history, dryRun, writeEnabled: !dryRun, output, classifier, ingestionLimit, custodyEnabled:env.CLASSIFIER_CUSTODY_ENABLED==='true', checkpointCache:persistCache,
         fetchVideos: (channel, key, options) => getChannelVideos(channel, key, { ...options, request }),
         fetchHistoryPage: (channel, key, options) => getChannelHistoryPage(channel, key, { ...options, request }) });
@@ -95,6 +107,13 @@ export async function runVideos({ env = process.env, now = new Date(), livers, s
         rateLimit.postpone(error);
         if(previous)state.channels[id]=previous;else delete state.channels[id];
         report.results[id]={success:false,outcome:'deferred',...requestErrorDetails(error),...rateLimit.snapshot()};
+      }else if(liver.wikiPageOptional && error instanceof WikiPageNotFoundError &&
+        (checkingPage || (error.operation === 'get' && !error.writeAttempted && !error.writeUnverified))){
+        // A missing personal list does not affect the independent front-page
+        // schedule. Preserve prior success/cursor; do not pretend a fetch succeeded.
+        state.channels[id] = { ...previous, firstAttemptAt: status.firstAttemptAt,
+          lastAttemptAt: now.toISOString(), status: 'page_missing', failures: 0 };
+        report.results[id] = { success: true, skipped: true, outcome: 'page_missing', page: liver.wikiPageName, written: false };
       }else{
         status.status = 'failed'; status.failures = (status.failures ?? 0) + 1;
         // Fixed diagnostic, no remote body or credentials. Failed attempts never move success watermark.
@@ -106,11 +125,12 @@ export async function runVideos({ env = process.env, now = new Date(), livers, s
   }
   report.deferred=Object.values(report.results).filter(r=>r.outcome==='deferred').length;
   report.failed=Object.values(report.results).some(r=>!r.success&&r.outcome!=='deferred');
+  report.pageMissing=Object.values(report.results).filter(r=>r.outcome==='page_missing').length;
   report.historyPending=Object.keys(report.results).filter(id=>report.results[id].success && report.results[id].history?.complete===false).length;
   report.complete=!report.failed&&!report.deferred&&!report.historyPending;
   report.outcome=report.failed?'failure':report.deferred?'deferred':report.historyPending?'backfill_pending':'success';
   await mkdir(output, { recursive: true });
   await writeFile(`${output}/report.json`, JSON.stringify(report, null, 2) + '\n');
-  console.log(JSON.stringify({ total: report.total, enabled: report.enabled, selected: targets.length, dryRun, historyPending:report.historyPending, backfill:report.backfill, failed: Object.values(report.results).filter(r=>!r.success&&r.outcome!=='deferred').length, deferred:report.deferred,outcome:report.outcome,complete:report.complete }));
+  console.log(JSON.stringify({ total: report.total, enabled: report.enabled, selected: targets.length, dryRun, historyPending:report.historyPending, backfill:report.backfill, failed: Object.values(report.results).filter(r=>!r.success&&r.outcome!=='deferred').length, deferred:report.deferred,pageMissing:report.pageMissing,outcome:report.outcome,complete:report.complete }));
   return report;
 }
