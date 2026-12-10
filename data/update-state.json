@@ -539,13 +539,11 @@
     },
     "UCyY_NaAfv6k0CdHFcmYDqCA": {
       "firstAttemptAt": "2026-12-10T18:55:11.315Z",
-      "history": {
-        "startedAt": "2026-12-10T18:55:11.315Z",
-        "pageToken": "EAAaH1BUOkNKWUJJaEJHTmpVNU1rUTFRVEV3TnpjeE5qZzA"
-      },
-      "lastAttemptAt": "2026-12-10T22:55:09.205Z",
-      "status": "failed",
-      "failures": 1
+      "lastAttemptAt": "2026-12-10T23:15:24.608Z",
+      "status": "success",
+      "failures": 0,
+      "lastSuccessAt": "2026-12-10T18:55:11.315Z",
+      "historyCompletedAt": "2026-12-10T23:15:24.608Z"
     },
     "UCz339ZwPv-i_PaBi_FVCF6w": {
       "firstAttemptAt": "2026-12-10T18:55:11.315Z",
