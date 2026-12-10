@@ -32,6 +32,7 @@ test('rejects malformed entries and reports the invalid field or duplicate', () 
   }
   assert.throws(() => validateLivers([{ ...entry(1), youtubeChannelId: '@handle' }]), /invalid YouTube channel ID/);
   assert.throws(() => validateLivers([{ ...entry(1), enabled: 'true' }]), /enabled must be true or false/);
+  assert.throws(() => validateLivers([{ ...entry(1), wikiPageOptional: 'true' }]), /wikiPageOptional must be true or false/);
   assert.throws(() => validateLivers([entry(1), { ...entry(2), youtubeChannelId: entry(1).youtubeChannelId }]), /entry 2: duplicate youtubeChannelId/);
   assert.throws(() => validateLivers([entry(1), { ...entry(2), wikiPageName: entry(1).wikiPageName, enabled: false }]), /entry 2: duplicate wikiPageName/);
 });
