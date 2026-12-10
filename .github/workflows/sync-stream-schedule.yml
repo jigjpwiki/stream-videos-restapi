@@ -50,7 +50,8 @@ jobs:
           retention-days: 7
   classifier-checks:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    # Playwright's browser dependencies are supported on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
