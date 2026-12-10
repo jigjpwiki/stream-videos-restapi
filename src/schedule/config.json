@@ -119,11 +119,6 @@
     "facePage": "桜堂ねる/face.png",
     "menuOrder": 60
   },
-  "youtube:UCOH9jshsynMeCSRlPhiC": {
-    "displayName": "猫乃間うと",
-    "facePage": "猫乃間うと/face.png",
-    "menuOrder": 35
-  },
   "youtube:UChccV6U0Tkx9de4YjXbEelw": {
     "displayName": "雛菊のん",
     "facePage": "雛菊のん/face.png",
@@ -458,5 +453,15 @@
     "displayName": "鬼多見アユム",
     "facePage": "鬼多見アユム/face.png",
     "menuOrder": 75
+  },
+  "youtube:UCOH9jshsynMeCSRlPhiCSvw": {
+    "displayName": "猫乃間うと",
+    "facePage": "猫乃間うと/face.png",
+    "menuOrder": 35
+  },
+  "youtube:UCtmMsFjXCXSUqdg6dehYKnA": {
+    "displayName": "恋歌さわこ",
+    "facePage": "恋歌さわこ/face.png",
+    "menuOrder": 15
   }
 }
