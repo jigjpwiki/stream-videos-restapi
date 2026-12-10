@@ -57219,7 +57219,7 @@
       "actualStartTime": "2026-11-23T15:30:34Z",
       "actualEndTime": "2026-11-23T17:04:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:55:18.350Z",
+      "fetchedAt": "2026-12-10T19:55:29.829Z",
       "pendingIngestion": false
     },
     {
@@ -57253,7 +57253,7 @@
       "actualStartTime": "2026-11-26T16:10:51Z",
       "actualEndTime": "2026-11-26T17:56:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:55:18.350Z",
+      "fetchedAt": "2026-12-10T19:55:29.829Z",
       "pendingIngestion": false
     },
     {
@@ -57270,7 +57270,24 @@
       "actualStartTime": "2026-11-30T15:40:53Z",
       "actualEndTime": "2026-11-30T18:13:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T18:55:18.350Z",
+      "fetchedAt": "2026-12-10T19:55:29.829Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "0TwUznzyrSQ",
+      "title": "【#雑談 】12月最初の雑談てことにしよう【汐月永遠/パレデミア学園】#永遠との時間",
+      "url": "https://www.youtube.com/watch?v=0TwUznzyrSQ",
+      "publishedAt": "2026-11-30T18:13:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/0TwUznzyrSQ/mqdefault.jpg?v=6b1aca63",
+      "channelId": "UCCCm2ueQtW3mYUMB7Excq8g",
+      "channelTitle": "汐月永遠-Siduki Towa-",
+      "duration": "PT2H1M13S",
+      "durationSeconds": 7273,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T16:00:52Z",
+      "actualEndTime": "2026-12-10T18:02:05Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T19:55:29.829Z",
       "pendingIngestion": false
     }
   ],
