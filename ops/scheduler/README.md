@@ -5,10 +5,10 @@
 ## 動作
 
 - cronはUTCで10分ごと。単一名のDurable Objectがリクエストを直列化し、起動試行slot・時刻を永続化する。再配信、隣接slot境界も周期境界の最大1分の遅延差を許容しつつ最低9分あけ、POST前に記録する。POST timeout/403/429は即再試行せず次周期に回す。
-- mainの当該workflowの最新100runに未完了/直近起動があれば追加起動しない。通常手動やpushも頻度抑制に含める。古いactive runが100件外になる場合や確認後の手動起動とのraceは、この確認だけでは排除できないため、既存のActions concurrencyを最終的なwriter排他に使う。厳密な分散exactly-onceは保証しない。
+- mainの当該workflowの最新100runに未完了/直近起動があれば原則追加起動しない。例外は下記の停滞キュー復旧のみ。通常手動やpushも頻度抑制に含める。古いactive runが100件外になる場合や確認後の手動起動とのraceは、この確認だけでは排除できないため、既存のActions concurrencyを最終的なwriter排他に使う。厳密な分散exactly-onceは保証しない。
 - `SCHEDULE_DRIVER=cloudflare`で標準scheduleの実処理をskipし、外部の`periodic=true`を許可。未設定/`github`は逆。両方有効でも二つの定期収集経路を動かさない。通常手動は維持。手動の繰り返し実行までレート制限する仕組みではない。
 - 外部`periodic=true`はscheduleと同じDRY_RUN判定を使う。`WIKI_WRITE_ENABLED == 'true'`の場合だけ書込み可能で、それ以外はdry-run。処理本体のwriteEnabledチェックも維持する。手動のdry_run既定trueはそのまま。動画更新も同じ起動に統合する。[段階切替・状態保存・合計クォータ](../../docs/unified-sync.md)を参照。旧2時間cronは動作確認後に停止する。
-- APIエラー/残クォータ100未満ではfail closed。各GitHub呼出しは3秒timeout（DO直列区間の30秒上限内に収める）。1 tickあたりGET 1〜6回+POST最大1回、1日最大144 dispatch。2つを合算しても定常時GitHubリクエストは概ね数十回/時程度（監視頻度を含めて算定）。YouTube等は既存の定期間隔・キャッシュを維持し、GitHub/nativeとの二重収集を抑制する。欠落が解消すれば実際の収集回数は本来の予定数まで増えるため、既存APIの合計日次使用量を切替前後で確認する。新たな探索や自動リトライは増やさない。
+- APIエラー/残クォータ100未満ではfail closed。各GitHub呼出しは3秒timeout（DO直列区間の30秒上限内に収める）。1 tickあたり通常GET 1〜6回+POST最大1回、停滞キュー確認時はGET最大4回追加（並列）、1日最大144 dispatch。2つを合算しても定常時GitHubリクエストは概ね数十回/時程度（監視頻度を含めて算定）。YouTube等は既存の定期間隔・キャッシュを維持し、GitHub/nativeとの二重収集を抑制する。欠落が解消すれば実際の収集回数は本来の予定数まで増えるため、既存APIの合計日次使用量を切替前後で確認する。新たな探索や自動リトライは増やさない。
 
 ## 導入手順（マージ後、別途承認された運用作業）
 
@@ -26,6 +26,18 @@
 認証付き`/health`は`last_success.completed_at`（UTC）、run URL/id、last_tick、last_errorを返す。workflow全体のsuccessだけでなく実際の`sync` job成功を確認し、実行元gateでskipされたrunを成功扱いしない。最新100runのうち直近5件の成功定期runまで確認し、見つからなければ永続化済み日時を使う（未観測ならnull）。失敗履歴はlast_errorとして保持する。
 
 最終成功またはCron受信が3周期（30分）を超えるとHTTP 503。起動直後も成功未観測なら503。GitHub認証失効・APIエラーも503。手動成功のみでは定期系の異常を隠さない。Workerのtickは構造化ログを出すが、通知の実配送は外部監視側で設定・テストする。Worker自体の停止、無料枠到達、token失効も監視対象になる。
+
+## 停滞キューからの復旧
+
+2026-12-08の障害対策。run 47899729260 がqueuedのままジョブ0件となり、Cloudflare dispatchと統合動画取得が停止。先に配信スケジュールサイトで検証した修正（jigjpwiki.github.io PR #108）を移植。
+
+- 未完了runが1件だけで、queuedの更新日時が60分以上前、run ID・attempt・作成/更新日時が有効で、jobs APIが明示的に0件を返す場合のみ復旧候補。
+- 後続の実行で実際のsync job成功、または「Generate previews and optionally sync」stepまで到達して終了した失敗を確認すれば、古いレコードが実行を妨げていない証拠とする。後者は稼働の証拠であり、Wiki更新成功とはみなさない。直近最大3候補を並列確認し、標準scheduleのtestだけが成功したrunよりもdispatchを優先する。
+- 証拠がなければ同一状態かつジョブ0件の2回の観測（最低9分離す）後に復旧用dispatchを1回だけ許可。試行済みをPOST前に永続化し、応答不明でも繰り返さない。実処理が開始できた証拠が得られるまで追加の復旧試行は停止する。
+- 他の実行中/待機状態、複数の未完了run、jobが存在する場合、APIエラーや曖昧な応答では従来の抑制を維持。両workflowの共通wiki-writer排他、既存書込みフラグ、dry-run、クォータ、永続状態は変更しない。自動キャンセル・削除はしない。
+- 認証付きhealthおよびtickログにstalled_queue（run ID、attempt、観測時刻、probe_attempted、witness_run_id）を出力。healthの成功日時は従来どおり実際の定期sync job成功のみを使用する。
+- マージ後、既存wiki-stream-schedulerを対象に node --test ops/scheduler/worker.test.mjs、npx wrangler deploy --config ops/scheduler/wrangler.jsonc --dry-run を確認し、同じコマンドから --dry-run を外して本番反映。既存SecretやDO bindingを変更しない。
+- 復旧後は定期dispatchのsync実行、配信情報のWiki書込み結果または差分なし、動画取得の対象別成功・失敗と状態保存を確認。前回成功日時を基準に過去動画を再走査するため、stateの初期化や一括全期間取得は不要。GitHub内の異常run自体の修復は別途必要。
 
 ## ロールバック
 
