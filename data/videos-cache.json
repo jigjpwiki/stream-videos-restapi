@@ -39007,7 +39007,7 @@
       "actualStartTime": "2026-11-23T11:30:47Z",
       "actualEndTime": "2026-11-23T13:01:23Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39024,7 +39024,7 @@
       "actualStartTime": "2026-11-23T23:33:54Z",
       "actualEndTime": "2026-11-24T03:05:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39041,7 +39041,7 @@
       "actualStartTime": "2026-11-26T00:29:17Z",
       "actualEndTime": "2026-11-26T02:24:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39058,7 +39058,7 @@
       "actualStartTime": "2026-11-28T10:06:52Z",
       "actualEndTime": "2026-11-28T12:11:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39075,7 +39075,7 @@
       "actualStartTime": "2026-12-01T10:17:24Z",
       "actualEndTime": "2026-12-01T12:39:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39092,7 +39092,7 @@
       "actualStartTime": "2026-12-04T10:26:32Z",
       "actualEndTime": "2026-12-04T12:14:23Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -39109,32 +39109,32 @@
       "actualStartTime": "2026-12-04T23:22:42Z",
       "actualEndTime": "2026-12-05T00:35:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
       "videoId": "c8WG6cg7SBY",
       "title": "【#歌枠】素人カラオケ配信【新巻るろな／パレデミア学園】　#vtuber",
       "url": "https://www.youtube.com/watch?v=c8WG6cg7SBY",
-      "publishedAt": "2026-12-07T10:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/c8WG6cg7SBY/mqdefault.jpg?v=6b16843a",
+      "publishedAt": "2026-12-08T00:27:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/c8WG6cg7SBY/mqdefault.jpg",
       "channelId": "UCUd4wJjvPQflbLnsk_YHleA",
       "channelTitle": "新巻るろな【パレデミア学園】",
-      "duration": "PT1H53M11S",
-      "durationSeconds": 6791,
+      "duration": "PT1H52M9S",
+      "durationSeconds": 6729,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-07T10:22:03Z",
       "actualEndTime": "2026-12-07T12:15:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
       "videoId": "eYz4Bd3DNQo",
       "title": "【浮気判定シート】結局のところ、どこからが浮気なんですか？【新巻るろな／パレデミア学園】#VTuber #雑談",
       "url": "https://www.youtube.com/watch?v=eYz4Bd3DNQo",
-      "publishedAt": "2026-12-07T12:47:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/eYz4Bd3DNQo/mqdefault.jpg?v=6b16aad6",
+      "publishedAt": "2026-12-07T19:01:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/eYz4Bd3DNQo/mqdefault.jpg",
       "channelId": "UCUd4wJjvPQflbLnsk_YHleA",
       "channelTitle": "新巻るろな【パレデミア学園】",
       "duration": "PT2H45M29S",
@@ -39143,7 +39143,41 @@
       "actualStartTime": "2026-12-07T13:22:05Z",
       "actualEndTime": "2026-12-07T16:07:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "pcVekfpkldo",
+      "title": "【#歌枠】おれだけが自由な歌枠【新巻るろな／パレデミア学園】　#vtuber",
+      "url": "https://www.youtube.com/watch?v=pcVekfpkldo",
+      "publishedAt": "2026-12-10T14:32:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/pcVekfpkldo/mqdefault.jpg",
+      "channelId": "UCUd4wJjvPQflbLnsk_YHleA",
+      "channelTitle": "新巻るろな【パレデミア学園】",
+      "duration": "PT3H37M17S",
+      "durationSeconds": 13037,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-10T08:48:18Z",
+      "actualEndTime": "2026-12-10T12:26:46Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "mrJWawhAii8",
+      "title": "【 #朝活 】うんうん、それは朝活だね【新巻るろな／パレデミア学園】#VTuber #雑談",
+      "url": "https://www.youtube.com/watch?v=mrJWawhAii8",
+      "publishedAt": "2026-12-08T02:48:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/mrJWawhAii8/mqdefault.jpg",
+      "channelId": "UCUd4wJjvPQflbLnsk_YHleA",
+      "channelTitle": "新巻るろな【パレデミア学園】",
+      "duration": "PT3H56S",
+      "durationSeconds": 10856,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-07T23:00:49Z",
+      "actualEndTime": "2026-12-08T02:01:41Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     }
   ],
@@ -58791,7 +58825,7 @@
       "actualStartTime": "2026-11-24T13:47:36Z",
       "actualEndTime": "2026-11-24T19:09:58Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58808,7 +58842,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58825,7 +58859,7 @@
       "actualStartTime": "2026-11-26T13:32:34Z",
       "actualEndTime": "2026-11-26T18:36:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58842,7 +58876,7 @@
       "actualStartTime": "2026-11-27T13:25:02Z",
       "actualEndTime": "2026-11-27T15:11:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58859,7 +58893,7 @@
       "actualStartTime": "2026-11-28T12:31:04Z",
       "actualEndTime": "2026-11-28T15:15:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58876,7 +58910,7 @@
       "actualStartTime": "2026-11-29T14:30:51Z",
       "actualEndTime": "2026-11-29T16:34:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58893,7 +58927,7 @@
       "actualStartTime": "2026-11-30T13:52:31Z",
       "actualEndTime": "2026-11-30T16:58:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58910,7 +58944,7 @@
       "actualStartTime": "2026-12-01T13:34:49Z",
       "actualEndTime": "2026-12-01T17:25:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58927,7 +58961,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58944,7 +58978,7 @@
       "actualStartTime": "2026-12-02T13:40:19Z",
       "actualEndTime": "2026-12-02T17:04:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58961,7 +58995,7 @@
       "actualStartTime": "2026-12-04T14:55:24Z",
       "actualEndTime": "2026-12-04T15:45:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58978,7 +59012,7 @@
       "actualStartTime": "2026-12-05T12:34:56Z",
       "actualEndTime": "2026-12-05T15:01:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     },
     {
@@ -58995,7 +59029,75 @@
       "actualStartTime": "2026-12-06T12:54:45Z",
       "actualEndTime": "2026-12-06T15:41:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-07T17:15:39.212Z",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "7Y70EcxjOJQ",
+      "title": "リスナーに泣かされるVTuber #shorts",
+      "url": "https://www.youtube.com/watch?v=7Y70EcxjOJQ",
+      "publishedAt": "2026-12-09T09:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/7Y70EcxjOJQ/mqdefault.jpg",
+      "channelId": "UC8zjZBqGnx_j55ZJzluhW8A",
+      "channelTitle": "香桜あんにん / Kosakura Annin 【パレデミア学園】",
+      "duration": "PT37S",
+      "durationSeconds": 37,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "ggkxkB5fkrw",
+      "title": "【深夜の背徳飯ASMR】 お腹が空いてくる時間だよね？深夜の飯テロ配信 #あんにんたいむ #203【パレデミア学園/香桜あんにん/＃新人VTuber】",
+      "url": "https://www.youtube.com/watch?v=ggkxkB5fkrw",
+      "publishedAt": "2026-12-09T07:20:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/ggkxkB5fkrw/mqdefault.jpg",
+      "channelId": "UC8zjZBqGnx_j55ZJzluhW8A",
+      "channelTitle": "香桜あんにん / Kosakura Annin 【パレデミア学園】",
+      "duration": "PT1H17M14S",
+      "durationSeconds": 4634,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-08T17:52:05Z",
+      "actualEndTime": "2026-12-08T19:09:07Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "Z7olCJZveLU",
+      "title": "【添い寝ASMR】心音・寝息で安心 睡眠導入ASMR　ぎゅーっと添い寝ひそひそ話そ #あんにんたいむ #202【パレデミア学園/香桜あんにん/＃新人VTuber】",
+      "url": "https://www.youtube.com/watch?v=Z7olCJZveLU",
+      "publishedAt": "2026-12-08T17:50:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z7olCJZveLU/mqdefault.jpg",
+      "channelId": "UC8zjZBqGnx_j55ZJzluhW8A",
+      "channelTitle": "香桜あんにん / Kosakura Annin 【パレデミア学園】",
+      "duration": "PT3H11M50S",
+      "durationSeconds": 11510,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-08T13:59:12Z",
+      "actualEndTime": "2026-12-08T17:10:54Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "dCpwo7wuEFw",
+      "title": "【寝落ちにどうぞ】おっとり癒しボイスのスローライフ #あんにんたいむ #201【パレデミア学園/香桜あんにん/＃新人VTuber】",
+      "url": "https://www.youtube.com/watch?v=dCpwo7wuEFw",
+      "publishedAt": "2026-12-07T19:44:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/dCpwo7wuEFw/mqdefault.jpg",
+      "channelId": "UC8zjZBqGnx_j55ZJzluhW8A",
+      "channelTitle": "香桜あんにん / Kosakura Annin 【パレデミア学園】",
+      "duration": "PT5H41M50S",
+      "durationSeconds": 20510,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-07T13:38:03Z",
+      "actualEndTime": "2026-12-07T19:19:43Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-10T17:25:29.929Z",
       "pendingIngestion": false
     }
   ],
