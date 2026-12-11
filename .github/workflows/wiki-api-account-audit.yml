@@ -1,0 +1,60 @@
+name: One-off read-only Wiki account source audit
+on:
+  push:
+    branches: [test/wiki-api-account-audit-20261211]
+    paths: ['.github/workflows/wiki-api-account-audit.yml']
+permissions: {}
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Read specified public pages via Wiki API
+        env:
+          WIKI_API_BASE_URL: ${{ secrets.WIKI_API_BASE_URL }}
+          WIKI_PASSWORD: ${{ secrets.WIKI_PASSWORD }}
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, urllib.error, os, json, re, time
+          base=os.environ.get('WIKI_API_BASE_URL','').rstrip('/')
+          password=os.environ.get('WIKI_PASSWORD','')
+          if base!='https://api.wikiwiki.jp/jigjp' or not password:
+              raise SystemExit('Wiki configuration unavailable')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def request(path, headers, body=None):
+              req=urllib.request.Request(base+path, data=body, headers=headers)
+              with opener.open(req, timeout=20) as response:
+                  return json.loads(response.read(2000000))
+          try:
+              auth=request('/auth',{'Content-Type':'application/json'},json.dumps({'password':password}).encode())
+              token=auth['token']
+              if not isinstance(token,str) or not token: raise ValueError()
+          except urllib.error.HTTPError as e:
+              raise SystemExit('Wiki auth HTTP '+str(e.code))
+          except Exception:
+              raise SystemExit('Wiki auth failed')
+          headers={'Authorization':'Bearer '+token}
+          pages=['パレデミア学園/活動場所早見表/'+d for d in ['ミュゥ寮','クゥ寮','バゥ寮','ウィニー寮']]+['緋雨柚','白尾すず','雪紫誉']
+          for page in pages:
+              try:
+                  source=request('/page/'+urllib.parse.quote(page,safe=''),headers)['source']
+                  if not isinstance(source,str): raise ValueError()
+                  lines=[]
+                  for line in source.splitlines():
+                      if line.lstrip().startswith('//'): continue
+                      if re.search(r'(?:tiktok\.com|twitter\.com|x\.com|youtube\.com|youtu\.be|twitch\.tv|&twitter\(|&x\(|&tiktok\()',line,re.I):
+                          if page.startswith('パレデミア学園/') and not line.startswith('|'): continue
+                          # Only public account rows; never output entire source or credentials.
+                          if token in line or password in line: continue
+                          lines.append(line[:1500])
+                  print('WIKI_AUDIT '+json.dumps({'page':page,'lines':lines[:100]},ensure_ascii=False),flush=True)
+              except urllib.error.HTTPError as e:
+                  print('WIKI_AUDIT '+json.dumps({'page':page,'http':e.code},ensure_ascii=False),flush=True)
+                  if e.code in (401,403,429): break
+              except Exception as e:
+                  print('WIKI_AUDIT '+json.dumps({'page':page,'error':type(e).__name__},ensure_ascii=False),flush=True)
+                  break
+              time.sleep(2)
+          PY
