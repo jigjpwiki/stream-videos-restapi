@@ -82477,7 +82477,7 @@
       "actualStartTime": "2026-11-28T12:09:18Z",
       "actualEndTime": "2026-11-28T19:00:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82494,7 +82494,7 @@
       "actualStartTime": "2026-11-29T11:03:20Z",
       "actualEndTime": "2026-11-29T17:39:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82511,7 +82511,7 @@
       "actualStartTime": "2026-12-05T11:09:26Z",
       "actualEndTime": "2026-12-05T16:30:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82528,7 +82528,7 @@
       "actualStartTime": "2026-12-06T11:02:08Z",
       "actualEndTime": "2026-12-06T15:02:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82545,7 +82545,7 @@
       "actualStartTime": "2026-12-09T11:09:18Z",
       "actualEndTime": "2026-12-09T15:42:16Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82562,7 +82562,7 @@
       "actualStartTime": "2026-12-08T12:03:30Z",
       "actualEndTime": "2026-12-08T17:15:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     },
     {
@@ -82579,7 +82579,24 @@
       "actualStartTime": "2026-12-11T08:03:52Z",
       "actualEndTime": "2026-12-11T15:10:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T16:35:44.192Z",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "Fjg8pwMawGE",
+      "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#12 感動のホウオウゲットからの冒険...！🧡【橙葉ぽん/ぷろのゔぁ 】",
+      "url": "https://www.youtube.com/watch?v=Fjg8pwMawGE",
+      "publishedAt": "2026-12-12T20:20:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fjg8pwMawGE/mqdefault.jpg",
+      "channelId": "UC0aNUh8VfQwgqj0taB8MDpg",
+      "channelTitle": "橙葉ぽん / Touha Pon【ぷろのゔぁ】",
+      "duration": "PT7H29M32S",
+      "durationSeconds": 26972,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-12T11:05:20Z",
+      "actualEndTime": "2026-12-12T18:35:08Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-12T21:05:35.128Z",
       "pendingIngestion": false
     }
   ],
