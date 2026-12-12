@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { wikiHttpClient, createWikiRateLimit, isWikiRateLimited } from '../services/wikiHttp.js';
-import { httpClient, HttpRequestError, requestErrorDetails } from './http.js';
+import { httpClient, HttpRequestError, requestErrorDetails, timestamp } from './http.js';
 import { normalize, classify } from './normalize.js';
 import { verify } from './verify.js';
 import { sync, wikiClient } from './sync.js';
@@ -32,7 +32,35 @@ export async function run({ env = process.env, fetchImpl = fetch, now = new Date
     records.push(...normalize(data, platform, report.skipped));
   }
   const verified = await verify(records, { request, env, now });
+  // TikTok uses the already collected public snapshot; no TikTok API or credential.
+  // A stale or unavailable feed must not erase the existing verified YouTube/Twitch updates.
+  let tiktokUnavailable=false;
+  if (!fixture || Object.hasOwn(fixture,'tiktok')) {
+    try {
+      const metadata=fixture?fixture.last_updated:await request('Jigdule last_updated','https://www.jigdule.jp/data/last_updated.json');
+      const stamp=metadata?.tiktok;
+      const age=+now-Date.parse(stamp);
+      if(!timestamp(stamp)||age>35*60000||age< -5*60000) {
+        tiktokUnavailable=true;
+        report.tiktok={status:'stale_or_missing'};
+      } else {
+        const data=fixture?fixture.tiktok:await request('Jigdule tiktok','https://www.jigdule.jp/data/tiktok.json');
+        report.sources.tiktok=data?.length;
+        const skipped={};
+        const rows=normalize(data,'tiktok',skipped);
+        if(skipped.invalidURL||skipped.invalidIdentity||skipped.invalidDate)throw new Error('Invalid TikTok live snapshot');
+        for(const [reason,count] of Object.entries(skipped))report.skipped[reason]=(report.skipped[reason]||0)+count;
+        if(rows.some(r=>Date.parse(r.date)>+now+5*60000))throw new Error('Future TikTok live start');
+        verified.push(...rows);
+        report.tiktok={status:'ok',lastUpdated:stamp,live:rows.length};
+      }
+    } catch {
+      tiktokUnavailable=true;
+      report.tiktok={status:'unavailable'};
+    }
+  }
   const sections = classify(verified, now, config);
+  if(tiktokUnavailable)sections.tiktokUnavailable=true;
   Object.assign(report, { live: sections.live.length, upcoming: sections.upcoming.length, verified: verified.length });
   const wiki = fixture ? { get: async () => fixture.source, put: async () => { throw new Error('Fixture write prohibited'); } } : wikiClient(request, env);
   await mkdir(output, { recursive: true });
