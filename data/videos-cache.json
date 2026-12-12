@@ -76628,7 +76628,7 @@
       "actualStartTime": "2026-12-04T14:44:33Z",
       "actualEndTime": "2026-12-04T16:03:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T06:15:30.944Z",
+      "fetchedAt": "2026-12-12T08:35:16.290Z",
       "pendingIngestion": false
     },
     {
@@ -76645,7 +76645,7 @@
       "actualStartTime": "2026-12-10T09:10:05Z",
       "actualEndTime": "2026-12-10T11:06:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T06:15:30.944Z",
+      "fetchedAt": "2026-12-12T08:35:16.290Z",
       "pendingIngestion": false
     },
     {
@@ -76662,7 +76662,7 @@
       "actualStartTime": "2026-12-08T12:03:48Z",
       "actualEndTime": "2026-12-08T13:36:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T06:15:30.944Z",
+      "fetchedAt": "2026-12-12T08:35:16.290Z",
       "pendingIngestion": false
     }
   ],
