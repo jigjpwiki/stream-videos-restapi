@@ -463,5 +463,371 @@
     "displayName": "恋歌さわこ",
     "facePage": "恋歌さわこ/face.png",
     "menuOrder": 15
+  },
+  "tiktok:sakusakusaku107": {
+    "displayName": "さくさくさく",
+    "facePage": "さくさくさく/face.png",
+    "menuOrder": 26,
+    "youtubeIdentity": "UC9zEgqk0yVvX3nqRLCJXGGg"
+  },
+  "tiktok:sigma_no_live": {
+    "displayName": "シグマ・イングラム",
+    "facePage": "シグマ・イングラム/face.png",
+    "menuOrder": 33,
+    "youtubeIdentity": "UCnQFkIgH-2IURW--34owWIw"
+  },
+  "tiktok:flore_blanka": {
+    "displayName": "フローレ・ブランカ",
+    "facePage": "フローレ・ブランカ/face.png",
+    "menuOrder": 52,
+    "youtubeIdentity": "UCNb9zRVc1coFKxJAn9lVtsw"
+  },
+  "tiktok:rose.damaskht": {
+    "displayName": "ローズ・ダマスクハート",
+    "facePage": "ローズ・ダマスクハート/face.png",
+    "menuOrder": 68,
+    "youtubeIdentity": "UCyY_NaAfv6k0CdHFcmYDqCA"
+  },
+  "tiktok:nanaotoura": {
+    "displayName": "七音うら",
+    "facePage": "七音うら/face.png",
+    "menuOrder": 63,
+    "youtubeIdentity": "UCv2IYO-4waCpHvn50SWWY2A"
+  },
+  "tiktok:kudoureshia": {
+    "displayName": "久堂れしあ",
+    "facePage": "久堂れしあ/face.png",
+    "menuOrder": 61,
+    "youtubeIdentity": "UC0O_8Ssx5exycwGvuF5S6_Q"
+  },
+  "tiktok:kamekichikari": {
+    "displayName": "亀城ちかり",
+    "facePage": "亀城ちかり/face.png",
+    "menuOrder": 14,
+    "youtubeIdentity": "UCn67GGb_NB7P17BVTduGkEw"
+  },
+  "tiktok:huyuboshi.renkon": {
+    "displayName": "冬星れんこん",
+    "facePage": "冬星れんこん/face.png",
+    "menuOrder": 56,
+    "youtubeIdentity": "UCy4tS4QJSyI-VOr9ImBEveg"
+  },
+  "tiktok:yotuba_mikke": {
+    "displayName": "四葉みっけ",
+    "facePage": "四葉みっけ/face.png",
+    "menuOrder": 72,
+    "youtubeIdentity": "UCObfu1e9xeIzisKCslx_XQA"
+  },
+  "tiktok:satoridoushita": {
+    "displayName": "堂下さとり",
+    "facePage": "堂下さとり/face.png",
+    "menuOrder": 50,
+    "youtubeIdentity": "UCBq6MSUL-Ermvnoj3PtX7Iw"
+  },
+  "tiktok:natsunagi823": {
+    "displayName": "夏凪はつみ",
+    "facePage": "夏凪はつみ/face.png",
+    "menuOrder": 43,
+    "youtubeIdentity": "UCjGfpZuK6__30b6IpMhR_SQ"
+  },
+  "tiktok:mayo_yunagi": {
+    "displayName": "夕凪万夜",
+    "facePage": "夕凪万夜/face.png",
+    "menuOrder": 42,
+    "youtubeIdentity": "UCJLYktDEOak1rSOGRVRKlLQ"
+  },
+  "tiktok:yayoi_karen": {
+    "displayName": "夜宵カレン",
+    "facePage": "夜宵カレン/face.png",
+    "menuOrder": 22,
+    "youtubeIdentity": "UCiPOaOGhMEXaq0tiVftObBw"
+  },
+  "tiktok:yaunemuru": {
+    "displayName": "夜雨ねむる",
+    "facePage": "夜雨ねむる/face.png",
+    "menuOrder": 38,
+    "youtubeIdentity": "UC1hxdM37vjjqr-IfZuDn1iw"
+  },
+  "tiktok:tendo_lyra": {
+    "displayName": "天堂ライラ",
+    "facePage": "天堂ライラ/face.png",
+    "menuOrder": 41,
+    "youtubeIdentity": "UCpdWNjSU-onhmcARqgHIfpg"
+  },
+  "tiktok:yuragu_amatsuji": {
+    "displayName": "天辻ゆらぐ",
+    "facePage": "天辻ゆらぐ/face.png",
+    "menuOrder": 28,
+    "youtubeIdentity": "UCeOFQCn_QZJMTszlRYRg3rQ"
+  },
+  "tiktok:amatoawa": {
+    "displayName": "天透あわ",
+    "facePage": "天透あわ/face.png",
+    "menuOrder": 46,
+    "youtubeIdentity": "UCXI0W_Os-BCIngpCb1YnOow"
+  },
+  "tiktok:ran_run_tenrei": {
+    "displayName": "天麗らん",
+    "facePage": "天麗らん/face.png",
+    "menuOrder": 23,
+    "youtubeIdentity": "UCAa19AEBEEvh2tZ_FJKt5Rw"
+  },
+  "tiktok:yoizaka_iori": {
+    "displayName": "宵坂伊織",
+    "facePage": "宵坂伊織/face.png",
+    "menuOrder": 39,
+    "youtubeIdentity": "UCa1C15g_z1k5oQIYCeD2Hdw"
+  },
+  "tiktok:mino_micoto": {
+    "displayName": "巳野みこと",
+    "facePage": "巳野みこと/face.png",
+    "menuOrder": 59,
+    "youtubeIdentity": "UCHBPF4eBZEAQ5MmiddmhM2w"
+  },
+  "tiktok:sawako_4649": {
+    "displayName": "恋歌さわこ",
+    "facePage": "恋歌さわこ/face.png",
+    "menuOrder": 15,
+    "youtubeIdentity": "UCtmMsFjXCXSUqdg6dehYKnA"
+  },
+  "tiktok:aiue_ohana": {
+    "displayName": "愛上オハナ",
+    "facePage": "愛上オハナ/face.png",
+    "menuOrder": 44,
+    "youtubeIdentity": "UCwxQdxFJW67WGv-s5_z030w"
+  },
+  "tiktok:enomiya_yume": {
+    "displayName": "愛乃宮ゆめ",
+    "facePage": "愛乃宮ゆめ/face.png",
+    "menuOrder": 29,
+    "youtubeIdentity": "UCttSjPiwPYpiPuCrgxK7c1g"
+  },
+  "tiktok:aibahana005": {
+    "displayName": "愛葉はな",
+    "facePage": "愛葉はな/face.png",
+    "menuOrder": 11,
+    "youtubeIdentity": "UC5G2BLvcdLvBwBqgShrag9A"
+  },
+  "tiktok:aramaki_rurona": {
+    "displayName": "新巻るろな",
+    "facePage": "新巻るろな/face.png",
+    "menuOrder": 10,
+    "youtubeIdentity": "UCUd4wJjvPQflbLnsk_YHleA"
+  },
+  "tiktok:shinonome_akari": {
+    "displayName": "東雲アカリ",
+    "facePage": "東雲アカリ/face.png",
+    "menuOrder": 16,
+    "youtubeIdentity": "UCghTiBLhbEGJv-RQwI5BgOg"
+  },
+  "tiktok:neruoudo_wh006": {
+    "displayName": "桜堂ねる",
+    "facePage": "桜堂ねる/face.png",
+    "menuOrder": 60,
+    "youtubeIdentity": "UC0H7dRRqhfOifbYQ2TURdAg"
+  },
+  "tiktok:unaunasakura": {
+    "displayName": "桜庭羽奈",
+    "facePage": "桜庭羽奈/face.png",
+    "menuOrder": 32,
+    "youtubeIdentity": "UCPgg_A08ksSYP-VivJGniRw"
+  },
+  "tiktok:ouun_howari": {
+    "displayName": "桜雲ほわり",
+    "facePage": "桜雲ほわり/face.png",
+    "menuOrder": 30,
+    "youtubeIdentity": "UCDoAYyzd9aNnYOrURDuy3ww"
+  },
+  "tiktok:minagi_ruu": {
+    "displayName": "水凪るぅ",
+    "facePage": "水凪るぅ/face.png",
+    "menuOrder": 57,
+    "youtubeIdentity": "UCxAVEiT5nj07iqZo4Ymka0Q"
+  },
+  "tiktok:potsu.shito.zaa": {
+    "displayName": "水無瀬天",
+    "facePage": "水無瀬天/face.png",
+    "menuOrder": 67,
+    "youtubeIdentity": "UCT-r3Sqvmoxd_uZYmQEABJg"
+  },
+  "tiktok:say_hisame": {
+    "displayName": "氷雨セイ",
+    "facePage": "氷雨セイ/face.png",
+    "menuOrder": 18,
+    "youtubeIdentity": "UCL66HaXfxrR23G8sCU5-cnA"
+  },
+  "tiktok:eternal_par2604": {
+    "displayName": "汐月永遠",
+    "facePage": "汐月永遠/face.png",
+    "menuOrder": 24,
+    "youtubeIdentity": "UCCCm2ueQtW3mYUMB7Excq8g"
+  },
+  "tiktok:riruka_sena": {
+    "displayName": "瀬奈りるか",
+    "facePage": "瀬奈りるか/face.png",
+    "menuOrder": 34,
+    "youtubeIdentity": "UCWi_ztz8Xuz4XfzhoG6ZfyA"
+  },
+  "tiktok:kako_mui": {
+    "displayName": "火狐むい",
+    "facePage": "火狐むい/face.png",
+    "menuOrder": 73,
+    "youtubeIdentity": "UCaolaxqG55OJhU8qwRHHtQg"
+  },
+  "tiktok:pekemmobznd": {
+    "displayName": "灯野ぺけ。",
+    "facePage": "灯野ぺけ。/face.png",
+    "menuOrder": 21,
+    "youtubeIdentity": "UCldoz5HLh6BMW29HGnRpC0Q"
+  },
+  "tiktok:62ki_10": {
+    "displayName": "無月いお",
+    "facePage": "無月いお/face.png",
+    "menuOrder": 71,
+    "youtubeIdentity": "UC2X_mAVGw8e3N9JQZZDVBfQ"
+  },
+  "tiktok:botan_setu119": {
+    "displayName": "牡丹雪",
+    "facePage": "牡丹雪/face.png",
+    "menuOrder": 25,
+    "youtubeIdentity": "UCl-qrfygvCjyA_lMR5lJzig"
+  },
+  "tiktok:nadeko_inumaru": {
+    "displayName": "犬丸なでこ",
+    "facePage": "犬丸なでこ/face.png",
+    "menuOrder": 48,
+    "youtubeIdentity": "UCdJmJxMfXrlnZabUkuss2EA"
+  },
+  "tiktok:komashironano": {
+    "displayName": "狛社なの",
+    "facePage": "狛社なの/face.png",
+    "menuOrder": 58,
+    "youtubeIdentity": "UCXhHHxwH94cuHv4N1cAYQeA"
+  },
+  "tiktok:nekonoma_uto": {
+    "displayName": "猫乃間うと",
+    "facePage": "猫乃間うと/face.png",
+    "menuOrder": 35,
+    "youtubeIdentity": "UCOH9jshsynMeCSRlPhiCSvw"
+  },
+  "tiktok:suzu_shirao_": {
+    "displayName": "白尾すず",
+    "facePage": "白尾すず/face.png",
+    "menuOrder": 54,
+    "youtubeIdentity": "UCAbXhpEu49k6t3HE3qqpFCg"
+  },
+  "tiktok:aisu._.ruju": {
+    "displayName": "相栖るじゅ",
+    "facePage": "相栖るじゅ/face.png",
+    "menuOrder": 45,
+    "youtubeIdentity": "UCrpdBoGpa6g2WEtRWsIlhDQ"
+  },
+  "tiktok:hidukirosebraid": {
+    "displayName": "緋月・ローズ・ブレイド",
+    "facePage": "緋月・ローズ・ブレイド/face.png",
+    "menuOrder": 65,
+    "youtubeIdentity": "UCDutDfyKbX_ah4GF6kPNKmw"
+  },
+  "tiktok:hisame_yuzu": {
+    "displayName": "緋雨柚",
+    "facePage": "緋雨柚/face.png",
+    "menuOrder": 19,
+    "youtubeIdentity": "UCrB-SfrqB5ChY8aAT99grXw"
+  },
+  "tiktok:hisui_ak4ne": {
+    "displayName": "翡翠あかね",
+    "facePage": "翡翠あかね/face.png",
+    "menuOrder": 55,
+    "youtubeIdentity": "UCaADm-qI6khKDIX8AIek1-w"
+  },
+  "tiktok:hanaharelila": {
+    "displayName": "花晴りら",
+    "facePage": "花晴りら/face.png",
+    "menuOrder": 64,
+    "youtubeIdentity": "UCqcnlq8uJqnGml6hcIrMCZw"
+  },
+  "tiktok:fujinomorichitose": {
+    "displayName": "藤森ちとせ",
+    "facePage": "藤森ちとせ/face.png",
+    "menuOrder": 66,
+    "youtubeIdentity": "UCAhdxmsdngH4noySdpVAVWQ"
+  },
+  "tiktok:seabass_sugar": {
+    "displayName": "鈴木沙透",
+    "facePage": "鈴木沙透/face.png",
+    "menuOrder": 17,
+    "youtubeIdentity": "UCj5nRzNFXZn9GRhITRkKElA"
+  },
+  "tiktok:kirara_ginga": {
+    "displayName": "銀河キララ",
+    "facePage": "銀河キララ/face.png",
+    "menuOrder": 27,
+    "youtubeIdentity": "UCRuWA3zi9BB3pm4J0vLan_A"
+  },
+  "tiktok:kageyama_ageha3": {
+    "displayName": "陰山アゲハ",
+    "facePage": "陰山アゲハ/face.png",
+    "menuOrder": 13,
+    "youtubeIdentity": "UCIw8aQVRBwi72yOrPLgkbRQ"
+  },
+  "tiktok:hinagiku_non": {
+    "displayName": "雛菊のん",
+    "facePage": "雛菊のん/face.png",
+    "menuOrder": 20,
+    "youtubeIdentity": "UChccV6U0Tkx9de4YjXbEelw"
+  },
+  "tiktok:amamimaru": {
+    "displayName": "雨海まる",
+    "facePage": "雨海まる/face.png",
+    "menuOrder": 47,
+    "youtubeIdentity": "UCLuPxPlM1v6IOTLxM1TRPzA"
+  },
+  "tiktok:parerapbcc1": {
+    "displayName": "雪紫誉",
+    "facePage": "雪紫誉/face.png",
+    "menuOrder": 70,
+    "youtubeIdentity": "UCdbYinKlpkB_uMt_wPmYcsw"
+  },
+  "tiktok:nagi_tsuyukusa": {
+    "displayName": "露草なぎ",
+    "facePage": "露草なぎ/face.png",
+    "menuOrder": 69,
+    "youtubeIdentity": "UC9nhm1B-XhPaUO8W8oc4thQ"
+  },
+  "tiktok:mewmairu008": {
+    "displayName": "音海まいる",
+    "facePage": "音海まいる/face.png",
+    "menuOrder": 12,
+    "youtubeIdentity": "UCz339ZwPv-i_PaBi_FVCF6w"
+  },
+  "tiktok:totococopopo": {
+    "displayName": "飛渡ココ",
+    "facePage": "飛渡ココ/face.png",
+    "menuOrder": 51,
+    "youtubeIdentity": "UCMElh_FlHyzp_obVe-b3Qrg"
+  },
+  "tiktok:annin_kosakura": {
+    "displayName": "香桜あんにん",
+    "facePage": "香桜あんにん/face.png",
+    "menuOrder": 40,
+    "youtubeIdentity": "UC8zjZBqGnx_j55ZJzluhW8A"
+  },
+  "tiktok:tsumugyu_1130": {
+    "displayName": "黄金つむぎ",
+    "facePage": "黄金つむぎ/face.png",
+    "menuOrder": 49,
+    "youtubeIdentity": "UCCqDErkWNs8yWjKS7zHYZBA"
+  },
+  "tiktok:akakujoeg6e": {
+    "displayName": "黒鋼亜華",
+    "facePage": "黒鋼亜華/face.png",
+    "menuOrder": 62,
+    "youtubeIdentity": "UCEJSKIlp0XitVYFjJG7eYBg"
+  },
+  "tiktok:syuousyuo": {
+    "displayName": "秋桜しゅお",
+    "facePage": "秋桜しゅお/face.png",
+    "menuOrder": 9,
+    "youtubeIdentity": "UCPjtwOeRQV5EFkCwUycZsgw"
   }
 }
