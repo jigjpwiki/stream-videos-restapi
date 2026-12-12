@@ -42026,7 +42026,7 @@
       "actualStartTime": "2026-11-28T15:00:36Z",
       "actualEndTime": "2026-11-28T20:12:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42043,7 +42043,7 @@
       "actualStartTime": "2026-11-28T20:45:20Z",
       "actualEndTime": "2026-11-29T00:17:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42060,7 +42060,7 @@
       "actualStartTime": "2026-12-01T12:31:31Z",
       "actualEndTime": "2026-12-01T12:36:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42077,7 +42077,7 @@
       "actualStartTime": "2026-12-01T12:43:26Z",
       "actualEndTime": "2026-12-01T14:18:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42094,7 +42094,7 @@
       "actualStartTime": "2026-12-02T12:05:12Z",
       "actualEndTime": "2026-12-02T15:08:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42111,7 +42111,7 @@
       "actualStartTime": "2026-12-04T05:31:47Z",
       "actualEndTime": "2026-12-04T09:29:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42128,7 +42128,7 @@
       "actualStartTime": "2026-12-04T12:31:18Z",
       "actualEndTime": "2026-12-04T12:32:00Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42145,7 +42145,7 @@
       "actualStartTime": "2026-12-04T12:33:59Z",
       "actualEndTime": "2026-12-04T15:24:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -42162,7 +42162,24 @@
       "actualStartTime": "2026-12-12T05:06:01Z",
       "actualEndTime": "2026-12-12T12:02:04Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "aJONTNtPr1k",
+      "title": "【#雑談 】許すまじ胃腸炎【陰山アゲハ/#パレデミア学園 】",
+      "url": "https://www.youtube.com/watch?v=aJONTNtPr1k",
+      "publishedAt": "2026-12-12T12:04:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/aJONTNtPr1k/mqdefault.jpg?v=6b1d3833",
+      "channelId": "UCIw8aQVRBwi72yOrPLgkbRQ",
+      "channelTitle": "陰山アゲハ🦋パレデミア学園",
+      "duration": "PT2H20M10S",
+      "durationSeconds": 8410,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-12T13:46:15Z",
+      "actualEndTime": "2026-12-12T16:06:25Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     }
   ],
@@ -43519,7 +43536,7 @@
       "actualStartTime": "2026-11-28T12:48:00Z",
       "actualEndTime": "2026-11-28T14:32:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -43553,7 +43570,7 @@
       "actualStartTime": "2026-12-03T12:00:11Z",
       "actualEndTime": "2026-12-03T14:32:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -43621,7 +43638,24 @@
       "actualStartTime": "2026-12-08T12:36:47Z",
       "actualEndTime": "2026-12-08T14:09:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "6W64HqCcCME",
+      "title": "【#歌枠 】週末は歌だって【鈴木沙透/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=6W64HqCcCME",
+      "publishedAt": "2026-12-10T16:35:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/6W64HqCcCME/mqdefault.jpg?v=6b1d677e",
+      "channelId": "UCj5nRzNFXZn9GRhITRkKElA",
+      "channelTitle": "鈴木 沙透 / Suzuki Sato",
+      "duration": "PT1H24M33S",
+      "durationSeconds": 5073,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-12T15:30:30Z",
+      "actualEndTime": "2026-12-12T16:55:04Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     }
   ],
@@ -58987,7 +59021,7 @@
       "actualStartTime": "2026-11-30T15:40:53Z",
       "actualEndTime": "2026-11-30T18:13:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -59004,7 +59038,7 @@
       "actualStartTime": "2026-12-10T16:00:52Z",
       "actualEndTime": "2026-12-10T18:02:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:35:25.002Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     }
   ],
@@ -80219,7 +80253,7 @@
       "actualStartTime": "2026-11-29T23:30:23Z",
       "actualEndTime": "2026-11-30T01:39:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:45:12.609Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     },
     {
@@ -80236,7 +80270,7 @@
       "actualStartTime": "2026-12-03T11:07:52Z",
       "actualEndTime": "2026-12-03T12:39:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-12T15:45:12.609Z",
+      "fetchedAt": "2026-12-12T17:45:31.321Z",
       "pendingIngestion": false
     }
   ],
