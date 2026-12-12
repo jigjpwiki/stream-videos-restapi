@@ -103,3 +103,13 @@ Twitchの新しい予定取得APIや、未確認の予定を掲載する経路�
 
 レビュー後のマージでActionsのコードが更新される。Workerや設定の変更は不要。本作業では本番Wiki更新・デプロイを行わない。
 ロールバックはこの変更をrevertする。Wikiや分類DB・キャッシュの初期化は不要。
+
+## TikTok LIVE の公開フィード再利用
+
+既存10分同期に Jigdule の公開 `data/tiktok.json` と `data/last_updated.json` を追加。TikTokのAPI、認証、追加収集処理は不要。YouTube/Twitchの再確認は従来どおり。Wikiの認証・GET・差分PUT・競合確認の回数は増やさない。
+
+- TikTokはliveかつstreamで公開アカウントIDと文字列Room ID、HTTPS正規ライブURLを確認した行のみ。予約・終了履歴・投稿動画は掲載しない。
+- 61アカウントをJigduleのタレントマスターのYouTubeチャンネルIDで既存Wiki画像・表示順に対応付けた。名前から推測しない。新規アカウントは設定追加まで画像なし・別行。
+- YouTubeとTikTokの同一登録人物・同日・開始時刻差10分以内の一意なライブ候補はYouTubeを主リンクとして1行にまとめ、TikTokリンクを追加。既存の最大10行を維持。
+- TikTok最終収集が35分を超える、欠落、不正、取得失敗の場合はTikTokだけを掲載対象外にし、更新待ちと表示。YouTube/Twitchは従来どおり更新する。最終収集時刻はフィード全体の鮮度であり、各アカウントの最終観測時刻ではない。終了確認はJigduleの2回観測に依存し、リアルタイムの保証はない。
+- このPRではWiki本文・本番設定を直接変更しない。既存の書込ガード・マーカー・Dry Runを維持。Font AwesomeのTikTokアイコンの実Wiki描画は未確認。個人の過去配信一覧は別スコープ。
