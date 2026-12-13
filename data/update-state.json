@@ -4,9 +4,9 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-12-13T14:05:14.459Z",
-      "status": "success",
-      "failures": 0,
+      "lastAttemptAt": "2026-12-13T16:05:26.622Z",
+      "status": "failed",
+      "failures": 1,
       "lastSuccessAt": "2026-12-13T14:05:14.459Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
@@ -221,8 +221,8 @@
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
     "UCldoz5HLh6BMW29HGnRpC0Q": {
-      "lastAttemptAt": "2026-12-13T14:05:14.459Z",
-      "lastSuccessAt": "2026-12-13T14:05:14.459Z",
+      "lastAttemptAt": "2026-12-13T16:05:26.622Z",
+      "lastSuccessAt": "2026-12-13T16:05:26.622Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:27:15.566Z"
@@ -242,8 +242,8 @@
       "firstAttemptAt": "2026-11-10T08:27:15.566Z"
     },
     "UCObfu1e9xeIzisKCslx_XQA": {
-      "lastAttemptAt": "2026-12-13T13:55:19.425Z",
-      "lastSuccessAt": "2026-12-13T13:55:19.425Z",
+      "lastAttemptAt": "2026-12-13T16:05:26.622Z",
+      "lastSuccessAt": "2026-12-13T16:05:26.622Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
@@ -256,8 +256,8 @@
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
     },
     "UCpdWNjSU-onhmcARqgHIfpg": {
-      "lastAttemptAt": "2026-12-13T14:05:14.459Z",
-      "lastSuccessAt": "2026-12-13T14:05:14.459Z",
+      "lastAttemptAt": "2026-12-13T16:05:26.622Z",
+      "lastSuccessAt": "2026-12-13T16:05:26.622Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
@@ -277,8 +277,8 @@
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
     "UCrB-SfrqB5ChY8aAT99grXw": {
-      "lastAttemptAt": "2026-12-13T14:05:14.459Z",
-      "lastSuccessAt": "2026-12-13T14:05:14.459Z",
+      "lastAttemptAt": "2026-12-13T16:05:26.622Z",
+      "lastSuccessAt": "2026-12-13T16:05:26.622Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
