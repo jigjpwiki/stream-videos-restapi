@@ -15457,7 +15457,7 @@
       "actualStartTime": "2026-12-03T16:41:56Z",
       "actualEndTime": "2026-12-03T18:51:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:05:24.512Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     },
     {
@@ -15474,7 +15474,7 @@
       "actualStartTime": "2026-12-09T16:32:36Z",
       "actualEndTime": "2026-12-09T19:18:40Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:05:24.512Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     },
     {
@@ -15491,7 +15491,24 @@
       "actualStartTime": "2026-12-08T16:49:51Z",
       "actualEndTime": "2026-12-08T19:53:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:05:24.512Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "HLn9XP_kfVw",
+      "title": "【 #雑談 #歌枠】事務所イベントラストラン朝活🎪【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
+      "url": "https://www.youtube.com/watch?v=HLn9XP_kfVw",
+      "publishedAt": "2026-12-13T03:22:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/HLn9XP_kfVw/mqdefault.jpg",
+      "channelId": "UCeOFQCn_QZJMTszlRYRg3rQ",
+      "channelTitle": "天辻 ゆらぐ",
+      "duration": "PT3H29M12S",
+      "durationSeconds": 12552,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-12T23:00:04Z",
+      "actualEndTime": "2026-12-13T02:29:17Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     }
   ],
@@ -49845,7 +49862,7 @@
       "actualStartTime": "2026-11-29T13:30:13Z",
       "actualEndTime": "2026-11-29T18:00:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:45:23.516Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     },
     {
@@ -49862,7 +49879,7 @@
       "actualStartTime": "2026-12-04T12:01:02Z",
       "actualEndTime": "2026-12-04T14:52:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:45:23.516Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     },
     {
@@ -49879,7 +49896,7 @@
       "actualStartTime": "2026-12-05T12:33:13Z",
       "actualEndTime": "2026-12-05T17:29:14Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:45:23.516Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     },
     {
@@ -49896,7 +49913,7 @@
       "actualStartTime": "2026-12-09T13:01:58Z",
       "actualEndTime": "2026-12-09T20:21:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-13T02:45:23.516Z",
+      "fetchedAt": "2026-12-13T04:55:16.035Z",
       "pendingIngestion": false
     }
   ],
