@@ -4,10 +4,10 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-12-13T01:25:28.675Z",
+      "lastAttemptAt": "2026-12-13T03:35:23.158Z",
       "status": "success",
       "failures": 0,
-      "lastSuccessAt": "2026-12-13T01:25:28.675Z",
+      "lastSuccessAt": "2026-12-13T03:35:23.158Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UC0H7dRRqhfOifbYQ2TURdAg": {
@@ -221,8 +221,8 @@
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
     "UCldoz5HLh6BMW29HGnRpC0Q": {
-      "lastAttemptAt": "2026-12-13T01:25:28.675Z",
-      "lastSuccessAt": "2026-12-13T01:25:28.675Z",
+      "lastAttemptAt": "2026-12-13T03:35:23.158Z",
+      "lastSuccessAt": "2026-12-13T03:35:23.158Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T08:27:15.566Z"
@@ -270,9 +270,9 @@
       "firstAttemptAt": "2026-11-10T08:46:16.455Z"
     },
     "UCqcnlq8uJqnGml6hcIrMCZw": {
-      "lastAttemptAt": "2026-12-13T01:25:28.675Z",
-      "status": "success",
-      "failures": 0,
+      "lastAttemptAt": "2026-12-13T03:35:23.158Z",
+      "status": "failed",
+      "failures": 1,
       "lastSuccessAt": "2026-12-13T01:25:28.675Z",
       "firstAttemptAt": "2026-11-10T09:45:06.958Z"
     },
@@ -319,8 +319,8 @@
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
     },
     "UCWi_ztz8Xuz4XfzhoG6ZfyA": {
-      "lastAttemptAt": "2026-12-13T01:25:28.675Z",
-      "lastSuccessAt": "2026-12-13T01:25:28.675Z",
+      "lastAttemptAt": "2026-12-13T03:35:23.158Z",
+      "lastSuccessAt": "2026-12-13T03:35:23.158Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T09:05:01.032Z"
@@ -354,8 +354,8 @@
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UCXI0W_Os-BCIngpCb1YnOow": {
-      "lastAttemptAt": "2026-12-13T01:25:28.675Z",
-      "lastSuccessAt": "2026-12-13T01:25:28.675Z",
+      "lastAttemptAt": "2026-12-13T03:35:23.158Z",
+      "lastSuccessAt": "2026-12-13T03:35:23.158Z",
       "status": "success",
       "failures": 0,
       "firstAttemptAt": "2026-11-10T09:34:54.385Z"
