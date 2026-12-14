@@ -4,7 +4,7 @@ import {classifierClient} from '../classification/sync.js';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { loadLivers } from '../config/livers.js';
 import { loadState, saveState, loadCache, saveCache } from '../services/storage.js';
-import { videoWikiClient, WikiPageNotFoundError } from '../services/wikiwiki.js';
+import { videoWikiClient, WikiPageNotFoundError, WikiEditError } from '../services/wikiwiki.js';
 import { getChannelVideos, getChannelHistoryPage, quotaRequest } from '../services/youtube.js';
 import { updateLiverVideos } from './updateVideos.js';
 
@@ -117,7 +117,12 @@ export async function runVideos({ env = process.env, now = new Date(), livers, s
       }else{
         status.status = 'failed'; status.failures = (status.failures ?? 0) + 1;
         // Fixed diagnostic, no remote body or credentials. Failed attempts never move success watermark.
-        report.results[id] = { success: false, outcome:'failed', error: 'Fetch, section, or Wiki conflict/write verification failed' };
+        const details = error instanceof WikiEditError ? {
+          reason: error.code, operation: error.operation,
+          ...(error.writeAttempted ? {writeAttempted:true,writeUnverified:true} : {}),
+        } : requestErrorDetails(error);
+        report.results[id] = { success: false, outcome:'failed', error: 'Fetch, section, or Wiki conflict/write verification failed', ...details };
+        console.warn(JSON.stringify({phase:'videos',level:'error',channelId:id,page:liver.wikiPageName,...details}));
       }
     }
     // Checkpoint independently: one failed channel cannot discard another's progress.

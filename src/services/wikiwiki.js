@@ -43,6 +43,36 @@ export function videoWikiClient(env = process.env, fetchImpl = fetch, options = 
   };
 }
 
+// WIKIWIKI can store literal emoji as decimal character references.
+// Treat only these code points as equivalent, and only when verifying a PUT.
+// ASCII references (including Wiki syntax), arbitrary Unicode, and every
+// other change must still compare exactly.
+const wikiEmoji = /^(?:\p{Emoji}|\u200D|\uFE0E|\uFE0F|\u20E3)$/u;
+function canonicalEmoji(source) {
+  return source.replace(/&#([0-9]{1,7});|[^\x00-\x7F]/gu, (token, decimal) => {
+    const cp = decimal === undefined ? token.codePointAt(0) : Number(decimal);
+    if (cp <= 0x7f || cp > 0x10ffff || !wikiEmoji.test(String.fromCodePoint(cp))) return token;
+    return '&#' + cp + ';';
+  });
+}
+export function wikiWriteMatches(expected, actual) {
+  return expected === actual || (typeof expected === 'string' && typeof actual === 'string' &&
+    canonicalEmoji(expected) === canonicalEmoji(actual));
+}
+
+export class WikiEditError extends Error {
+  constructor(code, operation, message) {
+    super(message);
+    this.name = 'WikiEditError';
+    this.code = code;
+    this.operation = operation;
+    if (operation === 'verify_get') {
+      this.writeAttempted = true;
+      this.writeUnverified = true;
+    }
+  }
+}
+
 // Shared by ingestion and manual classification. Save recovery material before PUT.
 export async function guardedEdit({ wiki, page, transform, save, dryRun = true, writeEnabled = false }) {
   let writeAttempted=false;
@@ -53,16 +83,16 @@ export async function guardedEdit({ wiki, page, transform, save, dryRun = true, 
   await save(before, after);
   if (after === before) return { changed: false, written: false };
   if (dryRun || !writeEnabled) return { changed: true, written: false };
-  if (await read('conflict_get') !== before) throw new Error('Wiki conflict; retry next run');
+  if (await read('conflict_get') !== before) throw new WikiEditError('wiki_conflict', 'conflict_get', 'Wiki conflict; retry next run');
   writeAttempted=true;
   try { await wiki.put(page, after); } catch (error) {
-    // A lost PUT response is ambiguous. Never replay it; only exact after-image verification permits success.
+    // A lost PUT response is ambiguous. Never replay it; only verified after-image equivalence permits success.
     if(error instanceof HttpRequestError){error.operation??='put';if(error.operation==='put')error.writeAttempted=true;}
     const ambiguous = !(error instanceof HttpRequestError) || ['timeout','network_error'].includes(error.code) || error.status >= 500;
     if (!ambiguous) throw error;
-    if (await read('verify_get') === after) return { changed:true, written:true, recovered:true };
+    if (wikiWriteMatches(after, await read('verify_get'))) return { changed:true, written:true, recovered:true };
     throw error;
   }
-  if (await read('verify_get') !== after) throw new Error('Wiki verification failed; inspect recovery preview');
+  if (!wikiWriteMatches(after, await read('verify_get'))) throw new WikiEditError('wiki_verification_failed', 'verify_get', 'Wiki verification failed; inspect recovery preview');
   return { changed: true, written: true };
 }
