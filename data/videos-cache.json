@@ -6728,7 +6728,7 @@
       "actualStartTime": "2026-12-01T22:31:41Z",
       "actualEndTime": "2026-12-01T23:05:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6745,7 +6745,7 @@
       "actualStartTime": "2026-12-02T13:16:45Z",
       "actualEndTime": "2026-12-02T14:06:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6762,7 +6762,7 @@
       "actualStartTime": "2026-12-02T09:00:40Z",
       "actualEndTime": "2026-12-02T13:08:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6779,7 +6779,7 @@
       "actualStartTime": "2026-12-06T10:00:06Z",
       "actualEndTime": "2026-12-06T10:04:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6796,7 +6796,7 @@
       "actualStartTime": "2026-12-10T13:27:49Z",
       "actualEndTime": "2026-12-10T16:09:14Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6813,7 +6813,7 @@
       "actualStartTime": "2026-12-10T09:09:27Z",
       "actualEndTime": "2026-12-10T12:35:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     },
     {
@@ -6830,7 +6830,7 @@
       "actualStartTime": "2026-12-07T22:29:40Z",
       "actualEndTime": "2026-12-07T23:20:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-15T04:35:33.783Z",
+      "fetchedAt": "2026-12-15T06:45:32.311Z",
       "pendingIngestion": false
     }
   ],
