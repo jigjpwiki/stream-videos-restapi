@@ -24607,7 +24607,7 @@
       "actualStartTime": "2026-12-04T07:30:13Z",
       "actualEndTime": "2026-12-04T10:04:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24624,7 +24624,7 @@
       "actualStartTime": "2026-12-05T05:00:05Z",
       "actualEndTime": "2026-12-05T08:14:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24641,7 +24641,7 @@
       "actualStartTime": "2026-12-06T05:31:11Z",
       "actualEndTime": "2026-12-06T08:51:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24658,7 +24658,7 @@
       "actualStartTime": "2026-12-10T07:16:22Z",
       "actualEndTime": "2026-12-10T09:33:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24675,7 +24675,7 @@
       "actualStartTime": "2026-12-12T05:00:53Z",
       "actualEndTime": "2026-12-12T06:21:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24692,7 +24692,7 @@
       "actualStartTime": "2026-12-15T09:00:15Z",
       "actualEndTime": "2026-12-15T09:44:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24709,24 +24709,24 @@
       "actualStartTime": "2026-12-16T08:46:03Z",
       "actualEndTime": "2026-12-16T10:01:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
       "videoId": "O_WwxL-v6TM",
       "title": "【新グッズ】あわてんぼうサンタがクリスマスプレゼント紹介してくよ🎄🎁【天透あわ/パレデミア学園】",
       "url": "https://www.youtube.com/watch?v=O_WwxL-v6TM",
-      "publishedAt": "2026-12-16T07:27:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/O_WwxL-v6TM/mqdefault.jpg?v=6b224522",
+      "publishedAt": "2026-12-17T19:58:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/O_WwxL-v6TM/mqdefault.jpg",
       "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
       "channelTitle": "天透あわ🫧",
-      "duration": "PT1H1M28S",
-      "durationSeconds": 3688,
+      "duration": "PT1H1M29S",
+      "durationSeconds": 3689,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-17T03:01:14Z",
       "actualEndTime": "2026-12-17T04:02:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     },
     {
@@ -24743,7 +24743,7 @@
       "actualStartTime": "2026-12-17T07:03:32Z",
       "actualEndTime": "2026-12-17T09:16:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     }
   ],
@@ -85850,7 +85850,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-17T17:25:40.165Z",
+      "fetchedAt": "2026-12-17T20:15:22.913Z",
       "pendingIngestion": false
     }
   ],
