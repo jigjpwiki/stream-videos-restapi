@@ -85452,7 +85452,7 @@
       "actualStartTime": "2026-12-05T11:09:26Z",
       "actualEndTime": "2026-12-05T16:30:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85469,7 +85469,7 @@
       "actualStartTime": "2026-12-06T11:02:08Z",
       "actualEndTime": "2026-12-06T15:02:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85486,7 +85486,7 @@
       "actualStartTime": "2026-12-09T11:09:18Z",
       "actualEndTime": "2026-12-09T15:42:16Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85503,7 +85503,7 @@
       "actualStartTime": "2026-12-08T12:03:30Z",
       "actualEndTime": "2026-12-08T17:15:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85520,7 +85520,7 @@
       "actualStartTime": "2026-12-11T08:03:52Z",
       "actualEndTime": "2026-12-11T15:10:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85537,7 +85537,7 @@
       "actualStartTime": "2026-12-12T11:05:20Z",
       "actualEndTime": "2026-12-12T18:35:08Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85554,7 +85554,7 @@
       "actualStartTime": "2026-12-13T12:04:02Z",
       "actualEndTime": "2026-12-13T15:34:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     },
     {
@@ -85571,7 +85571,24 @@
       "actualStartTime": "2026-12-15T11:02:06Z",
       "actualEndTime": "2026-12-15T15:34:23Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T14:45:53.362Z",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "iXWGLh08lfA",
+      "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#14  カントー地方ワクワクレベル上げから🧡【橙葉ぽん/ぷろのゔぁ 】",
+      "url": "https://www.youtube.com/watch?v=iXWGLh08lfA",
+      "publishedAt": "2026-12-16T11:06:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/iXWGLh08lfA/mqdefault.jpg?v=6b227101",
+      "channelId": "UC0aNUh8VfQwgqj0taB8MDpg",
+      "channelTitle": "橙葉ぽん / Touha Pon【ぷろのゔぁ】",
+      "duration": "PT3H32M43S",
+      "durationSeconds": 12763,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-17T12:01:48Z",
+      "actualEndTime": "2026-12-17T15:34:32Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-17T18:05:31.539Z",
       "pendingIngestion": false
     }
   ],

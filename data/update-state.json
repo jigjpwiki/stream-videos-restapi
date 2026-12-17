@@ -4,10 +4,10 @@
   "version": 2,
   "channels": {
     "UC0aNUh8VfQwgqj0taB8MDpg": {
-      "lastAttemptAt": "2026-12-17T17:05:28.829Z",
-      "status": "failed",
-      "failures": 1,
-      "lastSuccessAt": "2026-12-17T14:45:53.362Z",
+      "lastAttemptAt": "2026-12-17T18:05:31.539Z",
+      "status": "success",
+      "failures": 0,
+      "lastSuccessAt": "2026-12-17T18:05:31.539Z",
       "firstAttemptAt": "2026-11-10T09:24:54.574Z"
     },
     "UC0H7dRRqhfOifbYQ2TURdAg": {
