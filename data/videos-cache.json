@@ -24249,133 +24249,397 @@
       "videoId": "u4VacsORFwE",
       "title": "【ほの暮しの庭】変な村に来てしまった… #ほの暮しの庭 #shorts #切り抜き動画 #新人vtuber",
       "registeredAt": "2026-09-23T08:54:16.560Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=u4VacsORFwE",
+      "publishedAt": "2026-09-21T10:52:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/u4VacsORFwE/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT26S",
+      "durationSeconds": 26,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "X3RYNXJXHoU",
       "title": "【 #ほの暮しの庭 】ほの暮しの庭あるある🌳ハッシュタグ間違えたり検索の時そのまま入力したり…するよね？ #vtuber #shorts #games",
       "registeredAt": "2026-09-23T08:54:16.560Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=X3RYNXJXHoU",
+      "publishedAt": "2026-09-22T04:42:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/X3RYNXJXHoU/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT6S",
+      "durationSeconds": 6,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "9JEVkR4ViJs",
       "title": "【作業配信】初見さん歓迎🫧goghしながらサムネ作りしていく！【天透あわ/パレデミア学園】",
       "registeredAt": "2026-09-23T08:54:16.560Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=9JEVkR4ViJs",
+      "publishedAt": "2026-09-23T08:33:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/9JEVkR4ViJs/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H27M27S",
+      "durationSeconds": 8847,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-23T06:00:28Z",
+      "actualEndTime": "2026-09-23T08:27:49Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "wkcKvOxoxWo",
       "title": "【ドキサバ】✨️🌹跡部様🌹✨️を攻略したい！リベンジ編 テニスの王子様ドキドキサバイバル実況プレイ🎾🏝️【天透あわ/新人Vtuber】",
       "registeredAt": "2026-09-25T14:50:12.089Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=wkcKvOxoxWo",
+      "publishedAt": "2026-09-23T16:02:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/wkcKvOxoxWo/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H47M24S",
+      "durationSeconds": 10044,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-23T13:02:44Z",
+      "actualEndTime": "2026-09-23T15:52:53Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "fT9QMSUhdW0",
       "title": "【縦型雑談】初見さん10人に出会いたい🍁お昼にのんびりチルタイム雑談💬🍂【天透あわ/パレデミア学園】",
       "registeredAt": "2026-09-25T14:50:12.089Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=fT9QMSUhdW0",
+      "publishedAt": "2026-09-25T08:40:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/fT9QMSUhdW0/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H34M46S",
+      "durationSeconds": 9286,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-25T05:59:22Z",
+      "actualEndTime": "2026-09-25T08:34:03Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "ABYXZqudZCY",
       "title": "【 #ほの暮しの庭 】頼む！いつの間にか荷物いっぱいになってるんだよ！ #shorts #vtuber",
       "registeredAt": "2026-09-25T14:50:12.089Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=ABYXZqudZCY",
+      "publishedAt": "2026-09-25T08:50:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/ABYXZqudZCY/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT11S",
+      "durationSeconds": 11,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "16sEMqG2QSg",
       "title": "【ドキサバ】一言で惚れさせた男、平古場凛を攻略したい🌺テニスの王子様ドキドキサバイバル実況プレイ🎾🏝️【天透あわ/新人Vtuber】",
       "registeredAt": "2026-09-27T13:22:49.388Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=16sEMqG2QSg",
+      "publishedAt": "2026-09-27T13:01:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/16sEMqG2QSg/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT3H36M43S",
+      "durationSeconds": 13003,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-27T09:00:39Z",
+      "actualEndTime": "2026-09-27T12:39:02Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "rZuywty1eKM",
       "title": "【 #ほの暮しの庭 】平和な村には、秘密がある。38日目 【新人Vtuber/ゲーム実況】",
       "registeredAt": "2026-09-29T21:37:04.146Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=rZuywty1eKM",
+      "publishedAt": "2026-09-28T08:00:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/rZuywty1eKM/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H52M40S",
+      "durationSeconds": 10360,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-28T05:00:10Z",
+      "actualEndTime": "2026-09-28T07:52:45Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "prZ4_1dn4v8",
       "title": "【 #深夜廻 】読み間違えが酷すぎる天透あわ #shorts #切り抜き #vtuber",
       "registeredAt": "2026-09-29T21:37:04.146Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=prZ4_1dn4v8",
+      "publishedAt": "2026-09-28T11:08:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/prZ4_1dn4v8/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT10S",
+      "durationSeconds": 10,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "41vf5ERsVSY",
       "title": "【 #ほの暮しの庭 】待ちに待ったアプデ‼️満喫するぞ🐮✨️39日目 【新人Vtuber/ゲーム実況】",
       "registeredAt": "2026-09-29T21:37:04.146Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=41vf5ERsVSY",
+      "publishedAt": "2026-09-29T11:05:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/41vf5ERsVSY/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H54M46S",
+      "durationSeconds": 10486,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-29T08:00:26Z",
+      "actualEndTime": "2026-09-29T10:57:05Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "Jtv22JMJ9Cg",
       "title": "【朝活】10月が来た🍁早起きして雑談したりお買い物する🛍【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-02T14:16:48.083Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=Jtv22JMJ9Cg",
+      "publishedAt": "2026-10-01T02:19:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Jtv22JMJ9Cg/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT3H6M",
+      "durationSeconds": 11160,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-09-30T23:01:32Z",
+      "actualEndTime": "2026-10-01T02:08:15Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "W-xJwgHxSog",
       "title": "【 #ほの暮しの庭 】アプデの追加要素✨️新農地整備するぞ👩🏻‍🌾40日目 【新人Vtuber/ゲーム実況】",
       "registeredAt": "2026-10-02T14:16:48.083Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=W-xJwgHxSog",
+      "publishedAt": "2026-10-01T21:40:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/W-xJwgHxSog/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT1H45M16S",
+      "durationSeconds": 6316,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-01T07:44:55Z",
+      "actualEndTime": "2026-10-01T09:30:06Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "iUU_EhN6H1U",
       "title": "【 #ほの暮しの庭 】2つ目の動物小屋を作ってカシミヤヤギとカモをお迎えするぞ🐐🦆41日目 【新人Vtuber/ゲーム実況】",
       "registeredAt": "2026-10-02T14:16:48.083Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=iUU_EhN6H1U",
+      "publishedAt": "2026-10-02T06:09:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/iUU_EhN6H1U/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H46M3S",
+      "durationSeconds": 9963,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-02T03:16:09Z",
+      "actualEndTime": "2026-10-02T06:02:06Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "QV2_x0aFDG8",
       "title": "【ドキサバ切り抜き】新しいキャラクター美ら古場(ちゅらこば)くん爆誕💥#shorts #切り抜き #ドキサバ #vtuber",
       "registeredAt": "2026-10-02T14:16:48.083Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=QV2_x0aFDG8",
+      "publishedAt": "2026-10-02T13:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/QV2_x0aFDG8/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT19S",
+      "durationSeconds": 19,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "5VY_XgIIUME",
       "title": "【縦型雑談】トークテーマガチャでお話しよ💬💙【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-04T17:54:55.861Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=5VY_XgIIUME",
+      "publishedAt": "2026-10-03T08:09:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/5VY_XgIIUME/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H2M30S",
+      "durationSeconds": 7350,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-03T06:00:11Z",
+      "actualEndTime": "2026-10-03T08:02:36Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "2s0qlzdKgSI",
       "title": "【 #歌枠 】初見さん大歓迎🌟チルい曲たくさん歌うぞ🎤🫧【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-04T17:54:55.861Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=2s0qlzdKgSI",
+      "publishedAt": "2026-10-04T05:37:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/2s0qlzdKgSI/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H18S",
+      "durationSeconds": 7218,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-04T03:30:37Z",
+      "actualEndTime": "2026-10-04T05:30:51Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "slslIrixKTQ",
       "title": "【 #ほの暮しの庭 】3年目にして‼️思う存分縁日を楽しむぞ🏮🍧✺⋆*42日目 【新人Vtuber/ゲーム実況】",
       "registeredAt": "2026-10-07T07:51:41.630Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=slslIrixKTQ",
+      "publishedAt": "2026-10-06T02:02:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/slslIrixKTQ/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT51M17S",
+      "durationSeconds": 3077,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-05T13:06:12Z",
+      "actualEndTime": "2026-10-05T13:57:53Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "yhcl-8hS9xs",
       "title": "【 #切り抜き 】音の順番が入れ替わるの、音位転換(metathesis)っていう現象らしいよ！みんなは言葉が入れ替わることってある？ #新人vtuber #shorts",
       "registeredAt": "2026-10-09T21:58:29.133Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=yhcl-8hS9xs",
+      "publishedAt": "2026-10-08T12:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/yhcl-8hS9xs/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT16S",
+      "durationSeconds": 16,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "gYax9gJQfsE",
       "title": "【#Minecraft 】マイクラ初心者によるスキン作り🔰かわいいスキンを作りたい👗🫧【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-16T22:18:19.512Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=gYax9gJQfsE",
+      "publishedAt": "2026-10-16T06:33:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/gYax9gJQfsE/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT2H37M28S",
+      "durationSeconds": 9448,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-16T03:30:26Z",
+      "actualEndTime": "2026-10-16T06:07:49Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "65HQFgonXag",
       "title": "【 #切り抜き 】みんな大好きドキサバ実況「厳しいよ〜😭」第2弾✂️✨️ #新人Vtuber #shorts",
       "registeredAt": "2026-10-20T18:10:35.081Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=65HQFgonXag",
+      "publishedAt": "2026-10-20T10:49:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/65HQFgonXag/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT33S",
+      "durationSeconds": 33,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "frd_siDyiEk",
       "title": "【#Minecraft 】マイクラ初心者によるスキン作り🔰かわいいスキンを作りたい👗🫧２【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-24T19:56:48.032Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=frd_siDyiEk",
+      "publishedAt": "2026-10-23T23:06:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/frd_siDyiEk/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT55M18S",
+      "durationSeconds": 3318,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-23T09:59:10Z",
+      "actualEndTime": "2026-10-23T10:57:45Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "rumnt9i11zE",
       "title": "【#Minecraft 】マイクラ初心者日記🔰01-お散歩-【天透あわ/パレデミア学園】",
       "registeredAt": "2026-10-26T16:21:09.515Z",
-      "pendingIngestion": false
+      "pendingIngestion": false,
+      "url": "https://www.youtube.com/watch?v=rumnt9i11zE",
+      "publishedAt": "2026-10-26T20:50:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/rumnt9i11zE/mqdefault.jpg",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT1H32M48S",
+      "durationSeconds": 5568,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-10-26T07:00:45Z",
+      "actualEndTime": "2026-10-26T08:33:27Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-18T13:35:51.258Z"
     },
     {
       "videoId": "6xAqltvC8l8",
@@ -24392,7 +24656,7 @@
       "actualStartTime": "2026-10-27T07:59:55Z",
       "actualEndTime": "2026-10-27T11:19:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-10T16:42:00.760Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24410,7 +24674,7 @@
       "actualStartTime": "2026-10-28T06:58:48Z",
       "actualEndTime": "2026-10-28T08:00:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-11T21:53:18.491Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24428,7 +24692,7 @@
       "actualStartTime": "2026-10-30T12:00:34Z",
       "actualEndTime": "2026-10-30T13:33:46Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-14T02:25:15.599Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24446,7 +24710,7 @@
       "actualStartTime": "2026-11-02T11:10:25Z",
       "actualEndTime": "2026-11-02T13:17:59Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-17T01:55:04.085Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24464,7 +24728,7 @@
       "actualStartTime": "2026-11-02T13:31:52Z",
       "actualEndTime": "2026-11-02T15:35:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-17T06:25:14.138Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24476,13 +24740,13 @@
       "thumbnail": "https://i.ytimg.com/vi/t0Bqq5zfNf4/mqdefault.jpg",
       "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
       "channelTitle": "天透あわ🫧",
-      "duration": "PT1H20M9S",
-      "durationSeconds": 4809,
+      "duration": "PT1H20M10S",
+      "durationSeconds": 4810,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-11-04T09:00:18Z",
       "actualEndTime": "2026-11-04T10:20:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-18T23:45:16.701Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24500,7 +24764,7 @@
       "actualStartTime": "2026-11-05T05:30:37Z",
       "actualEndTime": "2026-11-05T08:31:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-19T10:35:03.548Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24518,7 +24782,7 @@
       "actualStartTime": "2026-11-06T03:31:53Z",
       "actualEndTime": "2026-11-06T06:04:06Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-20T08:25:13.051Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24536,7 +24800,7 @@
       "actualStartTime": "2026-11-06T12:00:21Z",
       "actualEndTime": "2026-11-06T13:30:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-21T03:45:15.270Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24572,7 +24836,7 @@
       "actualStartTime": "2026-11-08T08:30:42Z",
       "actualEndTime": "2026-11-08T09:35:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-22T22:45:15.365Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24590,7 +24854,7 @@
       "actualStartTime": "2026-11-09T05:03:16Z",
       "actualEndTime": "2026-11-09T09:02:07Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-23T11:45:08.642Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24607,7 +24871,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-11-24T11:55:13.936Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24624,7 +24888,7 @@
       "actualStartTime": "2026-11-11T08:15:22Z",
       "actualEndTime": "2026-11-11T10:13:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-25T23:55:11.153Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24641,7 +24905,7 @@
       "actualStartTime": "2026-11-11T06:15:20Z",
       "actualEndTime": "2026-11-11T07:54:06Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-25T21:45:13.822Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24658,7 +24922,7 @@
       "actualStartTime": "2026-11-14T06:00:26Z",
       "actualEndTime": "2026-11-14T06:32:23Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-11-28T20:35:15.362Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24675,7 +24939,7 @@
       "actualStartTime": "2026-11-24T14:02:02Z",
       "actualEndTime": "2026-11-24T15:02:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-10T20:05:34.583Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24709,7 +24973,7 @@
       "actualStartTime": "2026-12-03T07:29:35Z",
       "actualEndTime": "2026-12-03T10:16:36Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-17T13:15:36.489Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24726,7 +24990,7 @@
       "actualStartTime": "2026-12-04T07:30:13Z",
       "actualEndTime": "2026-12-04T10:04:15Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24743,7 +25007,7 @@
       "actualStartTime": "2026-12-05T05:00:05Z",
       "actualEndTime": "2026-12-05T08:14:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24760,7 +25024,7 @@
       "actualStartTime": "2026-12-06T05:31:11Z",
       "actualEndTime": "2026-12-06T08:51:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24777,7 +25041,7 @@
       "actualStartTime": "2026-12-10T07:16:22Z",
       "actualEndTime": "2026-12-10T09:33:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24794,7 +25058,7 @@
       "actualStartTime": "2026-12-12T05:00:53Z",
       "actualEndTime": "2026-12-12T06:21:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24811,7 +25075,7 @@
       "actualStartTime": "2026-12-15T09:00:15Z",
       "actualEndTime": "2026-12-15T09:44:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24828,7 +25092,7 @@
       "actualStartTime": "2026-12-16T08:46:03Z",
       "actualEndTime": "2026-12-16T10:01:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24845,7 +25109,7 @@
       "actualStartTime": "2026-12-17T03:01:14Z",
       "actualEndTime": "2026-12-17T04:02:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -24862,7 +25126,7 @@
       "actualStartTime": "2026-12-17T07:03:32Z",
       "actualEndTime": "2026-12-17T09:16:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     }
   ],
@@ -38348,7 +38612,7 @@
       "actualStartTime": "2026-12-04T03:32:23Z",
       "actualEndTime": "2026-12-04T04:35:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38365,7 +38629,7 @@
       "actualStartTime": "2026-12-04T16:33:09Z",
       "actualEndTime": "2026-12-04T17:53:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38382,7 +38646,7 @@
       "actualStartTime": "2026-12-05T10:25:25Z",
       "actualEndTime": "2026-12-05T12:25:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38399,7 +38663,7 @@
       "actualStartTime": "2026-12-06T05:36:54Z",
       "actualEndTime": "2026-12-06T07:07:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38416,7 +38680,7 @@
       "actualStartTime": "2026-12-06T08:04:02Z",
       "actualEndTime": "2026-12-06T10:03:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38433,7 +38697,7 @@
       "actualStartTime": "2026-12-06T12:55:35Z",
       "actualEndTime": "2026-12-06T14:33:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38450,7 +38714,7 @@
       "actualStartTime": "2026-12-10T10:51:51Z",
       "actualEndTime": "2026-12-10T12:25:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38467,7 +38731,7 @@
       "actualStartTime": "2026-12-09T12:13:00Z",
       "actualEndTime": "2026-12-09T17:39:14Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38484,7 +38748,7 @@
       "actualStartTime": "2026-12-08T11:05:18Z",
       "actualEndTime": "2026-12-08T12:49:00Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38501,7 +38765,7 @@
       "actualStartTime": "2026-12-10T22:58:46Z",
       "actualEndTime": "2026-12-10T23:31:54Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38518,7 +38782,7 @@
       "actualStartTime": "2026-12-11T11:04:19Z",
       "actualEndTime": "2026-12-11T12:35:21Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38535,7 +38799,7 @@
       "actualStartTime": "2026-12-12T12:51:20Z",
       "actualEndTime": "2026-12-12T15:14:40Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38552,7 +38816,7 @@
       "actualStartTime": "2026-12-13T12:51:13Z",
       "actualEndTime": "2026-12-13T14:08:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38569,7 +38833,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38586,7 +38850,7 @@
       "actualStartTime": "2026-12-16T13:02:22Z",
       "actualEndTime": "2026-12-16T19:02:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -38603,7 +38867,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     }
   ],
@@ -56590,7 +56854,7 @@
       "actualStartTime": "2026-12-04T11:17:55Z",
       "actualEndTime": "2026-12-04T12:55:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56607,7 +56871,7 @@
       "actualStartTime": "2026-12-04T11:17:57Z",
       "actualEndTime": "2026-12-04T12:55:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56624,7 +56888,7 @@
       "actualStartTime": "2026-12-10T13:41:19Z",
       "actualEndTime": "2026-12-10T15:02:41Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56641,7 +56905,7 @@
       "actualStartTime": "2026-12-10T13:41:17Z",
       "actualEndTime": "2026-12-10T15:02:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56658,7 +56922,7 @@
       "actualStartTime": "2026-12-12T04:24:33Z",
       "actualEndTime": "2026-12-12T06:50:46Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56675,7 +56939,7 @@
       "actualStartTime": "2026-12-12T04:24:43Z",
       "actualEndTime": "2026-12-12T06:50:51Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56692,7 +56956,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "normal",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56709,7 +56973,7 @@
       "actualStartTime": "2026-12-13T13:08:29Z",
       "actualEndTime": "2026-12-13T15:10:47Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     },
     {
@@ -56726,7 +56990,7 @@
       "actualStartTime": "2026-12-13T13:08:30Z",
       "actualEndTime": "2026-12-13T15:10:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     }
   ],
@@ -86054,7 +86318,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-18T11:25:37.868Z",
+      "fetchedAt": "2026-12-18T13:35:51.258Z",
       "pendingIngestion": false
     }
   ],
