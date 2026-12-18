@@ -33152,7 +33152,7 @@
       "actualStartTime": "2026-12-05T13:30:30Z",
       "actualEndTime": "2026-12-05T19:33:38Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -33169,7 +33169,7 @@
       "actualStartTime": "2026-12-06T12:01:59Z",
       "actualEndTime": "2026-12-06T20:52:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -33186,7 +33186,7 @@
       "actualStartTime": "2026-12-10T12:00:08Z",
       "actualEndTime": "2026-12-10T19:11:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -33203,7 +33203,7 @@
       "actualStartTime": "2026-12-08T13:00:16Z",
       "actualEndTime": "2026-12-08T20:26:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -33220,7 +33220,7 @@
       "actualStartTime": "2026-12-13T13:49:27Z",
       "actualEndTime": "2026-12-13T14:55:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -33237,24 +33237,24 @@
       "actualStartTime": "2026-12-14T12:02:58Z",
       "actualEndTime": "2026-12-14T14:43:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
       "videoId": "nFPqmh7LEwA",
       "title": "【歌枠】クリスマス直前！告知アリ！？みんなと過ごしたい冬！[#変幻リメ]",
       "url": "https://www.youtube.com/watch?v=nFPqmh7LEwA",
-      "publishedAt": "2026-12-17T12:02:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/nFPqmh7LEwA/mqdefault.jpg?v=6b23cf65",
+      "publishedAt": "2026-12-18T01:52:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/nFPqmh7LEwA/mqdefault.jpg",
       "channelId": "UC5bCRde8xRrNS7s6GjCNCyQ",
       "channelTitle": "変幻リメ / Henge Rime",
-      "duration": "PT1H2M23S",
-      "durationSeconds": 3743,
+      "duration": "PT1H2M21S",
+      "durationSeconds": 3741,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-17T12:45:19Z",
       "actualEndTime": "2026-12-17T13:47:43Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     }
   ],
@@ -54415,7 +54415,7 @@
       "actualStartTime": "2026-12-03T13:59:37Z",
       "actualEndTime": "2026-12-03T14:47:07Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54432,7 +54432,7 @@
       "actualStartTime": "2026-12-04T15:29:27Z",
       "actualEndTime": "2026-12-04T16:31:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54449,7 +54449,7 @@
       "actualStartTime": "2026-12-05T08:00:41Z",
       "actualEndTime": "2026-12-05T10:45:10Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54466,7 +54466,7 @@
       "actualStartTime": "2026-12-05T15:26:11Z",
       "actualEndTime": "2026-12-05T17:33:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54483,7 +54483,7 @@
       "actualStartTime": "2026-12-06T09:59:21Z",
       "actualEndTime": "2026-12-06T12:14:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54500,7 +54500,7 @@
       "actualStartTime": "2026-12-07T10:30:54Z",
       "actualEndTime": "2026-12-07T11:33:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54517,7 +54517,7 @@
       "actualStartTime": "2026-12-09T14:29:35Z",
       "actualEndTime": "2026-12-09T15:34:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54534,7 +54534,7 @@
       "actualStartTime": "2026-12-11T10:59:21Z",
       "actualEndTime": "2026-12-11T12:40:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54551,7 +54551,7 @@
       "actualStartTime": "2026-12-12T13:59:45Z",
       "actualEndTime": "2026-12-12T17:30:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54568,7 +54568,7 @@
       "actualStartTime": "2026-12-12T22:29:40Z",
       "actualEndTime": "2026-12-12T23:33:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54585,7 +54585,7 @@
       "actualStartTime": "2026-12-14T14:00:39Z",
       "actualEndTime": "2026-12-14T15:09:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54602,7 +54602,7 @@
       "actualStartTime": "2026-12-15T10:59:46Z",
       "actualEndTime": "2026-12-15T12:38:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -54619,24 +54619,24 @@
       "actualStartTime": "2026-12-17T07:14:42Z",
       "actualEndTime": "2026-12-17T08:29:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
       "videoId": "ZnvqEFDP3oQ",
       "title": "【雑談】グッズ再販されました！【露草なぎ/パレデミア学園】#初見さん大歓迎",
       "url": "https://www.youtube.com/watch?v=ZnvqEFDP3oQ",
-      "publishedAt": "2026-12-17T12:45:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZnvqEFDP3oQ/mqdefault.jpg?v=6b23d964",
+      "publishedAt": "2026-12-18T02:10:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZnvqEFDP3oQ/mqdefault.jpg",
       "channelId": "UC9nhm1B-XhPaUO8W8oc4thQ",
       "channelTitle": "露草なぎ Tsutukusa Nagi【パレデミア学園】",
-      "duration": "PT1H3M24S",
-      "durationSeconds": 3804,
+      "duration": "PT1H3M33S",
+      "durationSeconds": 3813,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-17T12:59:36Z",
       "actualEndTime": "2026-12-17T14:03:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     }
   ],
@@ -84705,7 +84705,7 @@
       "actualStartTime": "2026-12-07T12:31:02Z",
       "actualEndTime": "2026-12-07T12:31:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -84722,7 +84722,7 @@
       "actualStartTime": "2026-12-07T12:31:51Z",
       "actualEndTime": "2026-12-07T14:08:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -84739,7 +84739,7 @@
       "actualStartTime": "2026-12-09T12:33:04Z",
       "actualEndTime": "2026-12-09T14:38:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     },
     {
@@ -84756,7 +84756,7 @@
       "actualStartTime": "2026-12-11T12:30:52Z",
       "actualEndTime": "2026-12-11T14:40:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-18T00:25:46.596Z",
+      "fetchedAt": "2026-12-18T02:35:50.015Z",
       "pendingIngestion": false
     }
   ],
