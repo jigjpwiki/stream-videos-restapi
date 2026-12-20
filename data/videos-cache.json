@@ -86176,7 +86176,7 @@
       "actualStartTime": "2026-12-07T12:31:02Z",
       "actualEndTime": "2026-12-07T12:31:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-20T12:05:21.529Z",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
       "pendingIngestion": false
     },
     {
@@ -86193,7 +86193,7 @@
       "actualStartTime": "2026-12-07T12:31:51Z",
       "actualEndTime": "2026-12-07T14:08:45Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-20T12:05:21.529Z",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
       "pendingIngestion": false
     },
     {
@@ -86210,7 +86210,7 @@
       "actualStartTime": "2026-12-09T12:33:04Z",
       "actualEndTime": "2026-12-09T14:38:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-20T12:05:21.529Z",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
       "pendingIngestion": false
     },
     {
@@ -86227,7 +86227,7 @@
       "actualStartTime": "2026-12-11T12:30:52Z",
       "actualEndTime": "2026-12-11T14:40:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-20T12:05:21.529Z",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
       "pendingIngestion": false
     },
     {
@@ -86244,7 +86244,24 @@
       "actualStartTime": "2026-12-18T12:31:05Z",
       "actualEndTime": "2026-12-18T14:24:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-20T12:05:21.529Z",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "j1Bgxr-DvS4",
+      "title": "【大会】初めての団体戦！お肉を勝ち取りにまいります！！！！チームメイト：Gさん＆うましかさん【#小澄くろまる /ぷろのゔぁ】",
+      "url": "https://www.youtube.com/watch?v=j1Bgxr-DvS4",
+      "publishedAt": "2026-12-20T10:05:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/j1Bgxr-DvS4/mqdefault.jpg?v=6b27a875",
+      "channelId": "UC1Eq7ExEH0XO380it8cZYZg",
+      "channelTitle": "小澄くろまる /Kozumi Kuromaru【ぷろのゔぁ】",
+      "duration": "PT1H55M8S",
+      "durationSeconds": 6908,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-20T10:44:02Z",
+      "actualEndTime": "2026-12-20T12:39:11Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-20T14:55:22.688Z",
       "pendingIngestion": false
     }
   ],
