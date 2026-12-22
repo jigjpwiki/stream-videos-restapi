@@ -85806,6 +85806,23 @@
       "videoType": "liveArchive",
       "fetchedAt": "2026-12-18T01:35:22.947Z",
       "pendingIngestion": false
+    },
+    {
+      "videoId": "WF2MCWUTOwY",
+      "title": "♡",
+      "url": "https://www.youtube.com/watch?v=WF2MCWUTOwY",
+      "publishedAt": "2026-12-22T01:48:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/WF2MCWUTOwY/mqdefault.jpg",
+      "channelId": "UCjGfpZuK6__30b6IpMhR_SQ",
+      "channelTitle": "夏凪はつみ",
+      "duration": "PT2H13M20S",
+      "durationSeconds": 8000,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-21T22:59:24Z",
+      "actualEndTime": "2026-12-22T01:12:35Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-22T02:55:20.143Z",
+      "pendingIngestion": false
     }
   ],
   "UCDDYyCAWxccRh1QbjMd1NlQ": [
