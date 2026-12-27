@@ -34069,7 +34069,7 @@
       "actualStartTime": "2026-12-12T22:58:46Z",
       "actualEndTime": "2026-12-13T01:23:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34086,7 +34086,7 @@
       "actualStartTime": "2026-12-14T13:07:07Z",
       "actualEndTime": "2026-12-14T15:00:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34103,7 +34103,7 @@
       "actualStartTime": "2026-12-15T13:04:23Z",
       "actualEndTime": "2026-12-15T15:05:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34120,7 +34120,7 @@
       "actualStartTime": "2026-12-16T13:06:22Z",
       "actualEndTime": "2026-12-16T15:08:41Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34137,7 +34137,7 @@
       "actualStartTime": "2026-12-17T13:31:35Z",
       "actualEndTime": "2026-12-17T15:27:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34154,7 +34154,7 @@
       "actualStartTime": "2026-12-18T12:58:42Z",
       "actualEndTime": "2026-12-18T14:04:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34171,7 +34171,7 @@
       "actualStartTime": "2026-12-19T00:04:12Z",
       "actualEndTime": "2026-12-19T01:15:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34188,7 +34188,7 @@
       "actualStartTime": "2026-12-19T13:02:22Z",
       "actualEndTime": "2026-12-19T15:42:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34205,7 +34205,7 @@
       "actualStartTime": "2026-12-23T13:03:01Z",
       "actualEndTime": "2026-12-23T14:08:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34239,7 +34239,7 @@
       "actualStartTime": "2026-12-24T13:36:59Z",
       "actualEndTime": "2026-12-24T14:39:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     },
     {
@@ -34256,7 +34256,24 @@
       "actualStartTime": "2026-12-26T00:06:16Z",
       "actualEndTime": "2026-12-26T01:06:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "pcUr2P3bl5Y",
+      "title": "【朝枠】ねぇねぇ、そこの君！目が合ったよね？",
+      "url": "https://www.youtube.com/watch?v=pcUr2P3bl5Y",
+      "publishedAt": "2026-12-26T18:32:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/pcUr2P3bl5Y/mqdefault.jpg?v=6b300824",
+      "channelId": "UCxAVEiT5nj07iqZo4Ymka0Q",
+      "channelTitle": "水凪るぅ@新人VTuber",
+      "duration": "PT1H17M15S",
+      "durationSeconds": 4635,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-27T00:04:34Z",
+      "actualEndTime": "2026-12-27T01:21:49Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     }
   ],
@@ -63129,7 +63146,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     }
   ],
@@ -91418,7 +91435,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-27T00:55:23.076Z",
+      "fetchedAt": "2026-12-27T03:05:33.675Z",
       "pendingIngestion": false
     }
   ],
