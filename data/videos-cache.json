@@ -34222,7 +34222,7 @@
       "actualStartTime": "2026-12-14T13:07:07Z",
       "actualEndTime": "2026-12-14T15:00:01Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34239,7 +34239,7 @@
       "actualStartTime": "2026-12-15T13:04:23Z",
       "actualEndTime": "2026-12-15T15:05:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34256,7 +34256,7 @@
       "actualStartTime": "2026-12-16T13:06:22Z",
       "actualEndTime": "2026-12-16T15:08:41Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34273,7 +34273,7 @@
       "actualStartTime": "2026-12-17T13:31:35Z",
       "actualEndTime": "2026-12-17T15:27:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34290,7 +34290,7 @@
       "actualStartTime": "2026-12-18T12:58:42Z",
       "actualEndTime": "2026-12-18T14:04:52Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34307,7 +34307,7 @@
       "actualStartTime": "2026-12-19T00:04:12Z",
       "actualEndTime": "2026-12-19T01:15:12Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34324,7 +34324,7 @@
       "actualStartTime": "2026-12-19T13:02:22Z",
       "actualEndTime": "2026-12-19T15:42:28Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34341,7 +34341,7 @@
       "actualStartTime": "2026-12-23T13:03:01Z",
       "actualEndTime": "2026-12-23T14:08:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34375,7 +34375,7 @@
       "actualStartTime": "2026-12-24T13:36:59Z",
       "actualEndTime": "2026-12-24T14:39:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
@@ -34392,24 +34392,41 @@
       "actualStartTime": "2026-12-26T00:06:16Z",
       "actualEndTime": "2026-12-26T01:06:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     },
     {
       "videoId": "pcUr2P3bl5Y",
       "title": "【朝枠】ねぇねぇ、そこの君！目が合ったよね？",
       "url": "https://www.youtube.com/watch?v=pcUr2P3bl5Y",
-      "publishedAt": "2026-12-26T18:32:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/pcUr2P3bl5Y/mqdefault.jpg?v=6b300824",
+      "publishedAt": "2026-12-27T14:51:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/pcUr2P3bl5Y/mqdefault.jpg",
       "channelId": "UCxAVEiT5nj07iqZo4Ymka0Q",
       "channelTitle": "水凪るぅ@新人VTuber",
-      "duration": "PT1H17M15S",
-      "durationSeconds": 4635,
+      "duration": "PT1H17M20S",
+      "durationSeconds": 4640,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-27T00:04:34Z",
       "actualEndTime": "2026-12-27T01:21:49Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "j-IleRekUJE",
+      "title": "【鬼湧村】バズりたい。心霊スポットいってみた。",
+      "url": "https://www.youtube.com/watch?v=j-IleRekUJE",
+      "publishedAt": "2026-12-27T12:50:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/j-IleRekUJE/mqdefault.jpg?v=6b3109b4",
+      "channelId": "UCxAVEiT5nj07iqZo4Ymka0Q",
+      "channelTitle": "水凪るぅ@新人VTuber",
+      "duration": "PT1H4M29S",
+      "durationSeconds": 3869,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-27T13:01:47Z",
+      "actualEndTime": "2026-12-27T14:06:17Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     }
   ],
@@ -63333,7 +63350,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     }
   ],
@@ -91724,7 +91741,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-27T13:45:48.542Z",
+      "fetchedAt": "2026-12-27T15:55:28.523Z",
       "pendingIngestion": false
     }
   ],
