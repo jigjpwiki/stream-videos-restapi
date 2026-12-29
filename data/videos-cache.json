@@ -27132,7 +27132,7 @@
       "actualStartTime": "2026-12-15T09:00:15Z",
       "actualEndTime": "2026-12-15T09:44:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27149,7 +27149,7 @@
       "actualStartTime": "2026-12-16T08:46:03Z",
       "actualEndTime": "2026-12-16T10:01:29Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27166,7 +27166,7 @@
       "actualStartTime": "2026-12-17T03:01:14Z",
       "actualEndTime": "2026-12-17T04:02:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27183,7 +27183,7 @@
       "actualStartTime": "2026-12-17T07:03:32Z",
       "actualEndTime": "2026-12-17T09:16:44Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27200,7 +27200,7 @@
       "actualStartTime": "2026-12-20T05:01:02Z",
       "actualEndTime": "2026-12-20T07:47:46Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27217,7 +27217,7 @@
       "actualStartTime": "2026-12-21T08:30:33Z",
       "actualEndTime": "2026-12-21T11:22:24Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27234,7 +27234,7 @@
       "actualStartTime": "2026-12-23T08:45:45Z",
       "actualEndTime": "2026-12-23T11:06:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27251,7 +27251,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27268,7 +27268,7 @@
       "actualStartTime": "2026-12-24T08:31:15Z",
       "actualEndTime": "2026-12-24T10:10:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27285,7 +27285,7 @@
       "actualStartTime": "2026-12-25T04:59:52Z",
       "actualEndTime": "2026-12-25T08:48:21Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -27302,7 +27302,24 @@
       "actualStartTime": "2026-12-28T06:30:35Z",
       "actualEndTime": "2026-12-28T12:24:40Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "TEySpcGaTAY",
+      "title": "【縦型雑談】初見さん歓迎🍊みかん食べながらのんびりお話していくよ💬🧡【天透あわ/パレデミア学園】",
+      "url": "https://www.youtube.com/watch?v=TEySpcGaTAY",
+      "publishedAt": "2026-12-29T05:57:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/TEySpcGaTAY/mqdefault.jpg?v=6b334ce4",
+      "channelId": "UCXI0W_Os-BCIngpCb1YnOow",
+      "channelTitle": "天透あわ🫧",
+      "duration": "PT1H22M48S",
+      "durationSeconds": 4968,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-29T06:14:58Z",
+      "actualEndTime": "2026-12-29T07:37:46Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     }
   ],
@@ -46564,7 +46581,7 @@
       "actualStartTime": "2026-12-18T10:47:20Z",
       "actualEndTime": "2026-12-18T12:37:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -46581,7 +46598,7 @@
       "actualStartTime": "2026-12-18T13:15:16Z",
       "actualEndTime": "2026-12-18T15:09:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -46598,7 +46615,7 @@
       "actualStartTime": "2026-12-22T11:07:21Z",
       "actualEndTime": "2026-12-22T12:37:39Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -46615,7 +46632,7 @@
       "actualStartTime": "2026-12-24T14:32:43Z",
       "actualEndTime": "2026-12-24T14:53:17Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -46632,7 +46649,7 @@
       "actualStartTime": "2026-12-25T10:20:05Z",
       "actualEndTime": "2026-12-25T12:49:10Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:25:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     }
   ],
@@ -61478,7 +61495,7 @@
       "actualStartTime": "2026-12-18T13:32:06Z",
       "actualEndTime": "2026-12-18T15:19:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61495,7 +61512,7 @@
       "actualStartTime": "2026-12-21T13:21:49Z",
       "actualEndTime": "2026-12-21T15:32:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61512,7 +61529,7 @@
       "actualStartTime": "2026-12-21T13:21:46Z",
       "actualEndTime": "2026-12-21T15:32:48Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61529,7 +61546,7 @@
       "actualStartTime": "2026-12-23T07:29:35Z",
       "actualEndTime": "2026-12-23T09:32:18Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61546,7 +61563,7 @@
       "actualStartTime": "2026-12-23T07:29:26Z",
       "actualEndTime": "2026-12-23T09:32:13Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61563,7 +61580,7 @@
       "actualStartTime": "2026-12-24T13:07:20Z",
       "actualEndTime": "2026-12-24T13:37:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61580,7 +61597,7 @@
       "actualStartTime": "2026-12-24T13:07:24Z",
       "actualEndTime": "2026-12-24T13:31:14Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61597,7 +61614,7 @@
       "actualStartTime": "2026-12-24T13:39:01Z",
       "actualEndTime": "2026-12-24T15:07:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61614,7 +61631,7 @@
       "actualStartTime": "2026-12-24T13:36:43Z",
       "actualEndTime": "2026-12-24T15:07:20Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61631,7 +61648,7 @@
       "actualStartTime": "2026-12-25T06:09:38Z",
       "actualEndTime": "2026-12-25T08:14:27Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61648,7 +61665,7 @@
       "actualStartTime": "2026-12-25T13:29:57Z",
       "actualEndTime": "2026-12-25T15:03:30Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61665,7 +61682,7 @@
       "actualStartTime": "2026-12-25T13:30:22Z",
       "actualEndTime": "2026-12-25T15:03:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61682,7 +61699,7 @@
       "actualStartTime": "2026-12-28T13:00:22Z",
       "actualEndTime": "2026-12-28T14:02:53Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -61699,7 +61716,7 @@
       "actualStartTime": "2026-12-28T13:00:15Z",
       "actualEndTime": "2026-12-28T14:02:46Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     }
   ],
@@ -89100,7 +89117,7 @@
       "actualStartTime": "2026-12-15T16:01:29Z",
       "actualEndTime": "2026-12-15T18:44:25Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -89117,7 +89134,7 @@
       "actualStartTime": "2026-12-16T12:01:00Z",
       "actualEndTime": "2026-12-16T13:26:26Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -89134,7 +89151,7 @@
       "actualStartTime": "2026-12-23T14:31:29Z",
       "actualEndTime": "2026-12-23T15:51:57Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     },
     {
@@ -89151,7 +89168,7 @@
       "actualStartTime": "2026-12-27T13:20:41Z",
       "actualEndTime": "2026-12-27T14:07:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T07:36:10.597Z",
+      "fetchedAt": "2026-12-29T10:05:42.638Z",
       "pendingIngestion": false
     }
   ],
