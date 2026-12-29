@@ -91735,7 +91735,7 @@
       "actualStartTime": "2026-12-18T12:31:05Z",
       "actualEndTime": "2026-12-18T14:24:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T19:55:43.395Z",
+      "fetchedAt": "2026-12-29T23:35:47.575Z",
       "pendingIngestion": false
     },
     {
@@ -91752,7 +91752,7 @@
       "actualStartTime": "2026-12-20T10:44:02Z",
       "actualEndTime": "2026-12-20T12:39:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T19:55:43.395Z",
+      "fetchedAt": "2026-12-29T23:35:47.575Z",
       "pendingIngestion": false
     },
     {
@@ -91803,7 +91803,7 @@
       "actualStartTime": "2026-12-25T12:04:20Z",
       "actualEndTime": "2026-12-25T15:30:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T19:55:43.395Z",
+      "fetchedAt": "2026-12-29T23:35:47.575Z",
       "pendingIngestion": false
     },
     {
@@ -91820,7 +91820,24 @@
       "actualStartTime": "2026-12-27T12:36:27Z",
       "actualEndTime": "2026-12-27T15:08:57Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T19:55:43.395Z",
+      "fetchedAt": "2026-12-29T23:35:47.575Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "xJjjdVi7rBY",
+      "title": "【参加型】じゃぁぁぁぁぁ～～～～～～んっﾀﾏｯ【#小澄くろまる /ぷろのゔぁ】",
+      "url": "https://www.youtube.com/watch?v=xJjjdVi7rBY",
+      "publishedAt": "2026-12-29T20:40:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/xJjjdVi7rBY/mqdefault.jpg",
+      "channelId": "UC1Eq7ExEH0XO380it8cZYZg",
+      "channelTitle": "小澄くろまる /Kozumi Kuromaru【ぷろのゔぁ】",
+      "duration": "PT3H7M9S",
+      "durationSeconds": 11229,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-29T13:06:22Z",
+      "actualEndTime": "2026-12-29T16:13:34Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-29T23:35:47.575Z",
       "pendingIngestion": false
     }
   ],
