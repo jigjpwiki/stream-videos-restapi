@@ -64183,7 +64183,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-29T11:46:00.532Z",
+      "fetchedAt": "2026-12-29T13:55:36.864Z",
       "pendingIngestion": false
     },
     {
@@ -64200,7 +64200,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-29T11:46:00.532Z",
+      "fetchedAt": "2026-12-29T13:55:36.864Z",
       "pendingIngestion": false
     }
   ],
@@ -92829,7 +92829,24 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-29T11:46:00.532Z",
+      "fetchedAt": "2026-12-29T13:55:36.864Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "1wZ_YQTkuw0",
+      "title": "【歌ってみた】ギラギラ #shorts #vtuberなる #vtuber準備中",
+      "url": "https://www.youtube.com/watch?v=1wZ_YQTkuw0",
+      "publishedAt": "2026-12-29T13:36:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/1wZ_YQTkuw0/mqdefault.jpg",
+      "channelId": "UCMX0Mn5PTjojdQL8MN1B5Vg",
+      "channelTitle": "なる / Vtuber準備中",
+      "duration": "PT24S",
+      "durationSeconds": 24,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "shorts",
+      "fetchedAt": "2026-12-29T13:55:36.864Z",
       "pendingIngestion": false
     }
   ],
