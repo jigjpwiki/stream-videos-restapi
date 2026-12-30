@@ -56637,7 +56637,7 @@
       "actualStartTime": "2026-12-16T12:31:37Z",
       "actualEndTime": "2026-12-16T19:03:55Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -56654,7 +56654,7 @@
       "actualStartTime": "2026-12-18T12:00:33Z",
       "actualEndTime": "2026-12-18T23:58:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -56671,7 +56671,7 @@
       "actualStartTime": "2026-12-25T12:02:22Z",
       "actualEndTime": "2026-12-25T14:59:37Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -56688,7 +56688,7 @@
       "actualStartTime": "2026-12-28T13:02:41Z",
       "actualEndTime": "2026-12-28T18:54:31Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     }
   ],
@@ -87058,7 +87058,7 @@
       "actualStartTime": "2026-12-15T13:10:05Z",
       "actualEndTime": "2026-12-15T14:42:05Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -87075,7 +87075,7 @@
       "actualStartTime": "2026-12-17T09:02:37Z",
       "actualEndTime": "2026-12-17T11:01:42Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -87109,7 +87109,7 @@
       "actualStartTime": "2026-12-22T09:05:45Z",
       "actualEndTime": "2026-12-22T10:18:19Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -87126,7 +87126,7 @@
       "actualStartTime": "2026-12-24T09:06:02Z",
       "actualEndTime": "2026-12-24T10:25:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
@@ -87143,24 +87143,24 @@
       "actualStartTime": "2026-12-26T09:03:45Z",
       "actualEndTime": "2026-12-26T11:39:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     },
     {
       "videoId": "_5U_WIY6z4A",
       "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
       "url": "https://www.youtube.com/watch?v=_5U_WIY6z4A",
-      "publishedAt": "2026-12-28T04:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/_5U_WIY6z4A/mqdefault.jpg?v=6b31deea",
+      "publishedAt": "2026-12-30T00:40:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/_5U_WIY6z4A/mqdefault.jpg",
       "channelId": "UCwxQdxFJW67WGv-s5_z030w",
       "channelTitle": "愛上 オハナ@パレデミア学園",
-      "duration": "PT2H51M52S",
-      "durationSeconds": 10312,
+      "duration": "PT2H52M6S",
+      "durationSeconds": 10326,
       "liveBroadcastContent": "none",
       "actualStartTime": "2026-12-29T09:04:10Z",
       "actualEndTime": "2026-12-29T11:56:03Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     }
   ],
@@ -90462,7 +90462,7 @@
       "actualStartTime": "2026-12-21T22:59:24Z",
       "actualEndTime": "2026-12-22T01:12:35Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-29T23:15:41.385Z",
+      "fetchedAt": "2026-12-30T01:25:19.409Z",
       "pendingIngestion": false
     }
   ],
