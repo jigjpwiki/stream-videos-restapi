@@ -92449,7 +92449,7 @@
       "actualStartTime": "2026-12-18T12:31:05Z",
       "actualEndTime": "2026-12-18T14:24:09Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T06:35:25.015Z",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
       "pendingIngestion": false
     },
     {
@@ -92466,7 +92466,7 @@
       "actualStartTime": "2026-12-20T10:44:02Z",
       "actualEndTime": "2026-12-20T12:39:11Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T06:35:25.015Z",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
       "pendingIngestion": false
     },
     {
@@ -92517,7 +92517,7 @@
       "actualStartTime": "2026-12-25T12:04:20Z",
       "actualEndTime": "2026-12-25T15:30:50Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T06:35:25.015Z",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
       "pendingIngestion": false
     },
     {
@@ -92534,7 +92534,7 @@
       "actualStartTime": "2026-12-27T12:36:27Z",
       "actualEndTime": "2026-12-27T15:08:57Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T06:35:25.015Z",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
       "pendingIngestion": false
     },
     {
@@ -92551,7 +92551,24 @@
       "actualStartTime": "2026-12-29T13:06:22Z",
       "actualEndTime": "2026-12-29T16:13:34Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T06:35:25.015Z",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "uIZj6irK-6g",
+      "title": "【なめるな】鉄拳８麗奈使いVが餓狼伝説を味見をしてみたら・・・【小澄くろまる /ぷろのゔぁ】#PR",
+      "url": "https://www.youtube.com/watch?v=uIZj6irK-6g",
+      "publishedAt": "2026-12-31T07:41:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/uIZj6irK-6g/mqdefault.jpg",
+      "channelId": "UC1Eq7ExEH0XO380it8cZYZg",
+      "channelTitle": "小澄くろまる /Kozumi Kuromaru【ぷろのゔぁ】",
+      "duration": "PT53S",
+      "durationSeconds": 53,
+      "liveBroadcastContent": "none",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "videoType": "uncategorized",
+      "fetchedAt": "2026-12-31T09:25:37.608Z",
       "pendingIngestion": false
     }
   ],
