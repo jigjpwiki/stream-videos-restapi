@@ -94046,7 +94046,7 @@
       "actualStartTime": "2026-12-19T13:04:55Z",
       "actualEndTime": "2026-12-19T19:35:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T19:05:31.987Z",
+      "fetchedAt": "2026-12-31T23:55:11.553Z",
       "pendingIngestion": false
     },
     {
@@ -94063,7 +94063,7 @@
       "actualStartTime": "2026-12-23T11:12:49Z",
       "actualEndTime": "2026-12-23T15:40:33Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T19:05:31.987Z",
+      "fetchedAt": "2026-12-31T23:55:11.553Z",
       "pendingIngestion": false
     },
     {
@@ -94080,7 +94080,24 @@
       "actualStartTime": "2026-12-24T12:04:27Z",
       "actualEndTime": "2026-12-24T16:08:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T19:05:31.987Z",
+      "fetchedAt": "2026-12-31T23:55:11.553Z",
+      "pendingIngestion": false
+    },
+    {
+      "videoId": "pi8F3qECw0I",
+      "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#18 カントージムバッジあと３つ！マサラタウン目指して年越し🎍🌅🧡【橙葉ぽん/ぷろのゔぁ 】",
+      "url": "https://www.youtube.com/watch?v=pi8F3qECw0I",
+      "publishedAt": "2026-12-31T20:27:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/pi8F3qECw0I/mqdefault.jpg",
+      "channelId": "UC0aNUh8VfQwgqj0taB8MDpg",
+      "channelTitle": "橙葉ぽん / Touha Pon【ぷろのゔぁ】",
+      "duration": "PT5H47M5S",
+      "durationSeconds": 20825,
+      "liveBroadcastContent": "none",
+      "actualStartTime": "2026-12-31T14:14:05Z",
+      "actualEndTime": "2026-12-31T20:01:49Z",
+      "videoType": "liveArchive",
+      "fetchedAt": "2026-12-31T23:55:11.553Z",
       "pendingIngestion": false
     }
   ],
