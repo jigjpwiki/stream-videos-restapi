@@ -64897,7 +64897,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -64914,7 +64914,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     }
   ],
@@ -93485,7 +93485,7 @@
       "actualStartTime": "2026-12-17T12:01:48Z",
       "actualEndTime": "2026-12-17T15:34:32Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -93502,7 +93502,7 @@
       "actualStartTime": "2026-12-19T13:04:55Z",
       "actualEndTime": "2026-12-19T19:35:56Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -93519,7 +93519,7 @@
       "actualStartTime": "2026-12-23T11:12:49Z",
       "actualEndTime": "2026-12-23T15:40:33Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -93536,7 +93536,7 @@
       "actualStartTime": "2026-12-24T12:04:27Z",
       "actualEndTime": "2026-12-24T16:08:02Z",
       "videoType": "liveArchive",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     }
   ],
@@ -93781,7 +93781,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -93798,7 +93798,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "shorts",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     },
     {
@@ -93815,7 +93815,7 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "videoType": "uncategorized",
-      "fetchedAt": "2026-12-31T04:15:58.342Z",
+      "fetchedAt": "2026-12-31T06:25:35.452Z",
       "pendingIngestion": false
     }
   ],
